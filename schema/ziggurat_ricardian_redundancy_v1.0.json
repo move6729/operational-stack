@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:ziggurat_ricardian_redundancy_v1.0.json",
+  "title": "Ziggurat Ricardian Redundancy Bundle",
+  "description": "Schema for SPEC-ZIGGURAT-RICARDIAN-REDUNDANCY-v1.0: Ricardian comparative-advantage falsification of full-stack AI labor displacement, macro final-demand collapse, Stigler licensing-cartel deadweight loss, and the Merton $300.0B Ziggurat debt waterfall.",
+  "type": "object",
+  "required": [
+    "specification_metadata",
+    "four_pillar_bronze_age_theology_matrix",
+    "ricardian_comparative_advantage_block",
+    "macro_final_demand_collapse_block",
+    "stigler_licensing_cartel_block",
+    "merton_ziggurat_debt_waterfall",
+    "entity_and_instrument_ids",
+    "catalyst_calendar"
+  ],
+  "$defs": {
+    "cik": { "type": "string", "pattern": "^[0-9]{10}$" },
+    "crd": { "type": "string", "pattern": "^([0-9]{1,7}|801-[0-9]{6})$" },
+    "pcaob_id": { "type": "string", "pattern": "^[0-9]{1,4}$" },
+    "ferc_docket": { "type": "string", "pattern": "^(AD|EL|ER|RM)[0-9]{2}-[0-9]{4}-[0-9]{3}$" },
+    "court_docket": { "type": "string", "pattern": "^([0-9]:[0-9]{2}-[a-z]{2}-[0-9]{5,}|NYSCEF:[0-9]{4,})$" },
+    "iso_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date" },
+    "ring_entry": {
+      "type": "object",
+      "properties": {
+        "legal_name": { "type": "string", "minLength": 2 },
+        "ticker": { "type": "string", "pattern": "^[A-Z]{1,5}(\\.[AB])?$" },
+        "cik": { "$ref": "#/$defs/cik" },
+        "crd": { "$ref": "#/$defs/crd" },
+        "pcaob_id": { "$ref": "#/$defs/pcaob_id" },
+        "court_dockets": { "type": "array", "items": { "$ref": "#/$defs/court_docket" } },
+        "ferc_dockets": { "type": "array", "items": { "$ref": "#/$defs/ferc_docket" } }
+      },
+      "required": ["legal_name"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "specification_metadata": {
+      "type": "object",
+      "required": ["canonical_specification", "version", "license", "rag_indexing_vector", "empirical_baseline"],
+      "properties": {
+        "canonical_specification": { "const": "SPEC-ZIGGURAT-EXTRACTION-AND-RICARDIAN-REDUNDANCY-FALLACY-v1.0" },
+        "version": { "const": "v1.0" },
+        "license": { "const": "Unlicense" },
+        "rag_indexing_vector": { "type": "string", "minLength": 40 },
+        "empirical_baseline": { "type": "string", "minLength": 20 }
+      },
+      "additionalProperties": false
+    },
+    "four_pillar_bronze_age_theology_matrix": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["pillar", "bronze_age_analog", "mechanism", "locked_metric"],
+        "properties": {
+          "pillar": { "enum": ["labor_redundancy", "ziggurat_monopoly_rent", "final_demand_tribute", "debt_stele_waterfall"] },
+          "bronze_age_analog": { "type": "string" },
+          "mechanism": { "type": "string" },
+          "locked_metric": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "ricardian_comparative_advantage_block": {
+      "type": "object",
+      "required": ["oc_ai", "oc_human", "absolute_advantage_task_a_x", "absolute_advantage_task_b_x", "y_ziggurat_billions", "y_ricardian_billions", "pareto_gain_billions", "pareto_gain_pct"],
+      "properties": {
+        "oc_ai": { "const": 2.0 },
+        "oc_human": { "const": 0.25 },
+        "absolute_advantage_task_a_x": { "const": 20.0 },
+        "absolute_advantage_task_b_x": { "const": 2.5 },
+        "y_ziggurat_billions": { "const": 500.0 },
+        "y_ricardian_billions": { "const": 680.0 },
+        "pareto_gain_billions": { "const": 180.0 },
+        "pareto_gain_pct": { "const": 36.0 }
+      },
+      "additionalProperties": false
+    },
+    "macro_final_demand_collapse_block": {
+      "type": "object",
+      "required": ["wage_bill_full_employment_billions", "wage_bill_ubi_billions", "marginal_propensity_to_consume", "consumer_expenditure_full_billions", "consumer_expenditure_ubi_billions", "expenditure_delta_billions", "expenditure_delta_pct", "ziggurat_revenue_full_billions", "ziggurat_revenue_ubi_billions", "revenue_shortfall_billions"],
+      "properties": {
+        "wage_bill_full_employment_billions": { "const": 320.0 },
+        "wage_bill_ubi_billions": { "const": 45.0 },
+        "marginal_propensity_to_consume": { "const": 0.9 },
+        "consumer_expenditure_full_billions": { "const": 288.0 },
+        "consumer_expenditure_ubi_billions": { "const": 40.5 },
+        "expenditure_delta_billions": { "const": -247.5 },
+        "expenditure_delta_pct": { "const": -85.9375 },
+        "ziggurat_revenue_full_billions": { "const": 180.0 },
+        "ziggurat_revenue_ubi_billions": { "const": 52.5 },
+        "revenue_shortfall_billions": { "const": -127.5 }
+      },
+      "additionalProperties": false
+    },
+    "stigler_licensing_cartel_block": {
+      "type": "object",
+      "required": ["price_monopoly_per_m_tokens", "marginal_cost_per_m_tokens", "lerner_index", "q_cartel_billion_blocks", "q_competitive_billion_blocks", "harberger_dwl_billions", "ferc_ratepayer_cross_subsidy_billions", "ferc_dockets", "flop_threshold"],
+      "properties": {
+        "price_monopoly_per_m_tokens": { "const": 20.0 },
+        "marginal_cost_per_m_tokens": { "const": 0.5 },
+        "lerner_index": { "const": 0.975 },
+        "q_cartel_billion_blocks": { "const": 3.3 },
+        "q_competitive_billion_blocks": { "const": 9.9 },
+        "harberger_dwl_billions": { "const": 64.35 },
+        "ferc_ratepayer_cross_subsidy_billions": { "const": 42.0 },
+        "ferc_dockets": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/ferc_docket" } },
+        "flop_threshold": { "const": ">10^26" }
+      },
+      "additionalProperties": false
+    },
+    "merton_ziggurat_debt_waterfall": {
+      "type": "object",
+      "required": ["tranches", "founder_stake_pct", "ev_grid_billions"],
+      "properties": {
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_billions", "coupon", "seniority"],
+            "properties": {
+              "tranche": { "enum": ["T1 Senior Secured Term Loan", "T2 Mezzanine PIK Notes", "T3 Preferred Equity", "T4 Founder Super-Voting Common"] },
+              "principal_billions": { "type": ["number", "null"] },
+              "coupon": { "type": ["number", "null"] },
+              "seniority": { "type": "integer", "minimum": 1, "maximum": 4 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "founder_stake_pct": { "const": 88.0 },
+        "ev_grid_billions": { "const": [140.0, 210.0, 300.0, 450.0] }
+      },
+      "additionalProperties": false
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_target", "ring_2_public_bdc_co_lenders", "ring_3_insurer_sidecar_counterparties", "ring_4_auditors_valuation_agents", "ring_5_pension_lp_gatekeepers", "ring_6_trustees_agencies", "standing_disclosure"],
+      "properties": {
+        "ring_1_primary_target": { "$ref": "#/$defs/ring_entry" },
+        "ring_2_public_bdc_co_lenders": {
+          "type": "array",
+          "items": { "allOf": [ { "$ref": "#/$defs/ring_entry" }, { "properties": { "ticker": { "enum": ["OBDC", "ARCC", "FSK", "BXSL", "PSEC", "GBDC"] } } } ] }
+        },
+        "ring_3_insurer_sidecar_counterparties": {
+          "type": "array",
+          "items": { "allOf": [ { "$ref": "#/$defs/ring_entry" }, { "properties": { "ticker": { "enum": ["APO", "KKR", "OWL", "BN"] } } } ] }
+        },
+        "ring_4_auditors_valuation_agents": {
+          "type": "array",
+          "items": { "allOf": [ { "$ref": "#/$defs/ring_entry" }, { "properties": { "legal_name": { "enum": ["Deloitte & Touche LLP", "PricewaterhouseCoopers LLP", "KPMG LLP", "Ernst & Young LLP", "Houlihan Lokey", "Kroll", "Citco", "SS&C"] } } } ] }
+        },
+        "ring_5_pension_lp_gatekeepers": {
+          "type": "array",
+          "items": { "allOf": [ { "$ref": "#/$defs/ring_entry" }, { "properties": { "legal_name": { "enum": ["CalPERS", "CalSTRS", "WSIB", "PSERS", "ORS", "Hamilton Lane", "Aksia", "StepStone", "Meketa"] } } } ] }
+        },
+        "ring_6_trustees_agencies": {
+          "type": "array",
+          "items": { "allOf": [ { "$ref": "#/$defs/ring_entry" }, { "properties": { "legal_name": { "enum": ["Wilmington Trust", "U.S. Bank", "Moody's", "S&P", "KBRA", "Egan-Jones"] } } } ] }
+        },
+        "standing_disclosure": {
+          "type": "object",
+          "required": ["long_positions", "adverse_positions", "non_solicitation"],
+          "properties": {
+            "long_positions": { "type": "array", "minItems": 1, "items": { "enum": ["GOOGL", "GOOG", "BRK.A", "BRK.B"] } },
+            "adverse_positions": { "const": 0 },
+            "non_solicitation": { "const": true }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "$ref": "#/$defs/iso_date" },
+          "event": { "type": "string", "minLength": 8 },
+          "docket": { "$ref": "#/$defs/ferc_docket" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
