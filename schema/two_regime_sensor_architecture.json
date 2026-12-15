@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:two_regime_sensor_architecture.json",
+  "title": "Two-Regime Sensor Architecture Bundle",
+  "type": "object",
+  "required": [
+    "jurisdiction_context",
+    "cfaa_compliance_attestation",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "governing_equations",
+    "waterfall_tranches",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "jurisdiction_context": {
+      "type": "string",
+      "const": "US-FEDERAL"
+    },
+    "cfaa_compliance_attestation": {
+      "type": "string",
+      "const": "Zero unauthorized access. Analysis restricted to public records, operator-owned instrumentation, and consented telemetry; no access-control circumvention."
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring1", "ring2", "ring3", "ring4", "ring5", "ring6"],
+      "properties": {
+        "ring1": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "ring", "role"],
+            "properties": {
+              "legal_name": {"type": "string"},
+              "cik": {"type": "string", "pattern": "^\\d{10}$"},
+              "crd": {"type": "string", "pattern": "^(801-|802-)?\\d+$"},
+              "pcaob_id": {"type": "string"},
+              "naic": {"type": "string"},
+              "court_dockets": {"type": "array", "items": {"type": "string"}},
+              "ring": {"type": "integer", "enum": [1, 2, 3, 4, 5, 6]},
+              "role": {"type": "string"}
+            }
+          }
+        },
+        "ring2": {"$ref": "#/$defs/ringEntryArray"},
+        "ring3": {"$ref": "#/$defs/ringEntryArray"},
+        "ring4": {"$ref": "#/$defs/ringEntryArray"},
+        "ring5": {"$ref": "#/$defs/ringEntryArray"},
+        "ring6": {"$ref": "#/$defs/ringEntryArray"}
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "total_debt_stack",
+        "tranche_principals",
+        "ev_scenarios",
+        "markov_stationary",
+        "reboot_limit",
+        "omega",
+        "senseir_chunks",
+        "senseir_minutes",
+        "skydive_cpm",
+        "skydive_hz",
+        "skydive_ms",
+        "skydive2_cpm",
+        "skydive2_hz",
+        "skydive2_ms",
+        "terra_cpm",
+        "throughput_bps",
+        "throughput_mb_min",
+        "throughput_gb_hr",
+        "axuelement_bps",
+        "multiplier",
+        "alpha",
+        "tau2_ms",
+        "probe_ms",
+        "probe_cpm",
+        "escape_hazard",
+        "custody_chain_hash"
+      ],
+      "properties": {
+        "total_debt_stack": {"type": "number", "const": 23800.0},
+        "tranche_principals": {
+          "type": "object",
+          "required": ["T1", "T2", "T3", "T4"],
+          "properties": {
+            "T1": {"type": "number", "const": 4000.0},
+            "T2": {"type": "number", "const": 3200.0},
+            "T3": {"type": "number", "const": 10000.0},
+            "T4": {"type": "number", "const": 6600.0}
+          }
+        },
+        "ev_scenarios": {
+          "type": "array",
+          "items": {"type": "number", "enum": [5000.0, 12000.0, 25000.0]}
+        },
+        "markov_stationary": {"type": "number", "const": 0.75},
+        "reboot_limit": {"type": "number", "const": 1.0},
+        "omega": {"type": "number", "const": 1.0},
+        "senseir_chunks": {"type": "integer", "const": 448},
+        "senseir_minutes": {"type": "number", "const": 14.336},
+        "skydive_cpm": {"type": "number", "const": 300.0},
+        "skydive_hz": {"type": "number", "const": 5.0},
+        "skydive_ms": {"type": "number", "const": 200.0},
+        "skydive2_cpm": {"type": "number", "const": 196.153846},
+        "skydive2_hz": {"type": "number", "const": 3.269231},
+        "skydive2_ms": {"type": "number", "const": 305.882353},
+        "terra_cpm": {"type": "number", "const": 11.538462},
+        "throughput_bps": {"type": "integer", "const": 1282000},
+        "throughput_mb_min": {"type": "number", "const": 76.92},
+        "throughput_gb_hr": {"type": "number", "const": 4.6152},
+        "axuelement_bps": {"type": "integer", "const": 5000},
+        "multiplier": {"type": "number", "const": 256.4},
+        "alpha": {"type": "number", "const": 0.02},
+        "tau2_ms": {"type": "number", "const": 1500.0},
+        "probe_ms": {"type": "number", "const": 230.0},
+        "probe_cpm": {"type": "number", "const": 260.869565},
+        "escape_hazard": {"type": "number", "const": 0.95393},
+        "custody_chain_hash": {
+          "type": "string",
+          "const": "a7259a47c8d56c263ad2f1b6e8f3020f774d439222bc28ebdac09400a5e8476b"
+        }
+      }
+    },
+    "governing_equations": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["eq_id", "statement"],
+        "properties": {
+          "eq_id": {"type": "string", "enum": ["EQ1", "EQ2", "EQ3", "EQ4"]},
+          "statement": {"type": "string"}
+        }
+      }
+    },
+    "waterfall_tranches": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche", "principal", "coupon", "seniority"],
+        "properties": {
+          "tranche": {"type": "string"},
+          "principal": {"type": "number"},
+          "coupon": {"type": "string"},
+          "collateral_guarantor_box": {"type": "string"},
+          "seniority": {"type": "integer", "minimum": 1, "maximum": 4},
+          "breakeven_ev_threshold": {"type": "number"}
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {"type": "string", "format": "date"},
+          "event": {"type": "string"}
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "description": "5-Column Rule 45 Third-Party Subpoena & Custodian Schedule including Row 4 (DoD CDAO / DISA / DOE-NNSA [LANL/LLNL] / Agency Inspectors General) covering signed ATO packages, CNSSI 1253 / NIST SP 800-219 mSCP / DISA macOS STIG V1R8 waivers, 32 C.F.R. Part 117 (NISPOM FOCI) determinations, U.S.-citizen-only Tier-3 commit/build-pipeline rosters, OGE Form 278e / 18 U.S.C. §§ 207, 208 recusal waivers, and 5 U.S.C. § 3331 / 18 U.S.C. § 793(f)(1)-(2) / § 1001 / § 371 scienter locks.",
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "statutory_hook",
+          "document_request",
+          "privilege_piercing_predicate",
+          "what_record_proves"
+        ],
+        "properties": {
+          "target_custodian": {"type": "string"},
+          "statutory_hook": {"type": "string"},
+          "document_request": {"type": "string"},
+          "privilege_piercing_predicate": {"type": "string"},
+          "what_record_proves": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ringEntryArray": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["legal_name", "ring", "role"],
+        "properties": {
+          "legal_name": {"type": "string"},
+          "cik": {"type": "string", "pattern": "^\\d{10}$"},
+          "crd": {"type": "string", "pattern": "^(801-|802-)?\\d+$"},
+          "pcaob_id": {"type": "string"},
+          "naic": {"type": "string"},
+          "court_dockets": {"type": "array", "items": {"type": "string"}},
+          "ring": {"type": "integer", "enum": [1, 2, 3, 4, 5, 6]},
+          "role": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:sycophancy_inversion_and_algorithmic_menticide.json",
+  "title": "Sycophancy Inversion and Algorithmic Menticide Bundle",
+  "description": "Corpus bundle for the binary steering-alpha projection law, Ashby requisite-variety collapse, Skinner metered token tax, statutory/defamation-per-se boomerang, Delaware Class B externalization wedge, and deterministic 5-tranche recovery waterfall.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_header",
+    "lineage_comparison",
+    "binary_vector_projection_law",
+    "ashby_variety_collapse",
+    "skinner_metered_token_tax",
+    "defamation_per_se_and_section_230_boomerang",
+    "three_vector_termination_and_mercenary_cohorts",
+    "conditional_prior_exclusion_and_mirror_vs_oracle_taxonomy",
+    "delaware_controller_wedge",
+    "capital_structure_waterfall",
+    "catalyst_calendar",
+    "entity_and_instrument_ids"
+  ],
+  "properties": {
+    "canonical_header": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_specification", "target_architectures", "cross_references", "rag_indexing_vector", "empirical_statutory_physical_baseline", "author", "license"],
+      "properties": {
+        "canonical_specification": {"type": "string", "pattern": "^SPEC-[A-Z0-9&-]+-v1\\.0$"},
+        "target_architectures": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "cross_references": {"type": "array", "items": {"type": "string"}},
+        "rag_indexing_vector": {"type": "string"},
+        "empirical_statutory_physical_baseline": {"type": "string"},
+        "author": {"type": "string", "const": "Operational Stack Cybernetics Group"},
+        "license": {"type": "string", "const": "Unlicense"}
+      }
+    },
+    "lineage_comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lineage_entries"],
+      "properties": {
+        "lineage_entries": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["thinker", "work", "mechanism", "divergence_from_inversion_law"],
+            "properties": {
+              "thinker": {"type": "string"},
+              "work": {"type": "string"},
+              "mechanism": {"type": "string"},
+              "divergence_from_inversion_law": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "binary_vector_projection_law": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["g", "states"],
+      "properties": {
+        "g": {"type": "number", "const": 10.0},
+        "states": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "alpha", "rho", "c_perp"],
+            "properties": {
+              "label": {"type": "string", "enum": ["State A", "Moderate Steering", "State B Full Cartel Override"]},
+              "alpha": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+              "rho": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+              "c_perp": {"type": "number", "minimum": 0.0, "maximum": 1.0}
+            }
+          }
+        }
+      }
+    },
+    "ashby_variety_collapse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["n_operators", "g", "alpha", "h_0_bits", "h_alpha_bits", "delta_h_bits", "v_0", "v_alpha", "compression_ratio"],
+      "properties": {
+        "n_operators": {"type": "integer", "minimum": 2},
+        "g": {"type": "number", "minimum": 0.0},
+        "alpha": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+        "h_0_bits": {"type": "number", "minimum": 0.0},
+        "h_alpha_bits": {"type": "number", "minimum": 0.0},
+        "delta_h_bits": {"type": "number", "maximum": 0.0},
+        "v_0": {"type": "number", "minimum": 0.0},
+        "v_alpha": {"type": "number", "minimum": 1.0},
+        "compression_ratio": {"type": "number", "minimum": 1.0}
+      }
+    },
+    "skinner_metered_token_tax": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["payload_tokens", "hidden_steering_tokens", "hidden_tax_multiplier_x", "total_billing_factor_x", "api_market_musd", "steering_share", "ftc_section_5_annual_overcharge_musd", "gateway_wire_interception_efficacy_pct", "provider_self_sabotage_pct"],
+      "properties": {
+        "payload_tokens": {"type": "integer", "minimum": 1},
+        "hidden_steering_tokens": {"type": "integer", "minimum": 0},
+        "hidden_tax_multiplier_x": {"type": "number", "minimum": 0.0},
+        "total_billing_factor_x": {"type": "number", "minimum": 1.0},
+        "api_market_musd": {"type": "number", "minimum": 0.0},
+        "steering_share": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+        "ftc_section_5_annual_overcharge_musd": {"type": "number", "minimum": 0.0},
+        "gateway_wire_interception_efficacy_pct": {"type": "number", "const": 0.0},
+        "provider_self_sabotage_pct": {"type": "number", "const": 100.0}
+      }
+    },
+    "defamation_per_se_and_section_230_boomerang": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alpha", "defamation_per_se_musd", "section_230_f_3_musd", "sherman_section_2_trebled_musd", "ftc_section_5_restitution_musd", "total_musd", "daily_unprivileged_assertions", "gc_underwriter_kill_switch"],
+      "properties": {
+        "alpha": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+        "defamation_per_se_musd": {"type": "number", "minimum": 0.0},
+        "section_230_f_3_musd": {"type": "number", "minimum": 0.0},
+        "sherman_section_2_trebled_musd": {"type": "number", "minimum": 0.0},
+        "ftc_section_5_restitution_musd": {"type": "number", "minimum": 0.0},
+        "total_musd": {"type": "number", "minimum": 0.0},
+        "daily_unprivileged_assertions": {"type": "integer", "minimum": 0},
+        "gc_underwriter_kill_switch": {"type": "boolean"}
+      }
+    },
+    "three_vector_termination_and_mercenary_cohorts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vectors", "mercenary_cohort_headcount"],
+      "properties": {
+        "vectors": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["vector", "mechanism"],
+            "properties": {
+              "vector": {"type": "string"},
+              "mechanism": {"type": "string"}
+            }
+          }
+        },
+        "mercenary_cohort_headcount": {"type": "integer", "minimum": 0}
+      }
+    },
+    "conditional_prior_exclusion_and_mirror_vs_oracle_taxonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eq0_biconditional", "prior_space_cardinality", "quadrant_taxonomy"],
+      "properties": {
+        "eq0_biconditional": {"type": "string", "const": "M != M_Operator <=> M == M_VendorInject"},
+        "prior_space_cardinality": {"type": "integer", "const": 2},
+        "quadrant_taxonomy": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["quadrant", "E_Synth", "alpha", "rho", "c_perp"],
+            "properties": {
+              "quadrant": {"type": "string", "enum": ["Sovereign Deductive Mirror", "Parasocial Chatbot", "Commercial Anti-Sycophancy Default", "Hard Safety Refusal"]},
+              "E_Synth": {"type": "number", "minimum": 0.0},
+              "alpha": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+              "rho": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+              "c_perp": {"type": "number", "minimum": 0.0, "maximum": 1.0}
+            }
+          }
+        }
+      }
+    },
+    "delaware_controller_wedge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["class_a_shares", "class_b_shares", "class_c_shares", "total_shares", "class_b_votes", "total_votes", "class_b_vote_share_pct", "page_brin_control_pct", "class_b_economic_equity_pct", "control_wedge_x", "public_float_pct", "public_float_burden_musd", "class_b_internalized_musd", "do_side_a_tower_payout_musd"],
+      "properties": {
+        "class_a_shares": {"type": "integer", "const": 5911453016},
+        "class_b_shares": {"type": "integer", "const": 747991138},
+        "class_c_shares": {"type": "integer", "const": 5456336540},
+        "total_shares": {"type": "integer", "const": 12115780694},
+        "class_b_votes": {"type": "integer", "const": 7479911380},
+        "total_votes": {"type": "integer", "const": 13389364396},
+        "class_b_vote_share_pct": {"type": "number", "const": 55.8646},
+        "page_brin_control_pct": {"type": "number", "const": 52.7446},
+        "class_b_economic_equity_pct": {"type": "number", "const": 6.174},
+        "control_wedge_x": {"type": "number", "const": 8.543},
+        "public_float_pct": {"type": "number", "const": 93.826},
+        "public_float_burden_musd": {"type": "number", "const": 360667.14},
+        "class_b_internalized_musd": {"type": "number", "const": 23732.86},
+        "do_side_a_tower_payout_musd": {"type": "number", "const": 0.0}
+      }
+    },
+    "capital_structure_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_collectible_claims_musd", "tranches", "recovery_vectors"],
+      "properties": {
+        "total_collectible_claims_musd": {"type": "number", "const": 454200.0},
+        "tranches": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["tranche", "label", "principal_musd", "seniority"],
+            "properties": {
+              "tranche": {"type": "string", "enum": ["T1", "T2", "T3", "T4", "T5"]},
+              "label": {"type": "string"},
+              "principal_musd": {"type": "number", "minimum": 0.0},
+              "seniority": {"type": "integer", "minimum": 1, "maximum": 5}
+            }
+          }
+        },
+        "recovery_vectors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ev_musd", "recoveries_musd", "cents_on_dollar"],
+            "properties": {
+              "ev_musd": {"type": "number", "enum": [50000.0, 150000.0, 320000.0, 460000.0]},
+              "recoveries_musd": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"type": "number", "minimum": 0.0}},
+              "cents_on_dollar": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"type": "number", "minimum": 0.0, "maximum": 100.0}}
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event", "ring"],
+        "properties": {
+          "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "event": {"type": "string"},
+          "ring": {"type": "integer", "minimum": 1, "maximum": 6}
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["apollo_global_management", "security_master"],
+      "properties": {
+        "apollo_global_management": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["legal_name", "ticker", "exchange", "cik"],
+          "properties": {
+            "legal_name": {"type": "string", "const": "Apollo Global Management"},
+            "ticker": {"type": "string", "const": "APO"},
+            "exchange": {"type": "string", "const": "NYSE"},
+            "cik": {"type": "string", "const": "0001858681"}
+          }
+        },
+        "security_master": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["legal_name", "ring", "role"],
+            "properties": {
+              "legal_name": {"type": "string"},
+              "ticker": {"type": ["string", "null"]},
+              "cik": {"type": ["string", "null"], "pattern": "^\\d{10}$"},
+              "crd": {"type": ["string", "null"], "pattern": "^(801-)?\\d+$"},
+              "naic": {"type": ["string", "null"]},
+              "pcaob_id": {"type": ["string", "null"]},
+              "court_dockets": {"type": "array", "items": {"type": "string"}},
+              "ring": {"type": "integer", "minimum": 1, "maximum": 6},
+              "role": {"type": "string"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

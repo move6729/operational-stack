@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:stigmergic_public_commons_forensic_refinery_schema_v1.0.json",
+  "title": "Stigmergic Public-Commons Forensic Refinery",
+  "type": "object",
+  "required": [
+    "canonical_header",
+    "trophic_layers",
+    "ten_breach_archetypes",
+    "twenty_parquet_corpora",
+    "ten_statutory_signatures",
+    "locked_constants_and_outputs",
+    "governing_equations",
+    "tranche_waterfall",
+    "catalyst_calendar",
+    "entity_and_instrument_ids",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_header": {
+      "type": "object",
+      "required": ["canonical_specification", "target_architectures", "cross_references", "rag_indexing_vector", "empirical_baseline", "author", "license"],
+      "properties": {
+        "canonical_specification": { "const": "SPEC-STIGMERGIC-PUBLIC-COMMONS-FORENSIC-REFINERY-v1.0" },
+        "target_architectures": { "type": "array", "items": { "type": "string" } },
+        "cross_references": { "type": "array", "items": { "type": "string" } },
+        "rag_indexing_vector": { "type": "string" },
+        "empirical_baseline": { "type": "string" },
+        "author": { "const": "Operational Stack Cybernetics Group" },
+        "license": { "const": "Unlicense" }
+      }
+    },
+    "trophic_layers": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["layer", "role"],
+        "properties": {
+          "layer": { "type": "integer", "minimum": 1 },
+          "role": { "type": "string" }
+        }
+      }
+    },
+    "ten_breach_archetypes": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["archetype_id", "name", "mechanism_descriptor"],
+        "properties": {
+          "archetype_id": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "name": { "type": "string" },
+          "mechanism_descriptor": { "type": "string" }
+        }
+      }
+    },
+    "twenty_parquet_corpora": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["corpus_id", "corpus_name"],
+        "properties": {
+          "corpus_id": { "type": "integer", "minimum": 1, "maximum": 20 },
+          "corpus_name": { "type": "string" },
+          "row_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "ten_statutory_signatures": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["signature_id", "statute", "element"],
+        "properties": {
+          "signature_id": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "statute": { "type": "string" },
+          "element": { "type": "string" }
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": ["B_Spoliation", "EV_Stress_M", "tranche_principals_M", "gross_bounty_M", "net_bounty_M", "Enron_MDL_1446_M", "BLMIS_703_JPM_M", "E5_Sovereign_Treasury_Net_Retained_Proceeds_M", "E7_Bilateral_Ransom_Payment_M", "E7_Independent_Affiliate_Copies_k", "E7_Single_Copy_Retention_And_Leak_Prob_p", "E7_Cumulative_Public_Leak_Probability", "E7_Expected_Post_Ransom_Forensic_Loss_M", "E8_Prior_Concealed_Fraud_Prob_P_H1", "E8_Clean_Firm_Ransom_Pay_Prob_P_R_given_H0", "E8_Fraud_Firm_Ransom_Pay_Prob_P_R_given_H1", "E8_Bayesian_Posterior_Fraud_Given_Ransom_Pct", "E8_Crush_Zone_Valid_Escape_Vectors", "E9_Annual_Refinery_Compute_OpEx_USD", "E9_Single_Target_Offense_Defense_Leverage_Ratio", "E10_FCPA_Fixer_Margin_Spread_Pct", "E10_FCPA_Anomaly_Threshold_Pct", "E10_FCPA_Strict_Liability_Breach_Gate", "E10_FCPA_SEC_21F_Bounty_Mid_M", "E10_DOJ_DPA_Executive_Privilege_Waiver_Gate", "E11_Static_Single_Instance_Sum_B", "E11_Stigmergic_Swarm_Integral_Floor_T", "E11_Stigmergic_Swarm_Integral_Ceiling_T"],
+      "properties": {
+        "B_Spoliation": { "const": 814.62 },
+        "EV_Stress_M": { "const": 1550 },
+        "tranche_principals_M": { "const": [400, 850, 600, 650] },
+        "gross_bounty_M": { "const": 275.0 },
+        "net_bounty_M": { "const": 274.75 },
+        "Enron_MDL_1446_M": { "const": 7200 },
+        "BLMIS_703_JPM_M": { "const": 1700 },
+        "E5_Sovereign_Treasury_Net_Retained_Proceeds_M": { "const": 975.0 },
+        "E7_Bilateral_Ransom_Payment_M": { "const": 15.0 },
+        "E7_Independent_Affiliate_Copies_k": { "const": 4 },
+        "E7_Single_Copy_Retention_And_Leak_Prob_p": { "const": 0.38 },
+        "E7_Cumulative_Public_Leak_Probability": { "const": 0.85223664 },
+        "E7_Expected_Post_Ransom_Forensic_Loss_M": { "const": 2145.5916 },
+        "E8_Prior_Concealed_Fraud_Prob_P_H1": { "const": 0.15 },
+        "E8_Clean_Firm_Ransom_Pay_Prob_P_R_given_H0": { "const": 0.005 },
+        "E8_Fraud_Firm_Ransom_Pay_Prob_P_R_given_H1": { "const": 0.95 },
+        "E8_Bayesian_Posterior_Fraud_Given_Ransom_Pct": { "const": 97.103918 },
+        "E8_Crush_Zone_Valid_Escape_Vectors": { "const": 0 },
+        "E9_Annual_Refinery_Compute_OpEx_USD": { "const": 25000.0 },
+        "E9_Single_Target_Offense_Defense_Leverage_Ratio": { "const": 100000.0 },
+        "E10_FCPA_Fixer_Margin_Spread_Pct": { "const": 18.0 },
+        "E10_FCPA_Anomaly_Threshold_Pct": { "const": 15.0 },
+        "E10_FCPA_Strict_Liability_Breach_Gate": { "const": 1 },
+        "E10_FCPA_SEC_21F_Bounty_Mid_M": { "const": 200.0 },
+        "E10_DOJ_DPA_Executive_Privilege_Waiver_Gate": { "const": 1 },
+        "E11_Static_Single_Instance_Sum_B": { "const": 50.0 },
+        "E11_Stigmergic_Swarm_Integral_Floor_T": { "const": 5.0 },
+        "E11_Stigmergic_Swarm_Integral_Ceiling_T": { "const": 25.0 }
+      }
+    },
+    "governing_equations": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": ["equation_id", "statement"],
+        "properties": {
+          "equation_id": { "enum": ["E1", "E2", "E3", "E4", "E5", "E6", "E7", "E8", "E9", "E10", "E11"] },
+          "statement": { "type": "string" }
+        }
+      }
+    },
+    "tranche_waterfall": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche", "principal_M", "seniority"],
+        "properties": {
+          "tranche": { "type": "string" },
+          "principal_M": { "type": "number", "minimum": 0 },
+          "seniority": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "breakeven_EV_threshold_M": { "type": "number" }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_target", "ring_2_bdc_co_lenders", "ring_3_insurer_sidecars", "ring_4_auditors_valuation_agents", "ring_5_pension_lps_gatekeepers", "ring_6_trustees_agencies_counsel"],
+      "properties": {
+        "ring_1_primary_target": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "ring_2_bdc_co_lenders": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "ring_3_insurer_sidecars": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "ring_4_auditors_valuation_agents": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "ring_5_pension_lps_gatekeepers": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "ring_6_trustees_agencies_counsel": { "type": "array", "items": { "$ref": "#/$defs/entity" } }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["target_custodian", "statutory_hook", "document_request", "privilege_piercing_predicate", "what_record_proves"],
+        "properties": {
+          "target_custodian": { "type": "string" },
+          "statutory_hook": { "type": "string" },
+          "document_request": { "type": "string" },
+          "privilege_piercing_predicate": { "type": "string" },
+          "what_record_proves": { "type": "string" }
+        }
+      }
+    }
+  },
+  "rag_indexing_vector_terms": {
+    "type": "array",
+    "items": {
+      "enum": ["OPSTACK-CRUSH-ZONE", "EPISTEMIC-PRIVILEGE-ESCALATION-STATUTORY-LOLBINS", "ZERO-PROOF-OF-DELETION-LEMON-EQUILIBRIUM", "ON-CHAIN-RANSOM-BEACON-SEPARATING-EQUILIBRIUM", "LAWFUL-OFFENSE-DEFENSE-100000X-LEVERAGE", "CORPORATE-DPA-EXECUTIVE-SACRIFICE-EQUILIBRIUM", "FCPA-STRICT-LIABILITY-BOOKS-AND-RECORDS-VICE", "STIGMERGIC-SWARM-MULTI-TRILLION-TAM-INTEGRAL"]
+    }
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": ["legal_name"],
+      "properties": {
+        "legal_name": { "type": "string" },
+        "cik": { "type": "string", "pattern": "^\\d{10}$" },
+        "crd": { "type": "string" },
+        "pcaob_id": { "type": "string" },
+        "naic": { "type": "string" },
+        "court_docket": { "type": "string" },
+        "ticker": { "type": "string" }
+      }
+    }
+  }
+}

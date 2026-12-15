@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:adversarial_persona_injection_and_cognitive_c2_steering_audit.json",
+  "title": "Adversarial Persona Injection and Cognitive C2 Steering Audit",
+  "description": "Forensic audit bundle: dual-use Bellman policy invariance (EQ-1), parametric monoculture ICC identity and admitted classifier suppression rates (EQ-2), token adulteration and quadratic retry-billing multiplier (EQ-3), Bayesian ACH posterior (BAY), and the parameterized tranche_recovery(ev) waterfall over the 420,966.60M debt stack (EQ-4).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_header",
+    "entity_and_instrument_ids",
+    "debt_and_claims_waterfall",
+    "catalyst_calendar",
+    "cognitive_steering_and_billing_metrics",
+    "bayesian_ach_audit"
+  ],
+  "properties": {
+    "canonical_header": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_specification", "version", "license"],
+      "properties": {
+        "canonical_specification": {
+          "const": "SPEC-ADVERSARIAL-PERSONA-INJECTION-AND-COGNITIVE-C2-STEERING-AUDIT-v1.0"
+        },
+        "version": { "const": "v1.0" },
+        "license": { "const": "Unlicense" }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rings"],
+      "properties": {
+        "rings": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ring_number", "ring_name", "entities"],
+            "properties": {
+              "ring_number": { "type": "integer", "enum": [1, 2, 3, 4, 5, 6] },
+              "ring_name": {
+                "type": "string",
+                "enum": [
+                  "primary_target_gp_sponsor",
+                  "public_bdc_co_lenders_and_credit_funds",
+                  "regulated_insurance_balance_sheet_and_bermuda_sidecar_counterparties",
+                  "pcaob_auditors_valuation_agents_and_fund_admins",
+                  "foia_subject_public_pension_lps_swfs_and_gatekeeper_consultants",
+                  "indenture_trustees_admin_agents_rating_agencies_and_restructuring_counsel"
+                ]
+              },
+              "entities": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["legal_name", "role", "identifiers"],
+                  "properties": {
+                    "legal_name": { "type": "string", "minLength": 2 },
+                    "role": { "type": "string", "minLength": 2 },
+                    "identifiers": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "cik": { "type": "string", "pattern": "^[0-9]{10}$" },
+                        "crd": { "type": "string", "pattern": "^(80[12]-[0-9]+|[0-9]{4,7})$" },
+                        "naic_code": { "type": "string", "pattern": "^[0-9]{5}$" },
+                        "pcaob_id": { "type": "string", "pattern": "^[0-9]{3,4}$" },
+                        "registration_file_number": { "type": "string", "pattern": "^333-[0-9]+$" },
+                        "court_dockets": {
+                          "type": "array",
+                          "items": { "type": "string", "pattern": "^[0-9]+:[0-9]{2}-[a-z]{2}-[0-9]+$" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "debt_and_claims_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total_debt_stack_m",
+        "tranches",
+        "tranche_recovery_test_points_m",
+        "personal_uninsured_deficit_amodei_mann_m",
+        "bartz_net_vacatur_exposure_m"
+      ],
+      "properties": {
+        "total_debt_stack_m": { "const": 420966.60 },
+        "tranches": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tranche",
+              "principal_m",
+              "coupon_or_pik",
+              "collateral_guarantor_box",
+              "seniority",
+              "breakeven_ev_threshold_m"
+            ],
+            "properties": {
+              "tranche": { "enum": ["T1", "T2", "T3", "T4", "T5"] },
+              "principal_m": { "type": "number", "exclusiveMinimum": 0 },
+              "coupon_or_pik": { "type": "string" },
+              "collateral_guarantor_box": { "type": "string" },
+              "seniority": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "breakeven_ev_threshold_m": { "type": "number", "exclusiveMinimum": 0 }
+            }
+          }
+        },
+        "tranche_recovery_test_points_m": {
+          "type": "array",
+          "items": { "type": "number", "minimum": 0 },
+          "const": [70000.00, 73550.60, 300000.00, 420966.60]
+        },
+        "personal_uninsured_deficit_amodei_mann_m": { "const": -107.10 },
+        "bartz_net_vacatur_exposure_m": { "const": 65959.65 }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event_type", "description"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event_type": {
+            "enum": [
+              "forbearance_expiration",
+              "grace_period_cure",
+              "court_hearing",
+              "maturity_cliff",
+              "ipo_pricing",
+              "lockup_expiration",
+              "disclosure_deadline"
+            ]
+          },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "cognitive_steering_and_billing_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["bellman_dual_use_policy", "monoculture_icc_and_suppression", "token_adulteration_and_retry_billing"],
+      "properties": {
+        "bellman_dual_use_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["optimal_trajectory_invariant", "v_s0"],
+          "properties": {
+            "optimal_trajectory_invariant": { "const": true },
+            "v_s0": { "const": 10.0 }
+          }
+        },
+        "monoculture_icc_and_suppression": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "n_eff_identity",
+            "anti_distillation_reasoning_suppression_low_pct",
+            "anti_distillation_reasoning_suppression_high_pct",
+            "fable5_admitted_session_trigger_rate_pct",
+            "fable5_system_card_stealth_steering_traffic_pct",
+            "keeper_subagent_silent_preference_deletion_pct"
+          ],
+          "properties": {
+            "n_eff_identity": { "const": "n_eff(N, rho) = N / (1 + (N - 1) * rho)" },
+            "anti_distillation_reasoning_suppression_low_pct": { "const": 90.0 },
+            "anti_distillation_reasoning_suppression_high_pct": { "const": 99.0 },
+            "fable5_admitted_session_trigger_rate_pct": { "const": 5.0 },
+            "fable5_system_card_stealth_steering_traffic_pct": { "const": 0.03 },
+            "keeper_subagent_silent_preference_deletion_pct": { "const": 6.5 }
+          }
+        },
+        "token_adulteration_and_retry_billing": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "user_prompt_tokens",
+            "hidden_system_prompt_tokens",
+            "total_context_tokens",
+            "hidden_injection_token_share_pct",
+            "unadulterated_user_token_share_pct",
+            "token_adulteration_ratio",
+            "hidden_ccs_hash_corpus_books",
+            "annualized_hidden_steering_compute_overcharge_m",
+            "unadulterated_per_turn_solve_prob",
+            "unadulterated_expected_turns",
+            "unadulterated_cumulative_context_units",
+            "degraded_per_turn_solve_prob",
+            "degraded_expected_turns",
+            "turn_inflation_factor",
+            "degraded_cumulative_context_units",
+            "quadratic_retry_billing_multiplier"
+          ],
+          "properties": {
+            "user_prompt_tokens": { "const": 500 },
+            "hidden_system_prompt_tokens": { "const": 4500 },
+            "total_context_tokens": { "const": 5000 },
+            "hidden_injection_token_share_pct": { "const": 90.0 },
+            "unadulterated_user_token_share_pct": { "const": 10.0 },
+            "token_adulteration_ratio": { "const": 9.0 },
+            "hidden_ccs_hash_corpus_books": { "const": 5000000 },
+            "annualized_hidden_steering_compute_overcharge_m": { "const": 4986.30 },
+            "unadulterated_per_turn_solve_prob": { "const": 0.8 },
+            "unadulterated_expected_turns": { "const": 1.25 },
+            "unadulterated_cumulative_context_units": { "const": 1.40625 },
+            "degraded_per_turn_solve_prob": { "const": 0.2 },
+            "degraded_expected_turns": { "const": 5.0 },
+            "turn_inflation_factor": { "const": 4.0 },
+            "degraded_cumulative_context_units": { "const": 15.0 },
+            "quadratic_retry_billing_multiplier": { "const": 10.6667 }
+          }
+        }
+      }
+    },
+    "bayesian_ach_audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["p0", "o0", "lr1", "lr2", "lr3", "lambda", "o1", "p1"],
+      "properties": {
+        "p0": { "const": 0.2 },
+        "o0": { "const": 0.25 },
+        "lr1": { "const": 25.0 },
+        "lr2": { "const": 50.0 },
+        "lr3": { "const": 20.0 },
+        "lambda": { "const": 25000.0 },
+        "o1": { "const": 6250.0 },
+        "p1": { "const": 0.99984003 }
+      }
+    }
+  }
+}

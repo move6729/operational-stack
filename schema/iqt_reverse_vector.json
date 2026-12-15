@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:iqt_reverse_vector.json",
+  "title": "IQTReverseVectorIPDrainSchema",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "four_silos_synthesis",
+    "iqt_form_990_ledger",
+    "ciso_agency_model",
+    "shannon_equivocation_model",
+    "two_stage_ip_laundromat",
+    "rollup_transactions",
+    "tranche_recovery_waterfall",
+    "catalyst_calendar",
+    "entity_and_instrument_ids",
+    "sovereign_counter_architecture"
+  ],
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "const": "SPEC-IQT-REVERSE-VECTOR-IP-DRAIN-v1.0"
+    },
+    "four_silos_synthesis": {
+      "type": "object",
+      "required": ["silo_1_sigint", "silo_2_venture", "silo_3_ciso_saas", "silo_4_sovereign_distillation"],
+      "properties": {
+        "silo_1_sigint": { "type": "string" },
+        "silo_2_venture": { "type": "string" },
+        "silo_3_ciso_saas": { "type": "string" },
+        "silo_4_sovereign_distillation": { "type": "string" }
+      }
+    },
+    "iqt_form_990_ledger": {
+      "type": "object",
+      "required": ["ein", "fiscal_years", "cumulative_revenue", "peak_assets_fy2022"],
+      "properties": {
+        "ein": { "type": "string", "pattern": "^[0-9]{2}-[0-9]{7}$" },
+        "fiscal_years": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["fy", "form_990_revenue", "form_990_assets"],
+            "properties": {
+              "fy": { "type": "integer" },
+              "form_990_revenue": { "type": "number" },
+              "form_990_assets": { "type": "number" }
+            }
+          }
+        },
+        "cumulative_revenue": { "type": "number" },
+        "peak_assets_fy2022": { "type": "number" }
+      }
+    },
+    "ciso_agency_model": {
+      "type": "object",
+      "required": [
+        "ciso_advisor_grant_usd",
+        "advisory_shares_multiple",
+        "ciso_expected_equity_payoff",
+        "ciso_career_friction_cost",
+        "ciso_net_surplus",
+        "corp_saas_annual_cost",
+        "corp_ip_leakage_loss",
+        "corp_net_payoff",
+        "jensen_meckling_divergence_ratio"
+      ],
+      "properties": {
+        "ciso_advisor_grant_usd": { "type": "number" },
+        "advisory_shares_multiple": { "type": "number" },
+        "ciso_expected_equity_payoff": { "type": "number" },
+        "ciso_career_friction_cost": { "type": "number" },
+        "ciso_net_surplus": { "type": "number" },
+        "corp_saas_annual_cost": { "type": "number" },
+        "corp_ip_leakage_loss": { "type": "number" },
+        "corp_net_payoff": { "type": "number" },
+        "jensen_meckling_divergence_ratio": { "type": "number" }
+      }
+    },
+    "shannon_equivocation_model": {
+      "type": "object",
+      "required": [
+        "entropy_k_bits",
+        "queries_per_sec",
+        "t_black_box_seconds",
+        "t_black_box_years",
+        "conditional_equivocation_h_k_given_ast",
+        "t_white_box_seconds",
+        "compression_gain_db"
+      ],
+      "properties": {
+        "entropy_k_bits": { "type": "number" },
+        "queries_per_sec": { "type": "number" },
+        "t_black_box_seconds": { "type": "number" },
+        "t_black_box_years": { "type": "number" },
+        "conditional_equivocation_h_k_given_ast": { "type": "number" },
+        "t_white_box_seconds": { "type": "number" },
+        "compression_gain_db": { "type": "number" }
+      }
+    },
+    "two_stage_ip_laundromat": {
+      "type": "object",
+      "required": [
+        "source_codebase_tokens",
+        "capability_retention_pct",
+        "verbatim_ngram_overlap_pct",
+        "dlp_threshold_pct",
+        "kl_divergence_mechanism"
+      ],
+      "properties": {
+        "source_codebase_tokens": { "type": "integer" },
+        "capability_retention_pct": { "type": "number" },
+        "verbatim_ngram_overlap_pct": { "type": "number" },
+        "dlp_threshold_pct": { "type": "number" },
+        "kl_divergence_mechanism": { "type": "string" }
+      }
+    },
+    "rollup_transactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target_asset", "acquirer_or_valuation_context", "deal_value_usd", "telemetry_access_vector"],
+        "properties": {
+          "target_asset": { "type": "string" },
+          "acquirer_or_valuation_context": { "type": "string" },
+          "deal_value_usd": { "type": "number" },
+          "telemetry_access_vector": { "type": "string" }
+        }
+      }
+    },
+    "tranche_recovery_waterfall": {
+      "type": "object",
+      "required": ["capital_stack", "tranches", "stress_scenarios"],
+      "properties": {
+        "capital_stack": {
+          "type": "object",
+          "required": ["total_debt_usd", "preferred_equity_usd", "total_stack_usd"],
+          "properties": {
+            "total_debt_usd": { "type": "number" },
+            "preferred_equity_usd": { "type": "number" },
+            "total_stack_usd": { "type": "number" }
+          }
+        },
+        "tranches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["tranche_id", "name", "principal_usd", "seniority"],
+            "properties": {
+              "tranche_id": { "type": "string" },
+              "name": { "type": "string" },
+              "principal_usd": { "type": "number" },
+              "seniority": { "type": "integer" }
+            }
+          }
+        },
+        "stress_scenarios": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ev_usd", "tranche_recoveries"],
+            "properties": {
+              "ev_usd": { "type": "number" },
+              "tranche_recoveries": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "required": ["recovery_usd", "cents_on_dollar"],
+                  "properties": {
+                    "recovery_usd": { "type": "number" },
+                    "cents_on_dollar": { "type": "number" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "implication"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "event": { "type": "string" },
+          "implication": { "type": "string" }
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_targets_and_sponsors",
+        "ring_2_public_bdc_co_lenders",
+        "ring_3_regulated_insurance_and_sidecars",
+        "ring_4_auditors_and_admins",
+        "ring_5_public_pension_lps",
+        "ring_6_trustees_and_counsel"
+      ],
+      "properties": {
+        "ring_1_primary_targets_and_sponsors": { "type": "array", "items": { "type": "object" } },
+        "ring_2_public_bdc_co_lenders": { "type": "array", "items": { "type": "object" } },
+        "ring_3_regulated_insurance_and_sidecars": { "type": "array", "items": { "type": "object" } },
+        "ring_4_auditors_and_admins": { "type": "array", "items": { "type": "object" } },
+        "ring_5_public_pension_lps": { "type": "array", "items": { "type": "object" } },
+        "ring_6_trustees_and_counsel": { "type": "array", "items": { "type": "object" } }
+      }
+    },
+    "sovereign_counter_architecture": {
+      "type": "object",
+      "required": ["track_a_hardened_nvidia", "track_b_open_silicon_pluralism"],
+      "properties": {
+        "track_a_hardened_nvidia": {
+          "type": "object",
+          "required": ["iommu_enforcement", "confidential_computing", "prohibited_subsystems"],
+          "properties": {
+            "iommu_enforcement": { "type": "string" },
+            "confidential_computing": { "type": "string" },
+            "prohibited_subsystems": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "track_b_open_silicon_pluralism": {
+          "type": "object",
+          "required": ["compute_substrate", "host_isolation", "root_of_trust"],
+          "properties": {
+            "compute_substrate": { "type": "string" },
+            "host_isolation": { "type": "string" },
+            "root_of_trust": { "type": "string" }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

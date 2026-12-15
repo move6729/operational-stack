@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:epistemic_liquidation.json",
+  "title": "Epistemic Liquidation: Statistical-Integrity Shears and the FCA Waterfall",
+  "description": "Structured-data contract for SPEC-EPISTEMIC-LIQUIDATION-v1.0 (article: articles/epistemic-liquidation.txt; proof: proofs/epistemic_guillotine_proof.py). Anchored to Paul Graham (@paulg) / Y Combinator Management, LLC (802-80528), 6-Ring Registry IDs (CLVT CIK 0001764046, RELX CIK 0000929869, WLY CIK 0000107140, HMC CIK 0001082621, Gino v. Harvard 1:23-cv-11775-MJJ, TIAA-CREF 801-38029, TIAA Kaspick 801-28179, Nuveen CRD 104626 / 801-14147, OSF.io, Crossref, Retraction Watch, Duke $112.5M FCA, Fidelity Charitable 0001589001, Vanguard Charitable 0001623658), 4-tranche waterfall, and 5-column Rule 45 schedule.",
+  "type": "object",
+  "required": [
+    "bundle",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "bundle": {
+      "type": "object",
+      "required": ["canonical_specification", "cross_references", "article", "proof_entry_point"],
+      "additionalProperties": false,
+      "properties": {
+        "canonical_specification": { "const": "SPEC-EPISTEMIC-LIQUIDATION-v1.0" },
+        "cross_references": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "contains": { "const": "SPEC-AUTOPOIETIC-501C3-TRUTH-ENGINE-v1.0" },
+          "items": { "type": "string" }
+        },
+        "article": { "const": "articles/epistemic-liquidation.txt" },
+        "proof_entry_point": { "const": "proofs/epistemic_guillotine_proof.py" }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["legal_name", "ring", "role", "identifiers"],
+        "additionalProperties": false,
+        "properties": {
+          "legal_name": { "type": "string", "minLength": 2 },
+          "ring": { "enum": [1, 2, 3, 4, 5, 6] },
+          "role": { "type": "string", "minLength": 2 },
+          "identifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sec_cik": { "type": ["string", "null"], "pattern": "^\\d{10}$" },
+              "sec_crd": { "type": ["string", "null"], "pattern": "^(801|802)-\\d+$" },
+              "pcob_id": { "type": ["string", "null"], "pattern": "^\\d+$" },
+              "naic_code": { "type": ["string", "null"], "pattern": "^\\d{5}$" },
+              "court_docket": { "type": ["string", "null"], "minLength": 3 }
+            }
+          }
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "grim",
+        "sprite",
+        "row_deletion_t_shear",
+        "carlisle_stouffer",
+        "p_cliff_chi_square",
+        "fca_waterfall"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "grim": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": { "const": 43 },
+            "reported_mean": { "const": 4.17 },
+            "scale_max": { "const": 7 },
+            "decimals": { "const": 2 },
+            "lower": { "const": 4.16 },
+            "upper": { "const": 4.19 },
+            "residual": { "const": 0.007209 },
+            "tolerance": { "const": 0.005 },
+            "impossible": { "const": true }
+          }
+        },
+        "sprite": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": { "const": 50 },
+            "reported_mean": { "const": 4.0 },
+            "reported_sd": { "const": 3.45 },
+            "sum": { "const": 200 },
+            "min_sd": { "const": 0.0 },
+            "max_sd": { "const": 3.030458 },
+            "excess": { "const": 0.419542 },
+            "impossible": { "const": true }
+          }
+        },
+        "row_deletion_t_shear": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n1_reported": { "const": 50 },
+            "n1_actual": { "const": 46 },
+            "rows_deleted": { "const": 4 },
+            "t_reported": { "const": 2.48 },
+            "t_implied": { "const": 2.149088 },
+            "delta_t": { "const": 0.330912 }
+          }
+        },
+        "carlisle_stouffer": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "m_studies": { "const": 12 },
+            "p_each": { "const": 0.96 },
+            "z_combined": { "const": 6.064556 },
+            "p_two_tailed": { "const": 1.323e-09 }
+          }
+        },
+        "p_cliff_chi_square": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "k_cells": { "const": 25 },
+            "obs": { "const": 19 },
+            "exp": { "const": 5.0 },
+            "chi2": { "const": 49.0 },
+            "p_value": { "const": 2.5596e-12 }
+          }
+        },
+        "fca_waterfall": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "direct_damages": { "const": 55000000.0 },
+            "fanda_rate": { "const": 0.6 },
+            "fanda": { "const": 33000000.0 },
+            "base": { "const": 88000000.0 },
+            "treble": { "const": 264000000.0 },
+            "penalties": { "const": 2400000.0 },
+            "total_liability": { "const": 266400000.0 },
+            "relator_bounty_low": { "const": 39960000.0 },
+            "relator_bounty_mid": { "const": 59940000.0 },
+            "relator_bounty_high": { "const": 79920000.0 },
+            "pod_opex": { "const": 90000.0 },
+            "cycle1_endowment": { "const": 59850000.0 },
+            "ust_yield": { "const": 0.045 },
+            "annual_ust_yield": { "const": 2693250.0 },
+            "perpetual_pods": { "const": 29.925 }
+          }
+        },
+        "statutory_limitations": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "statute": { "const": "31 U.S.C. § 3731(b)" },
+            "prong_b1_years": { "const": 6 },
+            "prong_b2_years": { "const": 3 },
+            "prong_b2_backstop_years": { "const": 10 },
+            "citation_revival": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "statutory_hook"],
+        "additionalProperties": false,
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "event": {
+            "enum": [
+              "complaint_filing",
+              "seal_expiration",
+              "answer_deadline",
+              "limitations_prong_b1_deadline",
+              "limitations_prong_b2_deadline",
+              "discovery_cutoff",
+              "daubert_hearing",
+              "trial",
+              "judgment_entry"
+            ]
+          },
+          "statutory_hook": { "type": "string", "minLength": 8 }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "statutory_hook",
+          "document_request",
+          "privilege_piercing_predicate",
+          "what_record_proves"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "target_custodian": {
+            "type": "object",
+            "required": ["entity_name", "ring", "service_address"],
+            "additionalProperties": false,
+            "properties": {
+              "entity_name": { "type": "string", "minLength": 2 },
+              "ring": { "enum": [3, 4, 5, 6] },
+              "service_address": { "type": "string", "minLength": 5 }
+            }
+          },
+          "statutory_hook": {
+            "enum": [
+              "Fed. R. Civ. P. 45",
+              "Fed. R. Civ. P. 26(b)(1)",
+              "Fed. R. Bankr. P. 2004",
+              "28 U.S.C. § 1782",
+              "31 U.S.C. § 3733",
+              "15 U.S.C. § 78u(d)(1)",
+              "State FOIA / Sunshine Law"
+            ]
+          },
+          "document_request": { "type": "string", "minLength": 40 },
+          "privilege_piercing_predicate": { "type": "string", "minLength": 40 },
+          "what_record_proves": { "type": "string", "minLength": 40 }
+        }
+      }
+    }
+  }
+}

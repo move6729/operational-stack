@@ -1,0 +1,341 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:autopoietic_501c3_truth_engine_schema_v1.0.json",
+  "title": "Autopoietic501c3TruthEngineSchema",
+  "description": "Deterministic JSON schema for the Autopoietic 501(c)(3) Truth Engine, Madisonian Commercial Counter-Extraction, Four-Rail Statutory Bounty Capture, and Unkillable Non-Stock Endowment Architecture.",
+  "type": "object",
+  "required": [
+    "schema_metadata", "madisonian_donor_roi", "pod_opex_and_zero_inurement", "four_rail_bounty_capture",
+    "treasury_endowment_and_replication", "tranche_waterfall", "foia_fee_shifting", "ip_vault_isolation",
+    "hydra_mesh_survival", "dead_hand_charter_lock", "anti_pe_ocio_endowment_lock",
+    "swf_and_sovereign_deconfliction", "constitutional_judo_paradox",
+    "privesc_vmexit_leverage",
+    "ring_3_to_ring_minus_1_privesc_chain",
+    "terminal_phase_space_attractor",
+    "stigmergic_multi_hull_13_channel_matrix",
+    "host_preservation_decap_doctrine",
+    "lpa_key_person_capital_rescue",
+    "gp_principal_margin_cascade",
+    "statutory_stovepipe_and_fermi_singleton",
+    "ucc9607_subscription_line_foreclosure",
+    "humint_pretext_and_parallel_construction",
+    "swf_two_hull_fara_951_airlock",
+    "counter_cyclical_labor_supply",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "schema_metadata": {
+      "type": "object",
+      "required": ["version", "canonical_spec", "rfc8141_urn"],
+      "properties": {
+        "version": { "type": "string", "const": "v1.0" },
+        "canonical_spec": { "type": "string", "const": "SPEC-AUTOPOIETIC-501C3-TRUTH-ENGINE-v1.0" },
+        "rfc8141_urn": { "type": "string", "const": "urn:opstack:schema:autopoietic_501c3_truth_engine_schema_v1.0.json" }
+      }
+    },
+    "madisonian_donor_roi": {
+      "type": "object",
+      "required": ["seed_grant_gross_usd", "marginal_income_tax", "avoided_cap_gains_niit", "combined_tax_shield", "tax_savings_usd", "net_after_tax_cost_usd", "competitor_illegal_subsidy_eliminated_usd", "donor_ebitda_recapture_usd", "madisonian_private_roi_multiple"],
+      "properties": {
+        "seed_grant_gross_usd": { "type": "number", "const": 1000000.0 },
+        "marginal_income_tax": { "type": "number", "const": 0.37 },
+        "avoided_cap_gains_niit": { "type": "number", "const": 0.238 },
+        "combined_tax_shield": { "type": "number", "const": 0.608 },
+        "tax_savings_usd": { "type": "number", "const": 608000.0 },
+        "net_after_tax_cost_usd": { "type": "number", "const": 392000.0 },
+        "competitor_illegal_subsidy_eliminated_usd": { "type": "number", "const": 45000000.0 },
+        "donor_ebitda_recapture_usd": { "type": "number", "const": 18000000.0 },
+        "madisonian_private_roi_multiple": { "type": "number", "const": 45.9184 }
+      }
+    },
+    "pod_opex_and_zero_inurement": {
+      "type": "object",
+      "required": ["compute_opex_usd", "single_investigator_stipend_usd", "total_pod_opex_usd", "parent_hull_opex_usd", "legacy_foundation_opex_usd", "oligarchy_opex_compression_multiple", "private_inurement_usd", "irc_4958_excise_tax_usd", "irc_501c3_corp_tax_rate"],
+      "properties": {
+        "compute_opex_usd": { "type": "number", "const": 25000.0 },
+        "single_investigator_stipend_usd": { "type": "number", "const": 65000.0 },
+        "total_pod_opex_usd": { "type": "number", "const": 90000.0 },
+        "parent_hull_opex_usd": { "type": "number", "const": 250000.0 },
+        "legacy_foundation_opex_usd": { "type": "number", "const": 15000000.0 },
+        "oligarchy_opex_compression_multiple": { "type": "number", "const": 166.6667 },
+        "private_inurement_usd": { "type": "number", "const": 0.0 },
+        "irc_4958_excise_tax_usd": { "type": "number", "const": 0.0 },
+        "irc_501c3_corp_tax_rate": { "type": "number", "const": 0.0 }
+      }
+    },
+    "four_rail_bounty_capture": {
+      "type": "object",
+      "required": ["fca_3730_bounty_m", "irs_7623b_bounty_m", "sec_21f_bounty_m", "fincen_5323_bounty_m", "gross_bounty_inflow_m", "pod_annual_opex_m", "cycle_1_net_retained_endowment_m", "parent_hull_net_endowment_m", "for_profit_tax_rate", "for_profit_after_tax_retained_m", "tax_exempt_alpha_preserved_m", "parent_hull_tax_alpha_m"],
+      "properties": {
+        "fca_3730_bounty_m": { "type": "number", "const": 108.0 },
+        "irs_7623b_bounty_m": { "type": "number", "const": 78.75 },
+        "sec_21f_bounty_m": { "type": "number", "const": 52.0 },
+        "fincen_5323_bounty_m": { "type": "number", "const": 36.0 },
+        "gross_bounty_inflow_m": { "type": "number", "const": 274.75 },
+        "pod_annual_opex_m": { "type": "number", "const": 0.09 },
+        "cycle_1_net_retained_endowment_m": { "type": "number", "const": 274.66 },
+        "parent_hull_net_endowment_m": { "type": "number", "const": 274.50 },
+        "for_profit_tax_rate": { "type": "number", "const": 0.25 },
+        "for_profit_after_tax_retained_m": { "type": "number", "const": 205.995 },
+        "tax_exempt_alpha_preserved_m": { "type": "number", "const": 68.665 },
+        "parent_hull_tax_alpha_m": { "type": "number", "const": 68.625 }
+      }
+    },
+    "treasury_endowment_and_replication": {
+      "type": "object",
+      "required": ["treasury_yield_rate", "cycle_1_annual_treasury_yield_usd", "parent_hull_yield_usd", "perpetual_25k_compute_nodes", "perpetual_90k_investigator_pods", "hull_nodes", "hull_cells", "year_5_compounded_endowment_m", "year_5_hull_endowment_m"],
+      "properties": {
+        "treasury_yield_rate": { "type": "number", "const": 0.045 },
+        "cycle_1_annual_treasury_yield_usd": { "type": "number", "const": 12359700.0 },
+        "parent_hull_yield_usd": { "type": "number", "const": 12352500.0 },
+        "perpetual_25k_compute_nodes": { "type": "number", "const": 494.388 },
+        "perpetual_90k_investigator_pods": { "type": "number", "const": 137.33 },
+        "hull_nodes": { "type": "number", "const": 494.10 },
+        "hull_cells": { "type": "number", "const": 49.41 },
+        "year_5_compounded_endowment_m": { "type": "number", "const": 1525.0509 },
+        "year_5_hull_endowment_m": { "type": "number", "const": 1524.1627 }
+      }
+    },
+    "tranche_waterfall": {
+      "type": "object",
+      "required": ["tranche_principals_m", "total_debt_stack_m", "stressed_ev_m", "tranche_recoveries_m", "tranche_recovery_cents", "unrecorded_impairment_m"],
+      "properties": {
+        "tranche_principals_m": {
+          "type": "array",
+          "items": { "type": "number" },
+          "prefixItems": [
+            { "const": 400.0 },
+            { "const": 850.0 },
+            { "const": 600.0 },
+            { "const": 650.0 }
+          ]
+        },
+        "total_debt_stack_m": { "type": "number", "const": 2500.0 },
+        "stressed_ev_m": { "type": "number", "const": 1550.0 },
+        "tranche_recoveries_m": {
+          "type": "array",
+          "items": { "type": "number" },
+          "prefixItems": [
+            { "const": 400.0 },
+            { "const": 850.0 },
+            { "const": 300.0 },
+            { "const": 0.0 }
+          ]
+        },
+        "tranche_recovery_cents": {
+          "type": "array",
+          "items": { "type": "number" },
+          "prefixItems": [
+            { "const": 100.0 },
+            { "const": 100.0 },
+            { "const": 50.0 },
+            { "const": 0.0 }
+          ]
+        },
+        "unrecorded_impairment_m": { "type": "number", "const": 950.0 }
+      }
+    },
+    "foia_fee_shifting": {
+      "type": "object",
+      "required": ["foia_suits_won", "mean_fee_award_usd", "annual_foia_inflow_usd", "pod_opex_coverage_ratio", "hull_opex_coverage_ratio"],
+      "properties": {
+        "foia_suits_won": { "type": "integer", "const": 12 },
+        "mean_fee_award_usd": { "type": "number", "const": 85000.0 },
+        "annual_foia_inflow_usd": { "type": "number", "const": 1020000.0 },
+        "pod_opex_coverage_ratio": { "type": "number", "const": 11.3333 },
+        "hull_opex_coverage_ratio": { "type": "number", "const": 4.08 }
+      }
+    },
+    "ip_vault_isolation": {
+      "type": "object",
+      "required": ["shareholder_redemption_gate", "hostile_takeover_gate", "schedule_b_leak_gate", "prei_objective_shield_gate", "ip_vault_contagion_risk"],
+      "properties": {
+        "shareholder_redemption_gate": { "type": "integer", "const": 0 },
+        "hostile_takeover_gate": { "type": "integer", "const": 0 },
+        "schedule_b_leak_gate": { "type": "integer", "const": 0 },
+        "prei_objective_shield_gate": { "type": "integer", "const": 1 },
+        "ip_vault_contagion_risk": { "type": "number", "const": 0.0 }
+      }
+    },
+    "hydra_mesh_survival": {
+      "type": "object",
+      "required": ["pod_replacement_cost_usd", "target_biglaw_defense_burn_usd", "hydra_cost_asymmetry_ratio", "active_mesh_pods_k", "single_pod_procedural_halt_prob_p", "total_mesh_halt_probability", "mesh_survival_probability_pct"],
+      "properties": {
+        "pod_replacement_cost_usd": { "type": "number", "const": 92500.0 },
+        "target_biglaw_defense_burn_usd": { "type": "number", "const": 12000000.0 },
+        "hydra_cost_asymmetry_ratio": { "type": "number", "const": 129.7297 },
+        "active_mesh_pods_k": { "type": "integer", "const": 5 },
+        "single_pod_procedural_halt_prob_p": { "type": "number", "const": 0.08 },
+        "total_mesh_halt_probability": { "type": "number", "const": 0.0000032768 },
+        "mesh_survival_probability_pct": { "type": "number", "const": 99.999672 }
+      }
+    },
+    "dead_hand_charter_lock": {
+      "type": "object",
+      "required": ["discretionary_external_grant_cap_usd", "required_statutory_bounty_output_share_pct", "board_amendment_supermajority_gate", "post_founder_ideological_drift_allowance_usd", "automatic_gift_over_treasury_redirection_pct"],
+      "properties": {
+        "discretionary_external_grant_cap_usd": { "type": "number", "const": 0.0 },
+        "required_statutory_bounty_output_share_pct": { "type": "number", "const": 100.0 },
+        "board_amendment_supermajority_gate": { "type": "number", "const": 1.0 },
+        "post_founder_ideological_drift_allowance_usd": { "type": "number", "const": 0.0 },
+        "automatic_gift_over_treasury_redirection_pct": { "type": "number", "const": 100.0 }
+      }
+    },
+    "anti_pe_ocio_endowment_lock": {
+      "type": "object",
+      "required": [
+        "alternative_asset_allocation_cap_pct",
+        "external_ocio_fee_cap_usd",
+        "single_issuer_security_cap_pct",
+        "leverage_and_udfi_ubit_exposure_usd",
+        "pe_2_and_20_all_in_drag_rate",
+        "avoided_annual_wall_street_fee_drain_usd",
+        "equivalent_pods_saved_from_wall_street_fees"
+      ],
+      "properties": {
+        "alternative_asset_allocation_cap_pct": { "type": "number", "const": 0.0 },
+        "external_ocio_fee_cap_usd": { "type": "number", "const": 0.0 },
+        "single_issuer_security_cap_pct": { "type": "number", "const": 0.0 },
+        "leverage_and_udfi_ubit_exposure_usd": { "type": "number", "const": 0.0 },
+        "pe_2_and_20_all_in_drag_rate": { "type": "number", "const": 0.035 },
+        "avoided_annual_wall_street_fee_drain_usd": { "type": "number", "const": 9613100.0 },
+        "equivalent_pods_saved_from_wall_street_fees": { "type": "number", "const": 106.8122 }
+      }
+    },
+    "swf_and_sovereign_deconfliction": {
+      "type": "object",
+      "required": [
+        "swf_allocation_usd",
+        "swf_annual_fee_overcharge_rate",
+        "swf_annual_fee_leakage_eliminated_usd",
+        "pod_seed_cost_usd",
+        "swf_counter_extraction_roi_multiple",
+        "total_sovereign_recovery_base_m",
+        "us_treasury_net_fiscal_inflow_m",
+        "us_treasury_retention_share_pct",
+        "statutory_deconfliction_valves_count",
+        "fara_exemption_gates_passed"
+      ],
+      "properties": {
+        "swf_allocation_usd": { "type": "number", "const": 5000000000.0 },
+        "swf_annual_fee_overcharge_rate": { "type": "number", "const": 0.015 },
+        "swf_annual_fee_leakage_eliminated_usd": { "type": "number", "const": 75000000.0 },
+        "pod_seed_cost_usd": { "type": "number", "const": 92500.0 },
+        "swf_counter_extraction_roi_multiple": { "type": "number", "const": 810.8108 },
+        "total_sovereign_recovery_base_m": { "type": "number", "const": 1270.0 },
+        "us_treasury_net_fiscal_inflow_m": { "type": "number", "const": 995.25 },
+        "us_treasury_retention_share_pct": { "type": "number", "const": 78.3661 },
+        "statutory_deconfliction_valves_count": { "type": "integer", "const": 4 },
+        "fara_exemption_gates_passed": { "type": "integer", "const": 4 }
+      }
+    },
+    "constitutional_judo_paradox": {
+      "type": "object",
+      "required": ["load_bearing_constitutional_pillars_count", "legislative_patch_probability", "qui_tam_share_of_federal_fraud_recoveries_pct", "oligarchic_self_harm_repeal_cost_b", "constitutional_judo_protection_multiple", "unstoppable_operating_system_lock_gate"],
+      "properties": {
+        "load_bearing_constitutional_pillars_count": { "type": "integer", "const": 6 },
+        "legislative_patch_probability": { "type": "number", "const": 0.0 },
+        "qui_tam_share_of_federal_fraud_recoveries_pct": { "type": "number", "const": 70.0 },
+        "oligarchic_self_harm_repeal_cost_b": { "type": "number", "const": 250.0 },
+        "constitutional_judo_protection_multiple": { "type": "number", "const": 2702702.7027 },
+        "unstoppable_operating_system_lock_gate": { "type": "integer", "const": 1 }
+      }
+    },
+    "privesc_vmexit_leverage": {
+      "type": "object",
+      "required": ["total_sovereign_and_relator_capture_usd", "writedown_usd", "opex_pod_usd", "net_daf_seed_usd", "g_privesc_pod_leverage", "writedown_pod_leverage", "net_daf_seed_leverage", "privesc_stages_count"],
+      "properties": {
+        "total_sovereign_and_relator_capture_usd": { "type": "number", "const": 1269910000.0 },
+        "writedown_usd": { "type": "number", "const": 950000000.0 },
+        "opex_pod_usd": { "type": "number", "const": 90000.0 },
+        "net_daf_seed_usd": { "type": "number", "const": 392000.0 },
+        "g_privesc_pod_leverage": { "type": "number", "const": 14110.1111 },
+        "writedown_pod_leverage": { "type": "number", "const": 10555.5556 },
+        "net_daf_seed_leverage": { "type": "number", "const": 3239.5663 },
+        "privesc_stages_count": { "type": "integer", "const": 5 }
+      }
+    },
+    "ring_3_to_ring_minus_1_privesc_chain": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "type": "object", "required": ["stage", "exploit_primitive", "statutory_vector", "hypervisor_bypass", "quantitative_output"], "properties": { "stage": { "type": "integer", "minimum": 1, "maximum": 5 }, "exploit_primitive": { "type": "string" }, "statutory_vector": { "type": "string" }, "hypervisor_bypass": { "type": "string" }, "quantitative_output": { "type": "string" } } } },
+    "terminal_phase_space_attractor": {
+      "type": "object",
+      "required": ["r0_autopoietic", "r0_one_percent_hit"],
+      "properties": {
+        "r0_autopoietic": { "type": "number", "const": 148.6633 },
+        "r0_one_percent_hit": { "type": "number", "const": 1.4866 }
+      }
+    },
+    "stigmergic_multi_hull_13_channel_matrix": {
+      "type": "object",
+      "required": ["lobbying_spend_usd", "tokens_c2_hull_a_hull_b", "n_channels", "p_zero_defection", "p_internal_fracture", "defense_burn_asymmetry", "act_channels", "sci_channels"],
+      "properties": {
+        "lobbying_spend_usd": { "type": "number", "const": 0.0 },
+        "tokens_c2_hull_a_hull_b": { "type": "integer", "const": 0 },
+        "n_channels": { "type": "integer", "const": 13 },
+        "p_zero_defection": { "type": "number", "const": 0.0006656 },
+        "p_internal_fracture": { "type": "number", "const": 0.9993344 },
+        "defense_burn_asymmetry": { "type": "number", "const": 500.0 },
+        "act_channels": { "type": "array", "minItems": 8, "maxItems": 8, "items": { "type": "string" } },
+        "sci_channels": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "type": "string" } }
+      }
+    },
+    "host_preservation_decap_doctrine": {
+      "type": "object",
+      "required": ["host_survival", "decap_switches_count", "decap_switches"],
+      "properties": {
+        "host_survival": { "type": "number", "const": 1.0 },
+        "decap_switches_count": { "type": "integer", "const": 8 },
+        "decap_switches": { "type": "array", "minItems": 8, "maxItems": 8, "items": { "type": "string" } }
+      }
+    },
+    "lpa_key_person_capital_rescue": {
+      "type": "object",
+      "required": ["saved_mgmt_fees_usd", "avoided_zombie_call_loss_usd", "forfeited_carry_usd", "total_lp_capital_rescued_usd", "lp_rescue_pod_leverage", "claw_01_carry_clawback_usd", "claw_02_unexculpated_fee_and_advancement_restitution_usd", "claw_04_in_custody_gp_co_investment_setoff_usd", "retroactive_cash_clawback_usd", "total_lp_rescue_and_clawback_usd", "combined_lpa_rescue_and_clawback_leverage_x"],
+      "properties": {
+        "saved_mgmt_fees_usd": { "type": "number", "const": 1050000000.0 }, "avoided_zombie_call_loss_usd": { "type": "number", "const": 1400000000.0 },
+        "forfeited_carry_usd": { "type": "number", "const": 400000000.0 }, "total_lp_capital_rescued_usd": { "type": "number", "const": 2850000000.0 },
+        "lp_rescue_pod_leverage": { "type": "number", "const": 31666.6667 }, "claw_01_carry_clawback_usd": { "type": "number", "const": 480000000.0 },
+        "claw_02_unexculpated_fee_and_advancement_restitution_usd": { "type": "number", "const": 315000000.0 }, "claw_04_in_custody_gp_co_investment_setoff_usd": { "type": "number", "const": 200000000.0 },
+        "retroactive_cash_clawback_usd": { "type": "number", "const": 795000000.0 }, "total_lp_rescue_and_clawback_usd": { "type": "number", "const": 3645000000.0 },
+        "combined_lpa_rescue_and_clawback_leverage_x": { "type": "number", "const": 40500.0 }
+      }
+    },
+    "gp_principal_margin_cascade": {
+      "type": "object",
+      "required": ["apparent_pre_trigger_net_worth_usd", "gross_personal_assets_post_shock_usd", "remaining_liquid_personal_assets_usd", "recourse_cash_liabilities_crystallized_usd", "terminal_net_worth_usd", "total_personal_wealth_destruction_swing_usd", "personal_wealth_wipeout_leverage_x", "bankruptcy_dischargeable_fraction", "mfn_single_lp_trigger_fraction", "mfn_contagion_lp_capital_fraction", "mfn_contagion_lp_capital_usd", "mfn_contagion_amplification_x", "statutory_waiver_validity_fraction", "total_series_clean_hands_nodes", "series_stack_survival_on_single_hit", "series_stack_detonation_prob_8_principals"],
+      "properties": {
+        "apparent_pre_trigger_net_worth_usd": { "type": "number", "const": 590000000.0 }, "gross_personal_assets_post_shock_usd": { "type": "number", "const": 390000000.0 },
+        "remaining_liquid_personal_assets_usd": { "type": "number", "const": 30000000.0 }, "recourse_cash_liabilities_crystallized_usd": { "type": "number", "const": 745000000.0 },
+        "terminal_net_worth_usd": { "type": "number", "const": -715000000.0 }, "total_personal_wealth_destruction_swing_usd": { "type": "number", "const": 1305000000.0 },
+        "personal_wealth_wipeout_leverage_x": { "type": "number", "const": 14500.0 }, "bankruptcy_dischargeable_fraction": { "type": "number", "const": 0.0 },
+        "mfn_single_lp_trigger_fraction": { "type": "number", "const": 0.0125 }, "mfn_contagion_lp_capital_fraction": { "type": "number", "const": 0.85 }, "mfn_contagion_lp_capital_usd": { "type": "number", "const": 8500000000.0 },
+        "mfn_contagion_amplification_x": { "type": "number", "const": 68.0 }, "statutory_waiver_validity_fraction": { "type": "number", "const": 0.0 }, "total_series_clean_hands_nodes": { "type": "integer", "const": 56 }, "series_stack_survival_on_single_hit": { "type": "number", "const": 0.0 }, "series_stack_detonation_prob_8_principals": { "type": "number", "const": 0.899887 }
+      }
+    },
+    "statutory_stovepipe_and_fermi_singleton": {
+      "type": "object",
+      "required": ["total_forensic_rings", "max_sovereign_agency_ring_visibility", "hull_a_ring_coverage", "stovepipe_visibility_multiplier_x", "f0_us_adult_population", "n_f1_lpa_specialists", "n_f2_six_ring_margin_specialists", "n_f3_qui_tam_501c3_specialists", "n_f4_systems_ai_engineers", "expected_unconflicted_us_practitioners", "joint_probability_per_us_adult"],
+      "properties": {
+        "total_forensic_rings": { "type": "integer", "const": 6 }, "max_sovereign_agency_ring_visibility": { "type": "integer", "const": 2 }, "hull_a_ring_coverage": { "type": "integer", "const": 6 }, "stovepipe_visibility_multiplier_x": { "type": "number", "const": 3.0 }, "f0_us_adult_population": { "type": "number", "const": 260000000.0 },
+        "n_f1_lpa_specialists": { "type": "number", "const": 8000.0 }, "n_f2_six_ring_margin_specialists": { "type": "number", "const": 400.0 }, "n_f3_qui_tam_501c3_specialists": { "type": "number", "const": 16.0 }, "n_f4_systems_ai_engineers": { "type": "number", "const": 0.8 },
+        "expected_unconflicted_us_practitioners": { "type": "number", "const": 0.2 }, "joint_probability_per_us_adult": { "type": "number", "const": 7.6923e-10 }
+      }
+    },
+    "ucc9607_subscription_line_foreclosure": { "type": "object", "required": ["e_escrow_usd", "l_sub_nav_usd", "c_unfunded_frozen_usd", "borrowing_base_usd", "c_clawback_gross_usd", "c_clawback_net_usd", "t_bank_foreclosure_hrs", "t_lp_committee_hrs", "alpha_acceleration_x", "d_partner_shortfall_usd"], "properties": { "e_escrow_usd": { "type": "number", "const": 0.0 }, "l_sub_nav_usd": { "type": "number", "const": 2000000000.0 }, "c_unfunded_frozen_usd": { "type": "number", "const": 4000000000.0 }, "borrowing_base_usd": { "type": "number", "const": 0.0 }, "c_clawback_gross_usd": { "type": "number", "const": 480000000.0 }, "c_clawback_net_usd": { "type": "number", "const": 396000000.0 }, "t_bank_foreclosure_hrs": { "type": "number", "const": 48.0 }, "t_lp_committee_hrs": { "type": "number", "const": 35040.0 }, "alpha_acceleration_x": { "type": "number", "const": 730.0 }, "d_partner_shortfall_usd": { "type": "number", "const": 289200000.0 } } },
+    "humint_pretext_and_parallel_construction": { "type": "object", "required": ["E23_N_gp", "E23_N_portco_csuite", "E23_N_portco_ops", "E23_N_churned", "E23_Total_PortCo_And_Turnover_Surface_Nodes", "E23_Surface_Area_Expansion_Multiple", "E23_N_critical", "E23_Twelve_Touch_Breakthrough_Probability_Pct", "E23_GP_Total_Information_Lockdown_Probability", "E23_Discovery_Search_Space_Compression_Multiple", "E23_Shannon_Information_Gain_Bits", "E24_First_Amendment_Pretext_Protection_Gate", "E24_State_Action_And_McDade_Bar_Applicability", "E24_False_Positive_Agent_Provocateur_Inducement_Rate", "E24_Clean_Target_False_Confession_Prob_Given_H0", "E24_Posterior_Target_Guilt_Prob_Given_Specific_Elicitation", "E24_Private_vs_State_Pretext_Coverage_Arbitrage_Multiple", "E24_Private_Authorization_Latency_Days", "E24_State_Authorization_Latency_Days", "E25_Gross_Cycle_1_Bounty_USD_M", "E25_Pod_OpEx_USD_M", "EV_Mode_A_Net_Endowment_USD_M", "EV_Mode_B_Net_Endowment_USD_M", "E25_ModeA_vs_ModeB_Expected_Endowment_Dominance_Ratio", "E25_Endowment_Capital_Preserved_By_Not_Flipping_Insiders_USD_M"], "properties": { "E23_N_gp": { "type": "integer", "const": 150 }, "E23_N_portco_csuite": { "type": "integer", "const": 1250 }, "E23_N_portco_ops": { "type": "integer", "const": 90000 }, "E23_N_churned": { "type": "integer", "const": 2350 }, "E23_Total_PortCo_And_Turnover_Surface_Nodes": { "type": "integer", "const": 93750 }, "E23_Surface_Area_Expansion_Multiple": { "type": "number", "const": 625.0 }, "E23_N_critical": { "type": "integer", "const": 2500 }, "E23_Twelve_Touch_Breakthrough_Probability_Pct": { "type": "number", "const": 99.4312 }, "E23_GP_Total_Information_Lockdown_Probability": { "type": "number", "const": 0.0 }, "E23_Discovery_Search_Space_Compression_Multiple": { "type": "number", "const": 2500.0 }, "E23_Shannon_Information_Gain_Bits": { "type": "number", "const": 11.2877 }, "E24_First_Amendment_Pretext_Protection_Gate": { "type": "integer", "const": 1 }, "E24_State_Action_And_McDade_Bar_Applicability": { "type": "number", "const": 0.0 }, "E24_False_Positive_Agent_Provocateur_Inducement_Rate": { "type": "number", "const": 0.0 }, "E24_Clean_Target_False_Confession_Prob_Given_H0": { "type": "number", "const": 0.0 }, "E24_Posterior_Target_Guilt_Prob_Given_Specific_Elicitation": { "type": "number", "const": 1.0 }, "E24_Private_vs_State_Pretext_Coverage_Arbitrage_Multiple": { "type": "number", "const": 1000.0 }, "E24_Private_Authorization_Latency_Days": { "type": "number", "const": 0.0 }, "E24_State_Authorization_Latency_Days": { "type": "number", "const": 180.0 }, "E25_Gross_Cycle_1_Bounty_USD_M": { "type": "number", "const": 274.75 }, "E25_Pod_OpEx_USD_M": { "type": "number", "const": 0.09 }, "EV_Mode_A_Net_Endowment_USD_M": { "type": "number", "const": 274.66 }, "EV_Mode_B_Net_Endowment_USD_M": { "type": "number", "const": 80.2744 }, "E25_ModeA_vs_ModeB_Expected_Endowment_Dominance_Ratio": { "type": "number", "const": 3.4215 }, "E25_Endowment_Capital_Preserved_By_Not_Flipping_Insiders_USD_M": { "type": "number", "const": 194.3856 } } },
+    "swf_two_hull_fara_951_airlock": { "type": "object", "required": ["E27_FARA_Felony_Max_Years", "E27_USC951_Felony_Max_Years", "E27_SWF_Pod_C2_Tokens_Chat", "E27_Tier0_Unrestricted_OSINT_Grant_USD", "E27_Tier1_Foreign_Funding_Share_Pct", "E27_Lawful_SWF_Actuation_Rails_Count", "E27_Extraterritorial_SEC_Award_Benchmark_USD_M", "E27_Two_Hull_FARA_951_Exposure"], "properties": { "E27_FARA_Felony_Max_Years": { "type": "integer", "const": 5 }, "E27_USC951_Felony_Max_Years": { "type": "integer", "const": 10 }, "E27_SWF_Pod_C2_Tokens_Chat": { "type": "integer", "const": 0 }, "E27_Tier0_Unrestricted_OSINT_Grant_USD": { "type": "number", "const": 10000000.0 }, "E27_Tier1_Foreign_Funding_Share_Pct": { "type": "number", "const": 0.0 }, "E27_Lawful_SWF_Actuation_Rails_Count": { "type": "integer", "const": 4 }, "E27_Extraterritorial_SEC_Award_Benchmark_USD_M": { "type": "number", "const": 30.0 }, "E27_Two_Hull_FARA_951_Exposure": { "type": "number", "const": 0.0 } } },
+    "counter_cyclical_labor_supply": { "type": "object", "required": ["e28_laffey_breakeven_hours_per_year", "e28_displaced_talent_pool_total", "e28_supply_coverage_multiple_cycle5"], "properties": { "e28_laffey_breakeven_hours_per_year": { "type": "number", "const": 193.33 }, "e28_displaced_talent_pool_total": { "type": "integer", "const": 165000 }, "e28_supply_coverage_multiple_cycle5": { "type": "number", "const": 253.46 } } },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["ring", "target_custodian_and_service_address", "statutory_or_procedural_hook", "exact_schedule_a_request", "privilege_piercing_predicate", "h0_to_h1_falsification_proof"],
+        "properties": {
+          "ring": { "type": "string" }, "target_custodian_and_service_address": { "type": "string" },
+          "statutory_or_procedural_hook": { "type": "string" }, "exact_schedule_a_request": { "type": "string" },
+          "privilege_piercing_predicate": { "type": "string" }, "h0_to_h1_falsification_proof": { "type": "string" }
+        }
+      }
+    }
+  }
+}

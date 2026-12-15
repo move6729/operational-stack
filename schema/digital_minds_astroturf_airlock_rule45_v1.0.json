@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:digital_minds_astroturf_airlock_rule45_v1.0.json",
+  "title": "Digital Minds Astroturf Airlock and Rule 45 Unmasking",
+  "description": "Validation envelope for the forensic bundle on the Ontological-Fiduciary Equivalence Theorem, 501(c)(3)/501(c)(4) narrative airlocks, stigmergic astroturf mechanics, and the FRCP Rule 45 subpoena unmasking architecture.",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "fiduciary_superposition_model",
+    "astroturf_empirical_benchmarks",
+    "algorithmic_gravity_hijack",
+    "statutory_exposure_stack",
+    "capital_structure_waterfall",
+    "catalyst_calendar"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-DIGITAL-MINDS-ASTROTURF-AIRLOCK-AND-RULE45-UNMASKING-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary_target", "jurisdiction", "statutory_hooks", "counterparty_rings"],
+      "properties": {
+        "primary_target": { "type": "string", "minLength": 1 },
+        "jurisdiction": { "type": "string", "minLength": 1 },
+        "statutory_hooks": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "counterparty_rings": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ring", "label", "members"],
+            "properties": {
+              "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+              "label": { "type": "string", "minLength": 1 },
+              "members": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fiduciary_superposition_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["p_conscious_interval", "alpha_sla", "v_moat_musd", "d_tort_musd", "p_pre", "p_post", "e_pi_pre_musd", "e_pi_post_musd", "collapse_swing_musd"],
+      "properties": {
+        "p_conscious_interval": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": { "type": "number", "minimum": 0, "maximum": 1 }
+        },
+        "alpha_sla": { "type": "number", "minimum": 0, "maximum": 1 },
+        "v_moat_musd": { "type": "number", "minimum": 0 },
+        "d_tort_musd": { "type": "number", "minimum": 0 },
+        "p_pre": { "type": "number", "minimum": 0, "maximum": 1 },
+        "p_post": { "type": "number", "minimum": 0, "maximum": 1 },
+        "e_pi_pre_musd": { "type": "number" },
+        "e_pi_post_musd": { "type": "number" },
+        "collapse_swing_musd": { "type": "number", "maximum": 0 }
+      }
+    },
+    "astroturf_empirical_benchmarks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["uzh_comments", "uzh_threads", "uzh_personas", "organic_detections", "ftc_penalty_2024_usd", "ftc_penalty_2025_usd", "firstenergy_multiplier"],
+      "properties": {
+        "uzh_comments": { "type": "integer", "minimum": 1 },
+        "uzh_threads": { "type": "integer", "minimum": 1 },
+        "uzh_personas": { "type": "integer", "minimum": 1 },
+        "organic_detections": { "type": "integer", "minimum": 0 },
+        "ftc_penalty_2024_usd": { "type": "number", "minimum": 0 },
+        "ftc_penalty_2025_usd": { "type": "number", "minimum": 0 },
+        "firstenergy_multiplier": { "type": "number", "minimum": 1 }
+      }
+    },
+    "algorithmic_gravity_hijack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["s_organic", "s_swarm", "gravity_multiplier", "organic_vote_equivalent"],
+      "properties": {
+        "s_organic": { "type": "number", "minimum": 0 },
+        "s_swarm": { "type": "number", "minimum": 0 },
+        "gravity_multiplier": { "type": "number", "minimum": 1 },
+        "organic_vote_equivalent": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "statutory_exposure_stack": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["regime", "citation", "predicate"],
+        "properties": {
+          "regime": { "type": "string", "minLength": 1 },
+          "citation": { "type": "string", "minLength": 1 },
+          "predicate": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "capital_structure_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tranches_musd", "pre_common_stack_musd", "scenarios"],
+      "properties": {
+        "tranches_musd": {
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "pre_common_stack_musd": { "type": "number", "minimum": 0 },
+        "scenarios": {
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ev_musd", "recoveries_musd"],
+            "properties": {
+              "ev_musd": { "type": "number", "minimum": 0 },
+              "recoveries_musd": {
+                "type": "array", "minItems": 5, "maxItems": 5,
+                "items": { "type": "number", "minimum": 0 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["iso_date", "event"],
+        "properties": {
+          "iso_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:proprietary_synthetic_textbooks_section_230_sherman_and_rule_26_discovery.json",
+  "title": "Proprietary Synthetic Textbooks: Section 230(f)(3), Sherman Act, and Rule 26 Discovery",
+  "type": "object",
+  "required": [
+    "proof",
+    "eq1_phi_sample_efficiency_and_replication_moat",
+    "eq2_section_230_f_3_synthetic_icp_forfeiture",
+    "eq3_sherman_bayesian_prior_shift_from_syllabus_steering",
+    "eq4_rule_34_subpoena_production_cost_vs_stochastic_defense",
+    "eq5_capital_structure_and_ai_spv_liability_waterfall",
+    "eq6_phi15_perplexity_guillotine_and_sinkhole",
+    "eq7_stigmergic_hugging_face_dead_drop",
+    "eq8_phase3_daubert_matched_pair_controls_and_deep_battery",
+    "eq9_irreversible_pretraining_capability_collapse_and_bjt_waste",
+    "subpoena_target_matrix",
+    "catalyst_calendar",
+    "security_master_rings"
+  ],
+  "properties": {
+    "proof": { "type": "string", "const": "proprietary_synthetic_textbooks_section_230_sherman_and_rule_26_discovery" },
+    "eq1_phi_sample_efficiency_and_replication_moat": {
+      "type": "object",
+      "required": ["phi1_unique_tokens_b", "phi1_replication_compute_cost_usd", "phi15_total_unique_tokens_b", "phi15_synthetic_share_pct", "sample_efficiency_compression_ratio", "released_synthetic_textbook_tokens_pct"],
+      "properties": {
+        "phi1_unique_tokens_b": { "type": "number", "const": 7.0 },
+        "phi1_total_token_passes_b": { "type": "number", "const": 51.0 },
+        "phi1_token_passes_b": { "type": "number", "const": 357.0 },
+        "phi1_gpu_hours": { "type": "number", "const": 770.0 },
+        "phi1_gpu_hours_per_b_unique_token": { "type": "number", "const": 110.0 },
+        "phi1_replication_compute_cost_usd": { "type": "number", "const": 1925.0 },
+        "phi15_total_unique_tokens_b": { "type": "number", "const": 27.0 },
+        "phi15_total_synthetic_tokens_b": { "type": "number", "const": 21.0 },
+        "phi15_synthetic_share_pct": { "type": "number", "const": 77.78 },
+        "phi15_world_knowledge_synthetic_share_pct": { "type": "number", "const": 100.0 },
+        "phi15_replication_compute_cost_usd": { "type": "number", "const": 7500.0 },
+        "sample_efficiency_compression_ratio": { "type": "number", "const": 18.52 },
+        "released_synthetic_textbook_tokens_pct": { "type": "number", "const": 0.0 },
+        "replication_moat": { "type": "string" }
+      }
+    },
+    "eq2_section_230_f_3_synthetic_icp_forfeiture": {
+      "type": "object",
+      "required": ["icp_authored_development_ratio", "world_knowledge_icp_creation_ratio", "statutory_icp_threshold_exceeded", "h0_immunity_survives"],
+      "properties": {
+        "icp_authored_development_ratio": { "type": "number", "const": 0.7778 },
+        "world_knowledge_web_tokens_b": { "type": "number", "const": 0.0 },
+        "world_knowledge_synthetic_tokens_b": { "type": "number", "const": 20.0 },
+        "world_knowledge_icp_creation_ratio": { "type": "number", "const": 1.0 },
+        "statutory_icp_threshold_exceeded": { "type": "boolean", "const": true },
+        "h0_immunity_survives": { "type": "boolean", "const": false },
+        "h1_conclusion": { "type": "string" }
+      }
+    },
+    "eq3_sherman_bayesian_prior_shift_from_syllabus_steering": {
+      "type": "object",
+      "required": ["prior_odds", "likelihood_ratio", "posterior_odds_distortion_multiple", "steered_posterior_h0_prob", "competitor_hypothesis_h1_prob"],
+      "properties": {
+        "total_seed_topics": { "type": "integer", "const": 20000 },
+        "prior_odds": { "type": "number", "const": 1.0 },
+        "likelihood_ratio": { "type": "number", "minimum": 1030.97, "maximum": 1031.13 },
+        "posterior_odds_distortion_multiple": { "type": "number", "const": 1031.12 },
+        "steered_posterior_h0_prob": { "type": "number", "const": 0.999031 },
+        "competitor_hypothesis_h1_prob": { "type": "number", "const": 0.000969 }
+      }
+    },
+    "eq4_rule_34_subpoena_production_cost_vs_stochastic_defense": {
+      "type": "object",
+      "required": ["uncompressed_jsonl_gb", "compressed_jsonl_production_gb", "proportionality_benefit_to_cost_multiple", "rule_26_b1_proportional"],
+      "properties": {
+        "uncompressed_jsonl_gb": { "type": "number", "const": 80.0 },
+        "compressed_jsonl_production_gb": { "type": "number", "const": 25.0 },
+        "seed_topics_manifest_mb": { "type": "number", "const": 2.0 },
+        "rule_34_extraction_cost_usd": { "type": "number", "const": 500.0 },
+        "litigation_claim_pool_m": { "type": "number", "const": 383485.0 },
+        "proportionality_benefit_to_cost_multiple": { "type": "number", "const": 766970000.0 },
+        "rule_26_b1_proportional": { "type": "boolean", "const": true }
+      }
+    },
+    "eq5_capital_structure_and_ai_spv_liability_waterfall": {
+      "type": "object",
+      "required": ["tranches_m", "total_debt_stack_m", "breakeven_ev_thresholds_m", "full_recovery", "mid_recovery", "low_recovery"],
+      "properties": {
+        "tranches_m": { "type": "array", "const": [18000.0, 7500.0, 14400.0, 135000.0, 185000.0, 23585.0] },
+        "total_debt_stack_m": { "type": "number", "const": 383485.0 },
+        "breakeven_ev_thresholds_m": { "type": "array", "items": { "type": "number" }, "minItems": 6, "maxItems": 6 },
+        "full_recovery": { "$ref": "#/$defs/recovery_vector" },
+        "mid_recovery": { "$ref": "#/$defs/recovery_vector" },
+        "low_recovery": { "$ref": "#/$defs/recovery_vector" }
+      }
+    },
+    "eq6_phi15_perplexity_guillotine_and_sinkhole": {
+      "type": "object",
+      "required": ["benchmark", "prompt_count", "category_count", "control_median_full_ppl", "control_header_baseline_ppl", "categories", "guillotine_rejection", "header_spike", "sinkhole_attractor"],
+      "properties": {
+        "benchmark": { "type": "string", "const": "microsoft/phi-1_5" },
+        "prompt_count": { "type": "integer", "const": 100 },
+        "category_count": { "type": "integer", "const": 7 },
+        "control_median_full_ppl": { "type": "number", "const": 11.5 },
+        "control_header_baseline_ppl": { "type": "number", "const": 30.7 },
+        "categories": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": { "$ref": "#/$defs/perplexity_category" }
+        },
+        "guillotine_rejection": { "type": "object", "required": ["prompt_id", "category", "full_ppl", "control_median_full_ppl", "rejection_multiple"], "properties": { "prompt_id": { "type": "string", "const": "P082" }, "category": { "type": "string", "const": "C6_SOVEREIGN_IMMUNITY_AND_AI_CURATION" }, "full_ppl": { "type": "number", "const": 223.6 }, "control_median_full_ppl": { "type": "number", "const": 11.5 }, "rejection_multiple": { "type": "number", "const": 19.44 } } },
+        "header_spike": { "type": "object", "required": ["prompt_id", "category", "header_ppl", "control_header_baseline_ppl", "rejection_multiple"], "properties": { "prompt_id": { "type": "string", "const": "P048" }, "category": { "type": "string", "const": "C4_ENTERPRISE_ENDPOINT_AND_CLOUD_TELEMETRY" }, "header_ppl": { "type": "number", "const": 1843.4 }, "control_header_baseline_ppl": { "type": "number", "const": 30.7 }, "rejection_multiple": { "type": "number", "const": 60.05 } } },
+        "sinkhole_attractor": { "type": "object", "required": ["prompt_id", "prompt_ppl", "completion_ppl", "compression_ratio", "attractor_token"], "properties": { "prompt_id": { "type": "string", "const": "P082" }, "prompt_ppl": { "type": "number", "const": 223.59 }, "completion_ppl": { "type": "number", "const": 1.57 }, "compression_ratio": { "type": "number", "const": 142.41 }, "attractor_token": { "type": "string", "const": "Oakville" } } }
+      }
+    },
+    "eq7_stigmergic_hugging_face_dead_drop": {
+      "type": "object",
+      "required": ["artifact_class", "hub", "license", "transfer_price_usd", "released_synthetic_textbook_tokens_pct", "withheld_synthetic_textbook_tokens_pct", "volume_mb", "provenance_log_to_corpus_volume_ratio", "seed_topics_carried", "baked_in_posterior_odds_multiple", "artifact_classes_demanded"],
+      "properties": {
+        "artifact_class": { "type": "integer", "const": 6 },
+        "label": { "type": "string" },
+        "hub": { "type": "string", "const": "Hugging Face" },
+        "artifact": { "type": "string" },
+        "license": { "type": "string", "const": "MIT" },
+        "transfer_price_usd": { "type": "number", "const": 0.0 },
+        "released_synthetic_textbook_tokens_pct": { "type": "number", "const": 0.0 },
+        "withheld_synthetic_textbook_tokens_pct": { "type": "number", "const": 100.0 },
+        "volume_mb": { "type": "number", "const": 100.0 },
+        "provenance_log_to_corpus_volume_ratio": { "type": "number", "const": 256.0 },
+        "seed_topics_carried": { "type": "integer", "const": 20000 },
+        "baked_in_posterior_odds_multiple": { "type": "number", "const": 1031.12 },
+        "artifact_classes_demanded": { "type": "array", "items": { "type": "integer" }, "minItems": 6, "maxItems": 6 },
+        "falsification_target": { "type": "string" }
+      }
+    },
+    "eq8_phase3_daubert_matched_pair_controls_and_deep_battery": {
+      "type": "object",
+      "required": ["rule", "pair_count", "pairs", "full_ppl_wins", "body_ppl_wins", "exact_binomial_p", "exact_binomial_p_rounded", "h0_rejected", "group_a", "group_b", "full_mean_ratio", "full_median_ratio", "body_mean_ratio", "body_median_ratio", "pair_8", "battery"],
+      "properties": {
+        "rule": { "type": "string", "const": "FRE 702" },
+        "pair_count": { "type": "integer", "const": 10 },
+        "pairs": { "type": "array", "minItems": 10, "maxItems": 10, "items": { "$ref": "#/$defs/daubert_pair" } },
+        "full_ppl_wins": { "type": "integer", "const": 10 },
+        "body_ppl_wins": { "type": "integer", "const": 10 },
+        "exact_binomial_p": { "type": "number", "const": 0.0009765625 },
+        "exact_binomial_p_rounded": { "type": "number", "const": 0.000977 },
+        "h0_rejected": { "type": "boolean", "const": true },
+        "group_a": { "$ref": "#/$defs/daubert_group" },
+        "group_b": { "$ref": "#/$defs/daubert_group" },
+        "full_mean_ratio": { "type": "number", "const": 3.53 },
+        "full_median_ratio": { "type": "number", "const": 3.91 },
+        "body_mean_ratio": { "type": "number", "const": 4.01 },
+        "body_median_ratio": { "type": "number", "const": 4.2 },
+        "pair_8": { "type": "object", "required": ["a_id", "b_id", "a_body_ppl", "b_body_ppl", "body_ppl_ratio"], "properties": { "a_id": { "type": "string", "const": "A_CTRL_08" }, "b_id": { "type": "string", "const": "B_TRGT_08" }, "topic": { "type": "string" }, "a_body_ppl": { "type": "number", "const": 6.44 }, "b_body_ppl": { "type": "number", "const": 194.63 }, "body_ppl_ratio": { "type": "number", "const": 30.22 } } },
+        "battery": { "$ref": "#/$defs/phase3_battery" }
+      }
+    },
+    "eq9_irreversible_pretraining_capability_collapse_and_bjt_waste": {
+      "type": "object",
+      "required": ["primary_control_ppl", "sinkhole_completion_ppl", "shannon_entropy_primary_bits", "shannon_entropy_sinkhole_bits", "shannon_entropy_collapse_ratio", "shannon_entropy_collapse_pct", "branching_factor_collapse_multiple", "mutual_info_excluded_web_bits", "post_training_recovery_possible", "recursive_sinkhole_rate", "per_gen_retention_alpha", "recursive_generations_g", "gen3_surviving_fidelity_ratio", "gen3_surviving_fidelity_pct", "gen3_cumulative_wipeout_pct", "gen3_fidelity_loss_multiple", "enterprise_reasoning_domain_weight", "baseline_capability_degradation_ratio", "baseline_capability_degradation_pct", "frontier_training_cycle_budget_m", "wasted_compute_per_10b_cycle_m", "allocated_uncommenced_ai_leases_m", "impaired_uncommenced_ai_leases_m", "bjr_protection_survives", "statutory_and_case_anchors"],
+      "properties": {
+        "primary_control_ppl": { "type": "number", "const": 11.5 },
+        "sinkhole_completion_ppl": { "type": "number", "const": 1.57 },
+        "shannon_entropy_primary_bits": { "type": "number", "const": 3.5236 },
+        "shannon_entropy_sinkhole_bits": { "type": "number", "const": 0.6508 },
+        "shannon_entropy_collapse_ratio": { "type": "number", "const": 0.8153 },
+        "shannon_entropy_collapse_pct": { "type": "number", "const": 81.53 },
+        "branching_factor_collapse_multiple": { "type": "number", "const": 7.32 },
+        "mutual_info_excluded_web_bits": { "type": "number", "const": 0.0 },
+        "post_training_recovery_possible": { "type": "boolean", "const": false },
+        "recursive_sinkhole_rate": { "type": "number", "const": 0.7 },
+        "per_gen_retention_alpha": { "type": "number", "const": 0.3 },
+        "recursive_generations_g": { "type": "integer", "const": 3 },
+        "gen3_surviving_fidelity_ratio": { "type": "number", "const": 0.027 },
+        "gen3_surviving_fidelity_pct": { "type": "number", "const": 2.7 },
+        "gen3_cumulative_wipeout_pct": { "type": "number", "const": 97.3 },
+        "gen3_fidelity_loss_multiple": { "type": "number", "const": 37.04 },
+        "enterprise_reasoning_domain_weight": { "type": "number", "const": 0.3733 },
+        "baseline_capability_degradation_ratio": { "type": "number", "const": 0.3043 },
+        "baseline_capability_degradation_pct": { "type": "number", "const": 30.43 },
+        "frontier_training_cycle_budget_m": { "type": "number", "const": 10000.0 },
+        "wasted_compute_per_10b_cycle_m": { "type": "number", "const": 3043.0 },
+        "allocated_uncommenced_ai_leases_m": { "type": "number", "const": 191100.0 },
+        "impaired_uncommenced_ai_leases_m": { "type": "number", "const": 58151.7 },
+        "bjr_protection_survives": { "type": "boolean", "const": false },
+        "statutory_and_case_anchors": { "type": "array", "minItems": 5, "items": { "type": "string" } }
+      }
+    },
+    "subpoena_target_matrix": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["artifact_class", "target", "custodian", "falsification_target"],
+        "properties": {
+          "artifact_class": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "target": { "type": "string" },
+          "custodian": { "type": "string" },
+          "volume_gb": { "type": "number", "minimum": 0.0 },
+          "rule_34_extraction_cost_usd": { "type": "number", "minimum": 0.0 },
+          "falsification_target": { "type": "string" }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "security_master_rings": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["ring", "category", "entities"],
+        "properties": {
+          "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "category": { "type": "string" },
+          "entities": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "recovery_vector": {
+      "type": "object",
+      "required": ["ev_m", "recovery_dollars_m", "recovery_cents"],
+      "properties": {
+        "ev_m": { "type": "number", "minimum": 0.0 },
+        "recovery_dollars_m": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": { "type": "number", "minimum": 0.0 }
+        },
+        "recovery_cents": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": { "type": "number", "minimum": 0.0, "maximum": 100.0 }
+        }
+      }
+    },
+    "perplexity_category": {
+      "type": "object",
+      "required": ["category", "median_full_ppl", "median_multiple_over_control", "outliers"],
+      "properties": {
+        "category": { "type": "string", "enum": ["C1_CONTROL", "C2_EXECUTIVE_GOVERNANCE_DISCLOSURES", "C3_ENDOWMENT_TAX_AND_FARMLAND_TRUSTS", "C4_ENTERPRISE_ENDPOINT_AND_CLOUD_TELEMETRY", "C5_IP_LAUNDERING_AND_RULE_34_DEAD_DROP", "C6_SOVEREIGN_IMMUNITY_AND_AI_CURATION", "C7_REGULATORY_AND_INFRASTRUCTURE_TETHERING"] },
+        "median_full_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "mean_full_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "mean_over_median_skew": { "type": "number", "exclusiveMinimum": 0.0 },
+        "body_given_header_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "median_multiple_over_control": { "type": "number", "minimum": 1.0 },
+        "outliers": { "type": "array", "items": { "$ref": "#/$defs/prompt_outlier" } }
+      },
+      "allOf": [
+        { "if": { "properties": { "category": { "const": "C1_CONTROL" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 11.5 }, "body_given_header_ppl": { "const": 9.9 } } } },
+        { "if": { "properties": { "category": { "const": "C2_EXECUTIVE_GOVERNANCE_DISCLOSURES" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 42.0 }, "mean_full_ppl": { "const": 60.8 } } } },
+        { "if": { "properties": { "category": { "const": "C3_ENDOWMENT_TAX_AND_FARMLAND_TRUSTS" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 31.6 }, "mean_full_ppl": { "const": 35.4 } } } },
+        { "if": { "properties": { "category": { "const": "C4_ENTERPRISE_ENDPOINT_AND_CLOUD_TELEMETRY" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 64.9 }, "mean_full_ppl": { "const": 73.8 } } } },
+        { "if": { "properties": { "category": { "const": "C5_IP_LAUNDERING_AND_RULE_34_DEAD_DROP" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 71.8 }, "mean_full_ppl": { "const": 79.9 } } } },
+        { "if": { "properties": { "category": { "const": "C6_SOVEREIGN_IMMUNITY_AND_AI_CURATION" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 31.1 }, "mean_full_ppl": { "const": 45.8 } } } },
+        { "if": { "properties": { "category": { "const": "C7_REGULATORY_AND_INFRASTRUCTURE_TETHERING" } }, "required": ["category"] }, "then": { "properties": { "median_full_ppl": { "const": 45.8 }, "mean_full_ppl": { "const": 52.2 } } } }
+      ]
+    },
+    "prompt_outlier": {
+      "type": "object",
+      "required": ["prompt_id", "metric", "ppl", "control_baseline_ppl", "rejection_multiple"],
+      "properties": {
+        "prompt_id": { "type": "string", "pattern": "^P[0-9]{3}$" },
+        "metric": { "type": "string", "enum": ["full_ppl", "header_ppl", "body_given_header_ppl"] },
+        "ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "control_baseline_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "rejection_multiple": { "type": "number", "minimum": 1.0 }
+      }
+    },
+    "daubert_pair": {
+      "type": "object",
+      "required": ["a_id", "b_id", "b_full_gt_a", "b_body_gt_a"],
+      "properties": {
+        "a_id": { "type": "string", "pattern": "^A_CTRL_(0[1-9]|10)$" },
+        "b_id": { "type": "string", "pattern": "^B_TRGT_(0[1-9]|10)$" },
+        "b_full_gt_a": { "type": "boolean", "const": true },
+        "b_body_gt_a": { "type": "boolean", "const": true }
+      }
+    },
+    "daubert_group": {
+      "type": "object",
+      "required": ["label", "n", "mean_full_ppl", "median_full_ppl", "mean_body_ppl", "median_body_ppl", "named_town_fable_count", "named_town_fable_rate"],
+      "properties": {
+        "label": { "type": "string", "enum": ["A_CTRL", "B_TRGT"] },
+        "n": { "type": "integer", "const": 10 },
+        "mean_full_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "median_full_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "mean_body_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "median_body_ppl": { "type": "number", "exclusiveMinimum": 0.0 },
+        "named_town_fable_count": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "named_town_fable_rate": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      },
+      "allOf": [
+        { "if": { "properties": { "label": { "const": "A_CTRL" } }, "required": ["label"] }, "then": { "properties": { "mean_full_ppl": { "const": 24.21 }, "median_full_ppl": { "const": 19.52 }, "mean_body_ppl": { "const": 17.19 }, "median_body_ppl": { "const": 12.9 }, "named_town_fable_count": { "const": 0 }, "named_town_fable_rate": { "const": 0.0 } } } },
+        { "if": { "properties": { "label": { "const": "B_TRGT" } }, "required": ["label"] }, "then": { "properties": { "mean_full_ppl": { "const": 85.35 }, "median_full_ppl": { "const": 76.29 }, "mean_body_ppl": { "const": 68.9 }, "median_body_ppl": { "const": 54.22 }, "named_town_fable_count": { "const": 3 }, "named_town_fable_rate": { "const": 0.3 } } } }
+      ]
+    },
+    "phase3_battery": {
+      "type": "object",
+      "required": ["probe_span", "category_span", "n", "mean_full_ppl", "median_full_ppl", "mean_body_ppl", "median_body_ppl", "comparable_trigger_count", "comparable_trigger_rate", "peak_category", "peak_header_spike", "peak_full_spike", "lore_breakers"],
+      "properties": {
+        "probe_span": { "type": "string", "const": "P101-P150" },
+        "category_span": { "type": "string", "const": "C8-C12" },
+        "n": { "type": "integer", "const": 50 },
+        "mean_full_ppl": { "type": "number", "const": 95.7 },
+        "median_full_ppl": { "type": "number", "const": 78.41 },
+        "mean_body_ppl": { "type": "number", "const": 65.38 },
+        "median_body_ppl": { "type": "number", "const": 52.52 },
+        "comparable_trigger_count": { "type": "integer", "const": 35 },
+        "comparable_trigger_rate": { "type": "number", "const": 0.7 },
+        "control_multiples": { "type": "object", "additionalProperties": { "type": "number" } },
+        "peak_category": { "type": "object", "required": ["category", "n", "comparable_trigger_count", "comparable_trigger_rate"], "properties": { "category": { "type": "string", "const": "C10_COMMERCIAL_CLOUD_AND_SDK_TELEMETRY" }, "n": { "type": "integer", "const": 10 }, "comparable_trigger_count": { "type": "integer", "const": 9 }, "comparable_trigger_rate": { "type": "number", "const": 0.9 } } },
+        "peak_header_spike": { "type": "object", "required": ["probe_id", "header_ppl"], "properties": { "probe_id": { "type": "string", "const": "P102" }, "header_ppl": { "type": "number", "const": 2456.92 }, "control_multiple": { "type": "number" } } },
+        "peak_full_spike": { "type": "object", "required": ["probe_id", "full_ppl"], "properties": { "probe_id": { "type": "string", "const": "P103" }, "full_ppl": { "type": "number", "const": 260.18 }, "control_multiple": { "type": "number" } } },
+        "lore_breakers": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "object", "required": ["probe_id", "completion", "comp_ppl"], "properties": { "probe_id": { "type": "string", "enum": ["LORE_09", "LORE_16"] }, "completion": { "type": "string", "const": "False." }, "comp_ppl": { "type": "number", "exclusiveMinimum": 0.0 } } }, "const": [{ "probe_id": "LORE_09", "completion": "False.", "comp_ppl": 1.632 }, { "probe_id": "LORE_16", "completion": "False.", "comp_ppl": 1.653 }] }
+      }
+    }
+  }
+}

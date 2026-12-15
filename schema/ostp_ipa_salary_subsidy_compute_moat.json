@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:ostp_ipa_salary_subsidy_compute_moat.json",
+  "$comment": "Validation schema for SPEC-OSTP-IPA-SALARY-SUBSIDY-AND-SCSP-COMPUTE-MOAT-CAPTURE-v1.0. Locks the 22 telemetry constants, six governing equations (12,800.0x IPA leverage ratio, SGE portfolio self-dealing identity, 14-month DIB x Beijing/Dragonfly overlap, digital-twin e-T-7A divergence, Rebellion vaporware/no-poach, 4-tranche conflicted waterfall), the 10^26 FLOPs compute moat, the SEAD-4 adjudication matrix, the catalyst calendar, the 6-Ring entity/instrument registry, and the Milkovich disclosed-facts matrix. Public records only.",
+  "title": "OSTP IPA Salary Subsidy & SCSP Compute Moat Capture Telemetry",
+  "description": "Machine-readable telemetry bundle for the 18 U.S.C. § 209 / 31 U.S.C. § 1342 executive-staffing subsidy loop (Schmidt Futures -> OSTP), the 18 U.S.C. § 208 SGE portfolio-conflict identity (DIB / NSCAI / SCSP x Hillspire LLC), the 2017-2018 Beijing AI Center / Dragonfly to defense-hawk pivot, the digital-twin / e-T-7A fixed-price divergence, the Rebellion vaporware valuation gap and no-poach settlement, and the deterministic 4-tranche conflicted-waterfall recovery stack. All contested predicates are attributed to pin-cited public records; no uncharged statutory crime label is asserted against any un-indicted living counterparty.",
+  "type": "object",
+  "required": ["spec_version", "jurisdiction_context", "public_records_only_attestation", "locked_telemetry", "governing_equations", "compute_moat", "milkovich_matrix", "statutory_grid", "sead4_adjudication_matrix", "catalyst_calendar", "entity_and_instrument_ids"],
+  "properties": {
+    "spec_version": {"type": "string", "const": "SPEC-OSTP-IPA-SALARY-SUBSIDY-AND-SCSP-COMPUTE-MOAT-CAPTURE-v1.0"},
+    "jurisdiction_context": {"type": "string", "pattern": "^[A-Z]{2}$"},
+    "public_records_only_attestation": {"type": "boolean", "const": true},
+    "locked_telemetry": {
+      "type": "object",
+      "required": ["nscai_proposed_federal_rd_funding_usd_billions", "tom_kalil_schmidt_futures_cio_salary_usd_thousands", "annual_ipa_fellow_subsidy_cost_usd_millions", "regulatory_leverage_ratio_rd_to_staffing", "compute_reporting_threshold_log10_flops", "documented_ostp_schmidt_linked_staffers", "dib_chairman_beijing_ai_center_overlap_months", "statutory_salary_supplementation_ban_18_usc_209", "antideficiency_act_31_usc_1342_bypass_flag", "et7a_fixed_price_loss_usd_millions", "et7a_schedule_slippage_months", "claimed_virtual_assembly_hour_reduction_pct", "saas_wrapper_gross_margin_pct", "physical_shipyard_foundry_margin_pct", "rebellion_peak_valuation_usd_millions", "rebellion_venture_capital_raised_usd_millions", "rebellion_ceiling_arr_usd_millions", "no_poach_settlement_usd_millions", "stanford_2024_grid_demand_gw", "sead4_guideline_b_c_e_non_enforcement_flag", "total_conflicted_waterfall_stack_usd_millions", "distressed_salvage_ev_usd_millions"],
+      "properties": {
+        "nscai_proposed_federal_rd_funding_usd_billions": {"type": "number", "const": 32.0},
+        "tom_kalil_schmidt_futures_cio_salary_usd_thousands": {"type": "number", "const": 900.0},
+        "annual_ipa_fellow_subsidy_cost_usd_millions": {"type": "number", "const": 2.5},
+        "regulatory_leverage_ratio_rd_to_staffing": {"type": "number", "const": 12800.0},
+        "compute_reporting_threshold_log10_flops": {"type": "number", "const": 26.0},
+        "documented_ostp_schmidt_linked_staffers": {"type": "integer", "const": 12},
+        "dib_chairman_beijing_ai_center_overlap_months": {"type": "integer", "const": 14},
+        "statutory_salary_supplementation_ban_18_usc_209": {"type": "integer", "const": 1},
+        "antideficiency_act_31_usc_1342_bypass_flag": {"type": "integer", "const": 1},
+        "et7a_fixed_price_loss_usd_millions": {"type": "number", "const": 1300.0},
+        "et7a_schedule_slippage_months": {"type": "integer", "const": 36},
+        "claimed_virtual_assembly_hour_reduction_pct": {"type": "number", "const": 80.0},
+        "saas_wrapper_gross_margin_pct": {"type": "number", "const": 80.0},
+        "physical_shipyard_foundry_margin_pct": {"type": "number", "const": 7.0},
+        "rebellion_peak_valuation_usd_millions": {"type": "number", "const": 1000.0},
+        "rebellion_venture_capital_raised_usd_millions": {"type": "number", "const": 150.0},
+        "rebellion_ceiling_arr_usd_millions": {"type": "number", "const": 15.0},
+        "no_poach_settlement_usd_millions": {"type": "number", "const": 415.0},
+        "stanford_2024_grid_demand_gw": {"type": "number", "const": 90.0},
+        "sead4_guideline_b_c_e_non_enforcement_flag": {"type": "integer", "const": 1},
+        "total_conflicted_waterfall_stack_usd_millions": {"type": "number", "const": 3050.0},
+        "distressed_salvage_ev_usd_millions": {"type": "number", "const": 375.0}
+      },
+      "additionalProperties": false
+    },
+    "governing_equations": {
+      "type": "object",
+      "required": ["l_ipa_leverage", "sge_portfolio_identity", "beijing_dragonfly_overlap", "digital_twin_et7a_divergence", "rebellion_vaporware_and_no_poach", "tranche_recovery_waterfall"],
+      "properties": {
+        "l_ipa_leverage": {
+          "type": "object",
+          "required": ["formula", "v_federal_policy_pool_usd_millions", "c_fellowship_subsidy_usd_millions", "ratio"],
+          "properties": {
+            "formula": {"type": "string", "const": "L_IPA = V_Federal_Policy_Pool / C_Fellowship_Subsidy"},
+            "v_federal_policy_pool_usd_millions": {"type": "number", "const": 32000.0},
+            "c_fellowship_subsidy_usd_millions": {"type": "number", "const": 2.5},
+            "ratio": {"type": "number", "const": 12800.0},
+            "per_staffer_subsidy_usd": {"type": "number", "minimum": 208333.0, "maximum": 208334.0},
+            "kalil_concurrent_salary_share_of_pool": {"type": "number", "const": 0.36}
+          },
+          "additionalProperties": false
+        },
+        "sge_portfolio_identity": {
+          "type": "object",
+          "required": ["inequality", "breakeven_exposure_formula", "portfolio_vehicles", "portfolio_exposure_examples"],
+          "properties": {
+            "inequality": {"type": "string", "const": "Delta_V(Hillspire | NSCAI_Moat) >> C_501c3"},
+            "breakeven_exposure_formula": {"type": "string", "const": "E_star = C_501c3 / r"},
+            "breakeven_exposure_at_r_0p01_usd": {"type": "number", "const": 250000000.0},
+            "portfolio_vehicles": {"type": "array", "minItems": 2, "items": {"type": "string"}},
+            "portfolio_exposure_examples": {"type": "array", "minItems": 4, "items": {"type": "string"}}
+          },
+          "additionalProperties": false
+        },
+        "beijing_dragonfly_overlap": {
+          "type": "object",
+          "required": ["t0", "t1", "months", "dunford_warning_month", "dunford_warning_inside_window"],
+          "properties": {
+            "t0": {"type": "string", "const": "2017-12"},
+            "t1": {"type": "string", "const": "2019-02"},
+            "months": {"type": "integer", "const": 14},
+            "dunford_warning_month": {"type": "string", "const": "2018-12"},
+            "dunford_warning_inside_window": {"type": "boolean", "const": true}
+          },
+          "additionalProperties": false
+        },
+        "digital_twin_et7a_divergence": {
+          "type": "object",
+          "required": ["fixed_price_loss_usd_millions", "schedule_slippage_months", "margin_arbitrage_multiple", "physical_slipways_built"],
+          "properties": {
+            "fixed_price_loss_usd_millions": {"type": "number", "const": 1300.0},
+            "schedule_slippage_months": {"type": "integer", "const": 36},
+            "margin_arbitrage_multiple": {"type": "number", "const": 11.428571428571429},
+            "physical_slipways_built": {"type": "integer", "const": 0}
+          },
+          "additionalProperties": false
+        },
+        "rebellion_vaporware_and_no_poach": {
+          "type": "object",
+          "required": ["valuation_to_arr_multiple", "arr_gap_pct", "no_poach_settlement_usd_millions", "per_engineer_mean_usd"],
+          "properties": {
+            "valuation_to_arr_multiple": {"type": "number", "const": 66.66666666666667},
+            "arr_gap_pct": {"type": "number", "const": 98.5},
+            "no_poach_settlement_usd_millions": {"type": "number", "const": 415.0},
+            "per_engineer_mean_usd": {"type": "number", "const": 6484.375}
+          },
+          "additionalProperties": false
+        },
+        "tranche_recovery_waterfall": {
+          "type": "object",
+          "required": ["total_stack_usd_millions", "distressed_salvage_ev_usd_millions", "total_unrecovered_writeoff_usd_millions", "tranches"],
+          "properties": {
+            "total_stack_usd_millions": {"type": "number", "const": 3050.0},
+            "distressed_salvage_ev_usd_millions": {"type": "number", "const": 375.0},
+            "total_unrecovered_writeoff_usd_millions": {"type": "number", "const": 2675.0},
+            "tranches": {
+              "type": "array", "minItems": 4, "maxItems": 4,
+              "items": {
+                "type": "object",
+                "required": ["tranche", "principal_usd_millions", "recovery_usd_millions", "cents_on_dollar", "breakeven_ev_usd_millions"],
+                "properties": {
+                  "tranche": {"type": "string", "minLength": 1},
+                  "principal_usd_millions": {"type": "number", "minimum": 0},
+                  "recovery_usd_millions": {"type": "number", "minimum": 0},
+                  "cents_on_dollar": {"type": "number", "minimum": 0, "maximum": 100},
+                  "breakeven_ev_usd_millions": {"type": "number", "minimum": 0}
+                },
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "compute_moat": {
+      "type": "object",
+      "required": ["threshold_log10_flops", "threshold_flops", "threshold_statutory_vector"],
+      "properties": {
+        "threshold_log10_flops": {"type": "number", "const": 26.0},
+        "threshold_flops": {"type": "string", "const": "10^26"},
+        "threshold_statutory_vector": {"type": "string", "const": "Exec. Order No. 14110 §§ 3(k), 4.2(a) (Oct. 30, 2023), Fed. Reg. Doc. 2023-24283 (Nov. 1, 2023); Commerce/BIS proposed dual-use foundation-model reporting rule (Sept. 2024)"}
+      },
+      "additionalProperties": false
+    },
+    "milkovich_matrix": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["subject", "H0_baseline", "H1_synthesis", "rule_26_trap"],
+        "properties": {
+          "subject": {"type": "string", "minLength": 1},
+          "H0_baseline": {"type": "string", "minLength": 1},
+          "H1_synthesis": {"type": "string", "minLength": 1},
+          "rule_26_trap": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "statutory_grid": {"type": "array", "minItems": 6, "items": {"type": "string", "minLength": 1}},
+    "sead4_adjudication_matrix": {
+      "type": "object",
+      "required": ["guideline_b_c_e_non_enforcement_flag", "cyprus_passport_date", "dib_nscai_tenure_start", "dib_nscai_tenure_end", "yitu_entity_list_date", "yitu_entity_list_citation", "alphabet_board_exit_date", "technical_advisor_exit_date"],
+      "properties": {
+        "guideline_b_c_e_non_enforcement_flag": {"type": "integer", "const": 1},
+        "cyprus_passport_date": {"type": "string", "const": "2020-10-15"},
+        "dib_nscai_tenure_start": {"type": "string", "const": "2016-03-02"},
+        "dib_nscai_tenure_end": {"type": "string", "const": "2021-10-01"},
+        "yitu_entity_list_date": {"type": "string", "const": "2019-10-09"},
+        "yitu_entity_list_citation": {"type": "string", "const": "84 FR 54002"},
+        "alphabet_board_exit_date": {"type": "string", "const": "2019-06-19"},
+        "technical_advisor_exit_date": {"type": "string", "const": "2020-02-29"}
+      },
+      "additionalProperties": false
+    },
+    "catalyst_calendar": {
+      "type": "array", "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "event": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_target_gp_sponsor", "ring_2_public_bdc_co_lenders", "ring_3_insurer_balance_sheet_counterparties", "ring_4_pcaob_auditors_valuation_agents", "ring_5_foia_subject_public_pension_lps", "ring_6_trustees_agents_rating_agencies_counsel"],
+      "properties": {
+        "ring_1_primary_target_gp_sponsor": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "ring_2_public_bdc_co_lenders": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "ring_3_insurer_balance_sheet_counterparties": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "ring_4_pcaob_auditors_valuation_agents": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "ring_5_foia_subject_public_pension_lps": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "ring_6_trustees_agents_rating_agencies_counsel": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    }
+  },
+  "definitions": {
+    "registry_id_examples": {
+      "type": "array",
+      "items": {"type": "string"},
+      "examples": [["EIN 81-2986921", "EIN 20-4170342", "EIN 26-4562328", "EIN 23-7185827", "CRD 170740 / 802-79767", "CIK 0002130357 / 333-299633", "CIK 0001652044", "CIK 0001067983", "CIK 0000012927", "CIK 0001013462", "CRD 160896 / 802-128071", "84 FR 54002", "CIK 0001655888", "CIK 0001287750", "CIK 0001858681", "CIK 0001393818", "PCAOB 238", "PCAOB 42", "CIK 0001433642", "CIK 0001796022", "CRD 143422 / 801-67661", "1:19-cv-02906-TNM", "5:11-cv-02509-LHK", "GAO-23-106059", "GAO-24-106831"]]
+    }
+  },
+  "additionalProperties": false
+}

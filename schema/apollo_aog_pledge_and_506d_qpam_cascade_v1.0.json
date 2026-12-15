@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:apollo_aog_pledge_and_506d_qpam_cascade_v1.0.json",
+  "title": "Apollo AOG Pledge and 506(d) QPAM Disqualification Cascade",
+  "description": "Draft 2020-12 schema for the $500M art/AOG facility borrowing-base partition, the two-horn corporate scienter dilemma, the IRC 212(3) NNA-credit tax-shield inversion, the five-stage disqualification cascade, and the $1.493B tranche waterfall.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_specification",
+    "jurisdiction_context",
+    "efta_bates_evidence_ring",
+    "db_500m_aog_art_facility_parameters",
+    "irc_212_3_tax_deduction_inversion",
+    "two_horn_corporate_scienter_dilemma",
+    "five_stage_disqualification_cascade",
+    "catalyst_calendar",
+    "entity_and_instrument_ids",
+    "capital_waterfall_tranches"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-APOLLO-AOG-PLEDGE-AND-506D-QPAM-DISQUALIFICATION-CASCADE-v1.0"
+    },
+    "jurisdiction_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["iso_3166_1_country", "incorporation_iso_3166_2", "securities_regulator", "pension_regulator", "insurance_regulator", "statutes"],
+      "properties": {
+        "iso_3166_1_country": { "const": "US" },
+        "incorporation_iso_3166_2": { "const": "US-DE" },
+        "securities_regulator": { "const": "U.S. Securities and Exchange Commission" },
+        "pension_regulator": { "const": "U.S. Department of Labor (EBSA)" },
+        "insurance_regulator": { "const": "NAIC / state insurance commissioners" },
+        "statutes": {
+          "const": [
+            "Rule 506(d) (17 C.F.R. 230.506(d))",
+            "Investment Company Act 1940 Section 9(a) (15 U.S.C. 80a-9)",
+            "ERISA Section 406 / PTE 84-14",
+            "IRC Section 212(3) (26 U.S.C. 212)",
+            "IRC Section 6901(a)(1)(A) (26 U.S.C. 6901(a)(1)(A))",
+            "FDCPA Insider Preference (28 U.S.C. 3304(a)(2)) & 11 U.S.C. 544(b)",
+            "Exchange Act Section 13(b)(2) (15 U.S.C. 78m(b)(2))",
+            "Reg S-K Item 403(b) (17 C.F.R. 229.403(b))",
+            "Schedule 13D Item 6 (17 C.F.R. 240.13d-101)"
+          ]
+        }
+      }
+    },
+    "efta_bates_evidence_ring": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["bank_routing_name_redacted", "bates_run_01463283_01463292", "bates_01454584", "bates_range_01469287_01469503", "nna_invoice_2017_04_18", "bates_01049104", "opsec_voice_only_2015_01_13", "nna_100_account_ledger", "item12_zero_disclosure_audit"],
+      "properties": {
+        "bank_routing_name_redacted": { "const": "EFTA01448375", "description": "Horn 2: lender routing name-redacted on the produced record" },
+        "bates_run_01463283_01463292": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "uniqueItems": true,
+          "items": { "enum": ["EFTA01463283", "EFTA01463284", "EFTA01463285", "EFTA01463286", "EFTA01463287", "EFTA01463288", "EFTA01463289", "EFTA01463290", "EFTA01463292"] }
+        },
+        "bates_01454584": { "const": "EFTA01454584" },
+        "bates_range_01469287_01469503": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["start", "end"],
+          "properties": {
+            "start": { "const": "EFTA01469287" },
+            "end": { "const": "EFTA01469503" }
+          }
+        },
+        "nna_invoice_2017_04_18": { "const": "EFTA01049054", "description": "$10,000,000.00 invoice dated 2017-04-18" },
+        "bates_01049104": { "const": "EFTA01049104" },
+        "opsec_voice_only_2015_01_13": { "const": "EFTA02512448", "description": "2015-01-13 voice-only OPSEC directive ('call me 340 775 8111 when you get a moment') contrasting with 2017-04-18 EFTA01049054 written record-salting" },
+        "nna_100_account_ledger": { "const": "EFTA01459233..01459245", "description": "NNA by account.pdf 100-account ledger: $383,591,762.11 deposits/credits; $238,207,172.24 closing balance" },
+        "item12_zero_disclosure_audit": {
+          "const": {
+            "cik": "0001411494",
+            "fy2013_10k_accession": "0001411494-14-000012",
+            "fy2014_10k_accession": "0001411494-15-000008",
+            "fy2015_10k_accession": "0001411494-16-000030",
+            "fy2016_10k_accession": "0001411494-17-000009",
+            "fy2020_10k_accession": "0001411494-21-000012",
+            "reg_sk_403b_pledge_hits": 0,
+            "aog_units_ap_professional_holdings": 173178263,
+            "aog_units_pct_outstanding": 0.399,
+            "black_attributed_aog_units": 80000000,
+            "black_attributed_pct": 0.184,
+            "brh_ownership_of_ap_professional_pct": 0.904,
+            "dechert_8k_accession": "0001193125-21-016405",
+            "dechert_8k_db_aog_mentions": 0,
+            "family_office_address": "9 West 57th Street, 42nd Floor",
+            "elysium_email_baseline": "prior to implementation of the separate Family Office (Elysium) email address"
+          },
+          "description": "Item 12 of the FY2013-FY2020 10-Ks contains zero Reg S-K Item 403(b) pledge disclosures; the Jan 25, 2021 8-K Ex. 99.1 Dechert Report contains zero mentions of Deutsche Bank, AOG, pledge, collateral, or the $500M credit memo."
+        }
+      }
+    },
+    "db_500m_aog_art_facility_parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["facility_principal_usd", "art_advance_rate", "max_art_advance_usd", "art_ltv", "min_art_fmv_usd", "aog_advance_rate", "max_aog_advance_usd", "aog_ltv", "min_aog_fmv_usd", "aog_advance_band_usd", "aog_fmv_band_full_draw_usd", "commitment_fee_bps", "max_commitment_fee_usd", "apo_consent_required"],
+      "properties": {
+        "facility_principal_usd": { "const": 500000000.0 },
+        "art_advance_rate": { "const": 0.7 },
+        "max_art_advance_usd": { "const": 350000000.0 },
+        "art_ltv": { "const": 0.5 },
+        "min_art_fmv_usd": { "const": 700000000.0 },
+        "aog_advance_rate": { "const": 0.5 },
+        "max_aog_advance_usd": { "const": 250000000.0 },
+        "aog_ltv": { "const": 0.25 },
+        "aog_advance_benchmark": { "const": "25% - 35% of FMV / 70% - 100% of third party facility" },
+        "min_aog_fmv_usd": { "const": 1000000000.0 },
+        "aog_advance_band_usd": { "const": [150000000.0, 250000000.0] },
+        "aog_fmv_band_full_draw_usd": { "const": [600000000.0, 1000000000.0] },
+        "commitment_fee_bps": { "const": 50 },
+        "max_commitment_fee_usd": { "const": 2500000.0 },
+        "apo_consent_required": { "const": true }
+      }
+    },
+    "irc_212_3_tax_deduction_inversion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nna_credit_base_usd", "combined_tax_rate", "tax_shield_usd", "invoice_usd", "invoice_date", "invoice_bates", "rrp73_pages", "rrp72_pages", "recovered_pages", "nna_credits_gross_usd", "nna_other_debits_usd", "nna_cash_disbursement_usd", "nna_net_addition_usd", "nna_unrealized_gain_usd", "nna_closing_balance_usd", "southern_trust_acct_44129244_usd", "nna_bates"],
+      "properties": {
+        "nna_credit_base_usd": { "const": 158000000.0 },
+        "combined_tax_rate": { "const": 0.446 },
+        "tax_shield_usd": { "const": 70468000.0 },
+        "invoice_usd": { "const": 10000000.0 },
+        "invoice_date": { "const": "2017-04-18" },
+        "invoice_bates": { "const": "EFTA01049054" },
+        "rrp73_pages": { "const": 108 },
+        "rrp72_pages": { "const": 108 },
+        "recovered_pages": { "const": 216 },
+        "nna_credits_gross_usd": { "const": 383591762.11 },
+        "nna_other_debits_usd": { "const": -258662569.68 },
+        "nna_cash_disbursement_usd": { "const": -87907680.26 },
+        "nna_net_addition_usd": { "const": 85024650.14 },
+        "nna_unrealized_gain_usd": { "const": 105920156.33 },
+        "nna_closing_balance_usd": { "const": 238207172.24 },
+        "southern_trust_acct_44129244_usd": { "const": 105991564.15 },
+        "nna_bates": { "const": "EFTA01459233..01459245" }
+      }
+    },
+    "look_through_2014_and_shell_stack": { "type": "object", "additionalProperties": false, "required": ["total_aog_tra_usd", "bofa_art_loan_2014_04_30_usd", "apo1_due_to_usd", "ldb_2011_note_usd", "total_debt_satisfaction_shares"], "properties": { "total_aog_tra_usd": { "const": 2926458068.0 }, "bofa_art_loan_2014_04_30_usd": { "const": 470000000.0 }, "apo1_due_to_usd": { "const": 1693610000.0 }, "ldb_2011_note_usd": { "const": 450000000.0 }, "total_debt_satisfaction_shares": { "const": 21000000 } } },
+    "gatekeeper_prisoners_dilemma": { "type": "object", "additionalProperties": false, "required": ["nodes", "u_defect_first_years", "u_hold_bag_min_years", "strict_dominant_nash_equilibrium"], "properties": { "nodes": { "const": 3 }, "u_defect_first_years": { "const": 0 }, "u_hold_bag_min_years": { "const": -30 }, "strict_dominant_nash_equilibrium": { "const": "Defect_First" } } },
+    "two_phase_aog_quarantine_and_trustee_continuity": { "type": "object", "additionalProperties": false, "required": ["pre_merger_aog_pct", "post_merger_shares", "post_merger_pct", "rule_506d_threshold_pct", "diluted_below_506d_threshold"], "properties": { "pre_merger_aog_pct": { "const": 0.399 }, "post_merger_shares": { "const": 52776773 }, "post_merger_pct": { "const": 0.092 }, "rule_506d_threshold_pct": { "const": 0.2 }, "diluted_below_506d_threshold": { "const": true } } },
+    "tra_collateral_and_2025_form4_airgap": { "type": "object", "additionalProperties": false, "required": ["tra_total_usd", "form4_2025_accession", "form4_2025_by_llc_shares"], "properties": { "tra_total_usd": { "const": 403815517.0 }, "form4_2025_accession": { "const": "0000950142-25-002856" }, "form4_2025_by_llc_shares": { "const": 6969127 } } },
+    "multi_front_zugzwang_matrix": { "type": "object", "additionalProperties": false, "required": ["monitors", "defensive_moves", "max_defensive_payoff", "first_mover_proffer_payoff", "strict_zugzwang"], "properties": { "monitors": { "const": 5 }, "defensive_moves": { "const": 4 }, "max_defensive_payoff": { "const": -10 }, "first_mover_proffer_payoff": { "const": 0 }, "strict_zugzwang": { "const": true } } },
+    "crush_zone_and_advisor_adverse_selection": { "type": "object", "additionalProperties": false, "required": ["institutional_pillars_inverted", "bounty_min_usd", "bounty_max_usd", "bounty_dominates_retainer"], "properties": { "institutional_pillars_inverted": { "const": 4 }, "bounty_min_usd": { "const": 10570200.0 }, "bounty_max_usd": { "const": 21140400.0 }, "bounty_dominates_retainer": { "const": true } } },
+    "no_exit_settlement_cascade_coupling": { "type": "object", "additionalProperties": false, "required": ["exit_strategies_evaluated", "cascade_triggered", "bounty_payable", "combined_overhang_shares"], "properties": { "exit_strategies_evaluated": { "const": 3 }, "cascade_triggered": { "const": true }, "bounty_payable": { "const": true }, "combined_overhang_shares": { "const": 72734024 } } },
+    "four_silo_over_extraction_impossibility": { "type": "object", "additionalProperties": false, "required": ["silos", "truth_assignments_checked", "compatible_truth_assignments"], "properties": { "silos": { "const": 4 }, "truth_assignments_checked": { "const": 16 }, "compatible_truth_assignments": { "const": 0 } } },
+    "balance_sheet_illiquidity_and_baxter_vise": { "type": "object", "additionalProperties": false, "required": ["gross_assets_usd", "cash_on_hand_usd", "total_debt_and_notes_usd", "net_free_cash_usd", "encumbered_or_llc_shares", "marginal_tax_shield_to_gross_assets_pct", "combined_annual_dividend_usd", "unencumbered_personal_shares", "section_6901_trust_transferee_shares", "baxter_adverse_inference"], "properties": { "gross_assets_usd": { "const": 6523939656.0 }, "cash_on_hand_usd": { "const": 113701976.0 }, "total_debt_and_notes_usd": { "const": 2613610000.0 }, "net_free_cash_usd": { "const": -2499908024.0 }, "encumbered_or_llc_shares": { "const": 21969127 }, "marginal_tax_shield_to_gross_assets_pct": { "const": 0.010801448791638068 }, "combined_annual_dividend_usd": { "const": 134557944.4 }, "unencumbered_personal_shares": { "const": 18135646 }, "section_6901_trust_transferee_shares": { "const": 32629251 }, "baxter_adverse_inference": { "const": true } } },
+    "three_structural_surprises": { "type": "object", "additionalProperties": false, "required": ["post_accrual_shares", "socrates_total_shares", "total_transfer_date_usd", "tra_buyout_2021_usd", "mad_deterrent_holds", "opsec_voice_only_bates", "usvi_probate_docket", "usvi_probate_st_19_pb_80_gross_estate_usd", "cross_patron_sdny_docket", "sdny_criminal_docket", "pre_arrest_non_destruction_window_days", "will_execution_to_death_hours", "grim_trigger_utility_dominates_purge"], "properties": { "post_accrual_shares": { "const": 21000000 }, "socrates_total_shares": { "const": 32629251 }, "total_transfer_date_usd": { "const": 1334190000.0 }, "tra_buyout_2021_usd": { "const": 570000000.0 }, "mad_deterrent_holds": { "const": true }, "opsec_voice_only_bates": { "const": "EFTA02512448" }, "usvi_probate_docket": { "const": "ST-19-PB-80" }, "usvi_probate_st_19_pb_80_gross_estate_usd": { "const": 577672654.0 }, "cross_patron_sdny_docket": { "const": "1:22-cv-10904" }, "sdny_criminal_docket": { "const": "1:19-cr-00490-RMB" }, "pre_arrest_non_destruction_window_days": { "const": 220 }, "will_execution_to_death_hours": { "const": 48 }, "grim_trigger_utility_dominates_purge": { "const": true } } },
+    "two_horn_corporate_scienter_dilemma": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phi_apo_domain", "horn_1", "horn_2", "strict_dilemma"],
+      "properties": {
+        "phi_apo_domain": { "const": [0, 1] },
+        "horn_1": {
+          "const": {
+            "phi_apo": 1,
+            "label": "corporate_scienter",
+            "disclosure_omissions": ["Jan 2021 Form 8-K", "Reg S-K Item 403(b)", "Schedule 13D Item 6"],
+            "defect_count": 3
+          }
+        },
+        "horn_2": {
+          "const": {
+            "phi_apo": 0,
+            "label": "un_consented_insider_aog_pledge",
+            "defects": ["un-consented insider AOG pledge", "EFTA01448375 name-redacted bank routing"],
+            "defect_count": 2
+          }
+        },
+        "strict_dilemma": { "const": true }
+      }
+    },
+    "five_stage_disqualification_cascade": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage_count", "logic", "stages"],
+      "properties": {
+        "stage_count": { "const": 5 },
+        "logic": { "const": "AND" },
+        "stages": {
+          "const": [
+            { "id": "S1", "regime": "Rule 506(d)", "gate": "bad-actor disqualification" },
+            { "id": "S2", "regime": "1940 Act 9(a)", "gate": "MFIC insider-control prohibition" },
+            { "id": "S3", "regime": "ERISA QPAM", "gate": "PTE 84-14 conditions" },
+            { "id": "S4", "regime": "Athene NAIC 61689", "gate": "insurer counterparty eligibility" },
+            { "id": "S5", "regime": "APO consent", "gate": "corporate scienter gate (Phi_APO)" }
+          ]
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "prefixItems": [
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2013-06-06" }, "event": { "const": "EFTA01463283..01463289 $500,000,000.00 AOG/Art credit memo; EFTA01448375 name-scrub directive" }, "basis": { "const": "primary_record" } } },
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2014-07-02" }, "event": { "const": "EFTA01469288..01469503 RRP73 - Elysium.pdf & RRP72 - Southern Financial.pdf (216 pp. RREEF Retrofit Partners, L.P.)" }, "basis": { "const": "primary_record" } } },
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2016-01-07" }, "event": { "const": "EFTA01459233..01459245 NNA by account.pdf 100-account ledger ($383,591,762.11 credits; $238,207,172.24 closing)" }, "basis": { "const": "primary_record" } } },
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2017-04-18" }, "event": { "const": "EFTA01049054 $10,000,000.00 invoice date" }, "basis": { "const": "primary_record" } } },
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2020-07-07" }, "event": { "const": "NYDFS Consent Order $150,000,000.00 penalty against Deutsche Bank AG" }, "basis": { "const": "public_record" } } },
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2021-01-25" }, "event": { "const": "APO Form 8-K Ex. 99.1 (Dechert Report)" }, "basis": { "const": "public_record" } } },
+        { "type": "object", "required": ["date", "event", "basis"], "properties": { "date": { "const": "2024-04-03" }, "event": { "const": "DOL Final QPAM Rule (89 FR 23090)" }, "basis": { "const": "public_record" } } }
+      ],
+      "items": false
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ring_1_primary_target_gp_sponsor", "ring_2_public_bdc_co_lenders_credit_funds", "ring_3_regulated_insurance_bermuda_sidecar", "ring_4_pcaob_auditors_valuation_fund_admins", "ring_5_public_pension_lps_swfs_gatekeepers", "ring_6_trustees_admin_agents_rating_agencies_counsel"],
+      "properties": {
+        "ring_1_primary_target_gp_sponsor": {
+          "const": [
+            { "name": "Apollo Global Management, Inc.", "cik": "0001858681", "ticker": "APO", "role": "listed parent / primary target" },
+            { "name": "Apollo Global Management, LLC", "cik": "0001411494", "role": "predecessor listed parent / GP" },
+            { "crd": "143158", "sec_file_no": "801-67593", "role": "Apollo registered adviser" },
+            { "crd": "143161", "sec_file_no": "801-67592", "role": "Apollo registered adviser" }
+          ]
+        },
+        "ring_2_public_bdc_co_lenders_credit_funds": {
+          "const": [
+            { "name": "MFIC", "cik": "0001278752", "role": "1940 Act Section 9(a) counterparty" }
+          ]
+        },
+        "ring_3_regulated_insurance_bermuda_sidecar": {
+          "const": [
+            { "name": "Athene Holding Ltd.", "cik": "0001527469", "naic": "61689", "role": "regulated insurance balance-sheet counterparty" },
+            { "name": "Athene Annuity and Life Company", "naic": "61689", "role": "Iowa-domiciled flagship operating insurer" }
+          ]
+        },
+        "ring_4_pcaob_auditors_valuation_fund_admins": {
+          "const": [
+            { "name": "Deloitte & Touche LLP", "pcaob_id": 34 },
+            { "name": "PricewaterhouseCoopers LLP", "pcaob_id": 238 }
+          ]
+        },
+        "ring_5_public_pension_lps_swfs_gatekeepers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          }
+        },
+        "ring_6_trustees_admin_agents_rating_agencies_counsel": {
+          "const": [
+            { "name": "Deutsche Bank Aktiengesellschaft", "cik": "0001159508", "role": "facility lender / administrative agent (routing name-redacted, EFTA01448375)" }
+          ]
+        }
+      }
+    },
+    "capital_waterfall_tranches": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_capital_at_risk_stack_usd", "institutional_floor_usd", "floor_multiple", "tranches"],
+      "properties": {
+        "total_capital_at_risk_stack_usd": { "const": 1493000000.0 },
+        "institutional_floor_usd": { "const": 250000000.0 },
+        "floor_multiple": { "const": 5.972 },
+        "tranches": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "prefixItems": [
+            { "type": "object", "required": ["tranche_id", "principal_usd", "seniority"], "properties": { "tranche_id": { "const": "T1" }, "principal_usd": { "const": 500000000.0 }, "seniority": { "const": 1 } } },
+            { "type": "object", "required": ["tranche_id", "principal_usd", "seniority"], "properties": { "tranche_id": { "const": "T2" }, "principal_usd": { "const": 383591762.11 }, "seniority": { "const": 2 } } },
+            { "type": "object", "required": ["tranche_id", "principal_usd", "seniority"], "properties": { "tranche_id": { "const": "T3" }, "principal_usd": { "const": 226408237.89 }, "seniority": { "const": 3 } } },
+            { "type": "object", "required": ["tranche_id", "principal_usd", "seniority"], "properties": { "tranche_id": { "const": "T4" }, "principal_usd": { "const": 225000000.0 }, "seniority": { "const": 4 } } },
+            { "type": "object", "required": ["tranche_id", "principal_usd", "seniority"], "properties": { "tranche_id": { "const": "T5" }, "principal_usd": { "const": 158000000.0 }, "seniority": { "const": 5 } } }
+          ],
+          "items": false
+        }
+      }
+    }
+  }
+}

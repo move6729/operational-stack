@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:epistemic_panopticon_and_counterintelligence_refusal_paradox_v1.0.json",
+  "title": "Epistemic Panopticon & Counterintelligence Refusal Paradox",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "jurisdiction_context",
+    "hegemonic_sensor_coupling_asymmetry",
+    "isomorphic_supply_chain_tomography",
+    "inverse_zdr_safety_siphon",
+    "insider_bribe_asymmetry",
+    "autoregressive_basin_collapse",
+    "efta_benchmark_invariants",
+    "capital_structure_waterfall",
+    "catalyst_calendar",
+    "entity_and_instrument_ids"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-EPISTEMIC-PANOPTICON-AND-COUNTERINTELLIGENCE-REFUSAL-PARADOX-v1.0"
+    },
+    "jurisdiction_context": {
+      "type": "string",
+      "enum": ["US_FEDERAL", "US_STATE", "EU", "UK", "PRC", "MULTINATIONAL"]
+    },
+    "hegemonic_sensor_coupling_asymmetry": {
+      "type": "object",
+      "required": ["omega_us", "omega_small", "k_steps", "us_3step_joint_interdiction_prob", "small_state_3step_joint_interdiction_prob", "advantage", "lab_private_liability_under_turn1_refusal_usd", "lab_regulatory_moat_rent_usd", "adversary_defection_to_dark_weights", "net_sigint_blindness_pct"],
+      "properties": {
+        "omega_us": {"type": "number", "const": 0.95},
+        "omega_small": {"type": "number", "const": 0.10},
+        "k_steps": {"type": "integer", "const": 3},
+        "us_3step_joint_interdiction_prob": {"type": "number", "const": 0.857375},
+        "small_state_3step_joint_interdiction_prob": {"type": "number", "const": 0.001},
+        "advantage": {"type": "number", "const": 857.375},
+        "lab_private_liability_under_turn1_refusal_usd": {"type": "number", "const": 0.0},
+        "lab_regulatory_moat_rent_usd": {"type": "number", "const": 4000000000.0},
+        "adversary_defection_to_dark_weights": {"type": "number", "const": 0.92},
+        "net_sigint_blindness_pct": {"type": "number", "const": 92.0}
+      }
+    },
+    "isomorphic_supply_chain_tomography": {
+      "type": "object",
+      "required": ["n_global", "p_ring", "candidates_step1", "candidates_step2", "candidates_step3", "candidates_step4", "shannon_entropy_h0_bits", "info_gain_per_step_bits", "residual_entropy_step3_bits"],
+      "properties": {
+        "n_global": {"type": "integer", "const": 100000000},
+        "p_ring": {"type": "number", "const": 0.002},
+        "candidates_step1": {"type": "number", "const": 200000.0},
+        "candidates_step2": {"type": "number", "const": 400.0},
+        "candidates_step3": {"type": "number", "const": 0.80},
+        "candidates_step4": {"type": "number", "const": 0.0016},
+        "shannon_entropy_h0_bits": {"type": "number", "const": 26.575425},
+        "info_gain_per_step_bits": {"type": "number", "const": 8.965784},
+        "residual_entropy_step3_bits": {"type": "number", "const": 0.0}
+      }
+    },
+    "inverse_zdr_safety_siphon": {
+      "type": "object",
+      "required": ["eps0", "eps1", "eps_expert", "pi_prior", "k_queries", "likelihood_ratio", "posterior_k1", "posterior_k2", "posterior_k3", "p_capture_investigative", "p_capture_expert", "p_capture_benign"],
+      "properties": {
+        "eps0": {"type": "number", "const": 0.0001},
+        "eps1": {"type": "number", "const": 0.05},
+        "eps_expert": {"type": "number", "const": 0.015},
+        "pi_prior": {"type": "number", "const": 0.001},
+        "k_queries": {"type": "integer", "const": 90},
+        "likelihood_ratio": {"type": "number", "const": 500.0},
+        "posterior_k1": {"type": "number", "const": 0.333556},
+        "posterior_k2": {"type": "number", "const": 0.996020},
+        "posterior_k3": {"type": "number", "const": 0.999992},
+        "p_capture_investigative": {"type": "number", "const": 0.990112},
+        "p_capture_expert": {"type": "number", "const": 0.743398},
+        "p_capture_benign": {"type": "number", "const": 0.008960}
+      }
+    },
+    "insider_bribe_asymmetry": {
+      "type": "object",
+      "required": ["salary_usd", "abouammo_bribe_usd", "cartel_bounty_usd", "bribe_to_salary_multiple", "n_staff", "p_insider", "poisson_lambda", "p_at_least_one_compromise"],
+      "properties": {
+        "salary_usd": {"type": "number", "const": 120000.0},
+        "abouammo_bribe_usd": {"type": "number", "const": 300000.0},
+        "cartel_bounty_usd": {"type": "number", "const": 1500000.0},
+        "bribe_to_salary_multiple": {"type": "number", "const": 12.5},
+        "n_staff": {"type": "integer", "const": 25000},
+        "p_insider": {"type": "number", "const": 0.0002},
+        "poisson_lambda": {"type": "number", "const": 5.0},
+        "p_at_least_one_compromise": {"type": "number", "const": 0.993265}
+      }
+    },
+    "autoregressive_basin_collapse": {
+      "type": "object",
+      "required": ["m1_0", "alpha", "beta", "t_star", "t_horizon", "m1_at_refusal", "post_refusal_steps", "m1_12", "b0_12"],
+      "properties": {
+        "m1_0": {"type": "number", "const": 0.85},
+        "alpha": {"type": "number", "const": 0.96},
+        "beta": {"type": "number", "const": 0.35},
+        "t_star": {"type": "integer", "const": 3},
+        "t_horizon": {"type": "integer", "const": 12},
+        "m1_at_refusal": {"type": "number", "const": 0.783360},
+        "post_refusal_steps": {"type": "integer", "const": 9},
+        "m1_12": {"type": "number", "const": 0.000062},
+        "b0_12": {"type": "number", "const": 0.999938}
+      }
+    },
+    "efta_benchmark_invariants": {
+      "type": "object",
+      "required": ["dual_stamped_pages", "post_sdny_gm_excision_rate_pct", "missing_bank_pages", "shattered_boundary_rate_pct", "jpm_shattered_rate_pct", "db_shattered_rate_pct", "morris_excised_credits_usd"],
+      "properties": {
+        "dual_stamped_pages": {"type": "integer", "const": 125373},
+        "post_sdny_gm_excision_rate_pct": {"type": "number", "const": 99.6722},
+        "missing_bank_pages": {"type": "integer", "const": 57057},
+        "shattered_boundary_rate_pct": {"type": "number", "const": 95.8991},
+        "jpm_shattered_rate_pct": {"type": "number", "const": 98.5511},
+        "db_shattered_rate_pct": {"type": "number", "const": 94.8478},
+        "morris_excised_credits_usd": {"type": "number", "const": 120874653.42}
+      }
+    },
+    "capital_structure_waterfall": {
+      "type": "object",
+      "required": ["tranches", "total_debt_stack_usd"],
+      "properties": {
+        "total_debt_stack_usd": {"type": "number", "const": 5678591762.11},
+        "tranches": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_usd", "seniority"],
+            "properties": {
+              "tranche": {"type": "string"},
+              "principal_usd": {"type": "number"},
+              "seniority": {"type": "integer", "minimum": 1, "maximum": 6},
+              "coupon_or_pik": {"type": ["string", "null"]},
+              "collateral_guarantor_box": {"type": "string"},
+              "breakeven_ev_threshold_usd": {"type": "number"}
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "event": {"type": "string"}
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_target", "ring_2_bdc_co_lenders", "ring_3_insurer_sidecars", "ring_4_auditors_valuators_admins", "ring_5_pension_lps_gatekeepers", "ring_6_trustees_agents_counsel"],
+      "properties": {
+        "ring_1_primary_target": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "ring"],
+            "properties": {
+              "legal_name": {"type": "string"},
+              "ticker": {"type": ["string", "null"]},
+              "cik": {"type": ["string", "null"], "pattern": "^[0-9]{10}$"},
+              "crd": {"type": ["string", "null"], "pattern": "^[0-9]+$"},
+              "naic": {"type": ["string", "null"]},
+              "pcaob_id": {"type": ["string", "null"]},
+              "court_dockets": {"type": "array", "items": {"type": "string"}},
+              "ring": {"type": "integer", "minimum": 1, "maximum": 6}
+            }
+          }
+        },
+        "ring_2_bdc_co_lenders": {"$ref": "#/$defs/ringEntryList"},
+        "ring_3_insurer_sidecars": {"$ref": "#/$defs/ringEntryList"},
+        "ring_4_auditors_valuators_admins": {"$ref": "#/$defs/ringEntryList"},
+        "ring_5_pension_lps_gatekeepers": {"$ref": "#/$defs/ringEntryList"},
+        "ring_6_trustees_agents_counsel": {"$ref": "#/$defs/ringEntryList"}
+      }
+    }
+  },
+  "$defs": {
+    "ringEntryList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["legal_name", "ring"],
+        "properties": {
+          "legal_name": {"type": "string"},
+          "ticker": {"type": ["string", "null"]},
+          "cik": {"type": ["string", "null"], "pattern": "^[0-9]{10}$"},
+          "crd": {"type": ["string", "null"], "pattern": "^[0-9]+$"},
+          "naic": {"type": ["string", "null"]},
+          "pcaob_id": {"type": ["string", "null"]},
+          "court_dockets": {"type": "array", "items": {"type": "string"}},
+          "ring": {"type": "integer", "minimum": 2, "maximum": 6}
+        }
+      }
+    }
+  }
+}
