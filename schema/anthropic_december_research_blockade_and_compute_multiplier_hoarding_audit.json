@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:anthropic_december_research_blockade_and_compute_multiplier_hoarding_audit.json",
+  "title": "Anthropic December Research Blockade and Compute Multiplier Hoarding Audit (SPEC-ANTHROPIC-DECEMBER-RESEARCH-BLOCKADE-AND-COMPUTE-MULTIPLIER-HOARDING-AUDIT-v1.0)",
+  "description": "Schema for the 4-file bundle auditing Anthropic PBC's December 18, 2026 research-blockade disclosure: the 8.0000x (2^3) compute-multiplier stranded-lease identity ($940,712.50M all-in), Sherman Act Section 2 profit-sacrifice equilibrium, FRE 801(d)(2) party-opponent admission posterior collapse (p1: 0.99984003 -> 1.00000000), and the $420,966.60M 5-tranche recovery waterfall.",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "bundle_id": {
+      "const": "SPEC-ANTHROPIC-DECEMBER-RESEARCH-BLOCKADE-AND-COMPUTE-MULTIPLIER-HOARDING-AUDIT-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_primary_target_and_hyperscaler_counterparties",
+        "ring_2_public_bdc_and_credit_co_lenders",
+        "ring_3_regulated_insurance_and_sidecar_counterparties",
+        "ring_4_pcaob_auditors_valuation_agents_bookrunners_and_admins",
+        "ring_5_public_pension_lps_philanthropic_conduits_and_gatekeepers",
+        "ring_6_indenture_trustees_ltbt_rating_agencies_and_dockets"
+      ],
+      "properties": {
+        "ring_1_primary_target_and_hyperscaler_counterparties": {
+          "type": "array",
+          "minItems": 6,
+          "items": { "type": "string", "minLength": 20 }
+        },
+        "ring_2_public_bdc_and_credit_co_lenders": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "type": "string", "minLength": 20 }
+        },
+        "ring_3_regulated_insurance_and_sidecar_counterparties": {
+          "type": "array",
+          "minItems": 3,
+          "items": { "type": "string", "minLength": 20 }
+        },
+        "ring_4_pcaob_auditors_valuation_agents_bookrunners_and_admins": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "type": "string", "minLength": 20 }
+        },
+        "ring_5_public_pension_lps_philanthropic_conduits_and_gatekeepers": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "type": "string", "minLength": 20 }
+        },
+        "ring_6_indenture_trustees_ltbt_rating_agencies_and_dockets": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "type": "string", "minLength": 20 }
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "additionalProperties": { "type": "number" },
+      "required": [
+        "compounded_cm_divisor",
+        "compounded_cm_retained_compute_fraction",
+        "compounded_cm_deflation_pct",
+        "post_cm_economic_replacement_disclosed_m",
+        "post_cm_economic_replacement_all_in_m",
+        "stranded_compute_overhang_disclosed_m",
+        "stranded_compute_overhang_all_in_m",
+        "cm_discovery_velocity_speedup_x",
+        "prior_ach_posterior_p1",
+        "post_mccandlish_fre801d2_posterior_p1",
+        "quadratic_retry_billing_multiplier_x",
+        "fable_52_no_wrong_fact_regression_bps",
+        "fable_52_honesty_elo_delta",
+        "waterfall_total_priority_stack_m",
+        "dec_18_2026_stock_close_usd",
+        "dec_18_2026_computed_mkt_cap_billions",
+        "ipo_base_gross_proceeds_m",
+        "combined_offering_proceeds_m",
+        "regime_transition_annual_hazard_rate",
+        "statutory_repose_horizon_years",
+        "effective_annual_regime_discount_factor",
+        "four_year_regime_pv_weight",
+        "four_year_raw_liability_divisor_x",
+        "four_year_article_iii_statutory_pv_weight",
+        "statutory_to_regime_discount_mismatch_ratio_x",
+        "class_f_combined_insider_voting_pct",
+        "cumulative_founder_secondary_cash_sales_usd",
+        "ipo_founder_secondary_cash_sales_usd"
+      ],
+      "properties": {
+        "compounded_cm_divisor": { "const": 8.0 },
+        "compounded_cm_retained_compute_fraction": { "const": 0.125 },
+        "compounded_cm_deflation_pct": { "const": 87.5 },
+        "post_cm_economic_replacement_disclosed_m": { "const": 111925.0 },
+        "post_cm_economic_replacement_all_in_m": { "const": 134387.5 },
+        "stranded_compute_overhang_disclosed_m": { "const": 783475.0 },
+        "stranded_compute_overhang_all_in_m": { "const": 940712.5 },
+        "cm_discovery_velocity_speedup_x": { "const": 1460.0 },
+        "prior_ach_posterior_p1": { "const": 0.99984003 },
+        "post_mccandlish_fre801d2_posterior_p1": { "const": 1.0 },
+        "quadratic_retry_billing_multiplier_x": { "const": 10.6667 },
+        "fable_52_no_wrong_fact_regression_bps": { "const": -60.0 },
+        "fable_52_honesty_elo_delta": { "const": 19 },
+        "waterfall_total_priority_stack_m": { "const": 420966.6 },
+        "dec_18_2026_stock_close_usd": { "const": 155.07 },
+        "dec_18_2026_computed_mkt_cap_billions": { "const": 2121.3576 },
+        "ipo_base_gross_proceeds_m": { "const": 81340.0 },
+        "combined_offering_proceeds_m": { "const": 107340.0 },
+        "regime_transition_annual_hazard_rate": { "const": 0.75 },
+        "statutory_repose_horizon_years": { "const": 4.0 },
+        "effective_annual_regime_discount_factor": { "const": 0.23809524 },
+        "four_year_regime_pv_weight": { "const": 0.00321368 },
+        "four_year_raw_liability_divisor_x": { "const": 311.1696 },
+        "four_year_article_iii_statutory_pv_weight": { "const": 0.82270247 },
+        "statutory_to_regime_discount_mismatch_ratio_x": { "const": 256.0 },
+        "class_f_combined_insider_voting_pct": { "const": 61.3 },
+        "cumulative_founder_secondary_cash_sales_usd": { "const": 6780991814 },
+        "ipo_founder_secondary_cash_sales_usd": { "const": 1962837618 }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "event": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target_custodian_and_join_keys",
+          "statutory_procedural_hook",
+          "exact_schedule_a_substrate_request",
+          "privilege_log_and_fifth_amendment_doctrines",
+          "bilateral_evidentiary_gate"
+        ],
+        "properties": {
+          "target_custodian_and_join_keys": {
+            "type": "string",
+            "minLength": 20
+          },
+          "statutory_procedural_hook": {
+            "type": "string",
+            "minLength": 10
+          },
+          "exact_schedule_a_substrate_request": {
+            "type": "string",
+            "minLength": 50
+          },
+          "privilege_log_and_fifth_amendment_doctrines": {
+            "type": "string",
+            "minLength": 20
+          },
+          "bilateral_evidentiary_gate": {
+            "type": "string",
+            "minLength": 50
+          }
+        }
+      }
+    }
+  }
+}

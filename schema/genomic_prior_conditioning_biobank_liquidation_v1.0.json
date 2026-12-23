@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:genomic_prior_conditioning_biobank_liquidation_v1.0.json",
+  "title": "SPEC-GENOMIC-PRIOR-CONDITIONING-AND-BIOBANK-DISTRESSED-LIQUIDATION-v1.0 Schema",
+  "description": "JSON Schema Draft 2020-12 validating the N=1 biological rainbow table, Kalman-Bucy DARE trace collapse, conditional Shannon entropy collapse, DOJ 28 C.F.R. Part 202 bulk genomic thresholds, Mendelian IBD kinship closure, the In re 23andMe (Case No. 25-40976-357) Section 363 tranche waterfall, and the sovereign LifeLog/TIA Ashby self-liquidation and Bayesian base-rate false-positive paradox.",
+  "type": "object",
+  "required": [
+    "jurisdiction_context",
+    "cfaa_compliance_attestation",
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "debt_stack_tranches",
+    "tranche_recovery_waterfall",
+    "catalyst_calendar",
+    "nobus_multi_ingress_fallacy"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "jurisdiction_context": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "ISO 3166-1 alpha-2 jurisdiction code."
+    },
+    "cfaa_compliance_attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statute",
+        "attestation",
+        "attested_by",
+        "zero_unauthorized_access"
+      ],
+      "properties": {
+        "statute": { "type": "string", "const": "18 U.S.C. § 1030" },
+        "attestation": { "type": "string" },
+        "attested_by": { "type": "string" },
+        "zero_unauthorized_access": { "type": "boolean", "const": true }
+      }
+    },
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-GENOMIC-PRIOR-CONDITIONING-AND-BIOBANK-DISTRESSED-LIQUIDATION-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_targets",
+        "ring_2_credit_and_institutional_holders",
+        "ring_3_insurance_and_sidecar_counterparties",
+        "ring_4_auditors_and_valuation_agents",
+        "ring_5_public_pension_lps",
+        "ring_6_trustees_agents_ratings_and_counsel",
+        "court_dockets_and_regulatory_orders"
+      ],
+      "properties": {
+        "ring_1_primary_targets": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "cik"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "ticker": { "type": "string" },
+              "cik": { "type": "string", "pattern": "^[0-9]{10}$" },
+              "role": { "type": "string" }
+            }
+          }
+        },
+        "ring_2_credit_and_institutional_holders": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "cik"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "ticker": { "type": "string" },
+              "cik": { "type": "string", "pattern": "^[0-9]{10}$" },
+              "crd": { "type": "string" }
+            }
+          }
+        },
+        "ring_3_insurance_and_sidecar_counterparties": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "naic_code"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "ticker": { "type": "string" },
+              "cik": { "type": "string" },
+              "naic_code": { "type": "string" }
+            }
+          }
+        },
+        "ring_4_auditors_and_valuation_agents": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "pcaob_id"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "pcaob_id": { "type": "string" },
+              "audited_entity": { "type": "string" }
+            }
+          }
+        },
+        "ring_5_public_pension_lps": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "role"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "cik": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          }
+        },
+        "ring_6_trustees_agents_ratings_and_counsel": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "role"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "cik": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          }
+        },
+        "court_dockets_and_regulatory_orders": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["caption", "docket_number", "forum"],
+            "properties": {
+              "caption": { "type": "string" },
+              "docket_number": { "type": "string" },
+              "forum": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "trace_p_inf_uncond",
+        "trace_p_inf_cond",
+        "trace_collapse_pct",
+        "parameter_variance_uncond",
+        "parameter_variance_cond",
+        "parameter_variance_reduction_pct",
+        "h_uncond_bits",
+        "h_cond_bits",
+        "mutual_information_bits",
+        "entropy_collapse_pct",
+        "pi_0",
+        "pi_omega",
+        "genomic_bulk_threshold_persons",
+        "health_financial_bulk_threshold_persons",
+        "genomic_vs_health_financial_ratio",
+        "23andme_multiple_of_genomic_threshold",
+        "p_ibd_at_2pct_6_6M",
+        "p_ibd_at_15_1515pct_50M",
+        "total_senior_claims_usd",
+        "regeneron_per_genome_usd",
+        "ttam_per_genome_usd",
+        "equity_pct_of_peak_ttam",
+        "peak_to_trough_wipeout_pct",
+        "n_citizens",
+        "prior_base_rate",
+        "true_positives",
+        "false_positives",
+        "ppv_pct",
+        "fdr_pct"
+      ],
+      "properties": {
+        "trace_p_inf_uncond": { "type": "number", "const": 4.825 },
+        "trace_p_inf_cond": { "type": "number", "const": 0.3125 },
+        "trace_collapse_pct": { "type": "number", "const": 93.5233 },
+        "parameter_variance_uncond": { "type": "number", "const": 1.0 },
+        "parameter_variance_cond": { "type": "number", "const": 0.04 },
+        "parameter_variance_reduction_pct": { "type": "number", "const": 96.0 },
+        "h_uncond_bits": { "type": "number", "const": 2.1844 },
+        "h_cond_bits": { "type": "number", "const": 0.2418 },
+        "mutual_information_bits": { "type": "number", "const": 1.9426 },
+        "entropy_collapse_pct": { "type": "number", "const": 88.9306 },
+        "pi_0": { "type": "number", "const": 0.34 },
+        "pi_omega": { "type": "number", "const": 0.945 },
+        "genomic_bulk_threshold_persons": { "type": "integer", "const": 100 },
+        "health_financial_bulk_threshold_persons": { "type": "integer", "const": 10000 },
+        "genomic_vs_health_financial_ratio": { "type": "number", "const": 100.0 },
+        "23andme_multiple_of_genomic_threshold": { "type": "number", "const": 150000.0 },
+        "p_ibd_at_2pct_6_6M": { "type": "number", "const": 0.9924 },
+        "p_ibd_at_15_1515pct_50M": { "type": "number", "const": 0.999999 },
+        "total_senior_claims_usd": { "type": "number", "const": 215000000.0 },
+        "regeneron_per_genome_usd": { "type": "number", "const": 17.07 },
+        "ttam_per_genome_usd": { "type": "number", "const": 20.33 },
+        "equity_pct_of_peak_ttam": { "type": "number", "const": 1.5 },
+        "peak_to_trough_wipeout_pct": { "type": "number", "const": 98.5 },
+        "n_citizens": { "type": "integer", "const": 330000000 },
+        "prior_base_rate": { "type": "number", "const": 0.000001 },
+        "true_positives": { "type": "number", "const": 329.67 },
+        "false_positives": { "type": "number", "const": 329999.67 },
+        "ppv_pct": { "type": "number", "const": 0.0998 },
+        "fdr_pct": { "type": "number", "const": 99.9002 }
+      }
+    },
+    "nobus_multi_ingress_fallacy": {
+      "type": "object",
+      "required": [
+        "meta_fte_fy2025",
+        "p_node_annual",
+        "expected_compromised_nodes_lambda",
+        "p_nobus_survival_pct",
+        "p_compromise_pct",
+        "seed_accounts_23andme",
+        "exfiltrated_profiles_23andme",
+        "graph_amplification_factor",
+        "meta_scraped_records"
+      ],
+      "properties": {
+        "meta_fte_fy2025": { "type": "integer", "const": 78865 },
+        "p_node_annual": { "type": "number", "const": 0.0001 },
+        "expected_compromised_nodes_lambda": { "type": "number", "const": 7.8865 },
+        "p_nobus_survival_pct": { "type": "number", "const": 0.0376 },
+        "p_compromise_pct": { "type": "number", "const": 99.9624 },
+        "seed_accounts_23andme": { "type": "integer", "const": 14000 },
+        "exfiltrated_profiles_23andme": { "type": "integer", "const": 6900000 },
+        "graph_amplification_factor": { "type": "number", "const": 492.8571 },
+        "meta_scraped_records": { "type": "integer", "const": 533000000 }
+      }
+    },
+    "debt_stack_tranches": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche_name", "principal_usd", "seniority", "collateral_or_guarantor_box", "breakeven_ev_usd"],
+        "properties": {
+          "tranche_name": { "type": "string" },
+          "principal_usd": { "type": "number" },
+          "coupon": { "type": "string" },
+          "seniority": { "type": "string" },
+          "collateral_or_guarantor_box": { "type": "string" },
+          "breakeven_ev_usd": { "type": "number" }
+        }
+      }
+    },
+    "tranche_recovery_waterfall": {
+      "type": "object",
+      "required": ["case_no", "regeneron_bid_usd", "ttam_bid_usd", "equity_residual_ttam_usd", "equity_pct_of_peak_ttam"],
+      "properties": {
+        "case_no": { "type": "string", "const": "25-40976-357" },
+        "regeneron_bid_usd": { "type": "number", "const": 256000000.0 },
+        "ttam_bid_usd": { "type": "number", "const": 305000000.0 },
+        "equity_residual_ttam_usd": { "type": "number", "const": 90000000.0 },
+        "equity_pct_of_peak_ttam": { "type": "number", "const": 1.5 }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "docket_or_filing_reference"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "event": { "type": "string" },
+          "docket_or_filing_reference": { "type": "string" }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "custodian_entity",
+          "machine_join_keys",
+          "registered_service_address",
+          "statutory_hook",
+          "temporal_window",
+          "schedule_a_substrate_request",
+          "privilege_piercing_predicate",
+          "h0_exoneration_vs_h1_lock"
+        ],
+        "properties": {
+          "custodian_entity": { "type": "string" },
+          "machine_join_keys": { "type": "array", "items": { "type": "string" } },
+          "registered_service_address": { "type": "string" },
+          "statutory_hook": { "type": "string" },
+          "temporal_window": { "type": "string" },
+          "schedule_a_substrate_request": { "type": "string" },
+          "privilege_piercing_predicate": { "type": "string" },
+          "h0_exoneration_vs_h1_lock": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:parasitic_shield_ngo_grant_chain.json",
+  "title": "Parasitic Shield NGO Grant Chain Bundle",
+  "description": "Structured-data contract for SPEC-PARASITIC-SHIELD-NGO-GRANT-CHAIN-v1.0. Locks the closed-form constants and outputs of the seven governing equations (EQ-1..EQ-7), the Axis 1 one-hop OSF grant matrix, the Module 2 Form 990 opacity revealed-preference record, the 6-ring entity and instrument cross-index, the VQ-1..VQ-19 verification registry, the hard-date catalyst calendar, the 5-column Rule 45 third-party subpoena schedule, and the 3-Layer International Grant Boundary confirming zero primary-record evidence of direct Bill Gates personal/DAF/foundation funding to B4U-ACT (EIN 33-1029673) or Prostasia Foundation (EIN 82-2700675) while auditing Layer 2 ($606,574,840) and Layer 3 ($239,216,538 + $15,108,285) wholesale 26 U.S.C. § 4942 capitalization.",
+  "type": "object",
+  "required": [
+    "locked_constants_and_outputs",
+    "governing_equations",
+    "entity_and_instrument_ids",
+    "catalyst_calendar",
+    "subpoena_targets",
+    "central_hub_and_breaker_architecture",
+    "culpability_and_scienter_gradient"
+  ],
+  "properties": {
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "grant_components_usd",
+        "grant_portfolio_total_usd",
+        "fna_indirect_rate",
+        "eq2_mutation_index",
+        "eq2_camouflage_retention",
+        "eq3_threshold_layers_k_star",
+        "kinship_odds_ratios",
+        "ace_decompositions",
+        "tranche_stack_usd_m",
+        "siecus_grant_spike_ratio",
+        "fy2022_to_fy2024_delta_pct",
+        "woodhull_growth_pct",
+        "bf10_decisiveness_floor",
+        "hanlon_razor_falsification_lr",
+        "osf_8_march_ecosystem_subtotal_usd",
+        "osf_41_grant_matrix_2016_2024_usd",
+        "osf_to_hrw_2010_challenge_grant_usd",
+        "osf_to_hrw_2016_2023_verified_grants_usd",
+        "eq7_guardianless_child_expected_cost",
+        "gates_annual_payout_velocity_per_day_usd",
+        "gates_8_march_signatory_and_un_ecosystem_total_usd",
+        "gates_jhu_gates_institute_backbone_total_usd",
+        "gates_vya_10_to_14_geas_portfolio_total_usd"
+      ],
+      "properties": {
+        "grant_components_usd": {
+          "type": "array",
+          "const": [1770608, 2685253, 890848, 469289]
+        },
+        "grant_portfolio_total_usd": { "const": 5815998 },
+        "fna_indirect_rate": { "const": 0.4556 },
+        "eq2_mutation_index": { "const": 0.032 },
+        "eq2_camouflage_retention": { "const": 0.288 },
+        "eq3_threshold_layers_k_star": {
+          "type": "number",
+          "minimum": 7.04,
+          "maximum": 7.05
+        },
+        "kinship_odds_ratios": { "const": [5.1, 3.7, 2.1, 1.7, 7.7] },
+        "ace_decompositions": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["h2", "c2", "e2"],
+            "properties": {
+              "h2": { "enum": [0.4, 0.46] },
+              "c2": { "const": 0.02 },
+              "e2": { "enum": [0.58, 0.52] }
+            }
+          }
+        },
+        "tranche_stack_usd_m": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_usd_m"],
+            "properties": {
+              "tranche": { "enum": ["T1 Senior Secured Term Loan", "T2 Second-Lien Notes", "T3 Senior Unsecured Notes", "T4 Mezzanine PIK Notes", "T5 Shareholder Loans"] },
+              "principal_usd_m": { "enum": [400.0, 250.0, 350.0, 300.0, 200.0] }
+            }
+          }
+        },
+        "siecus_grant_spike_ratio": { "const": 16.986 },
+        "fy2022_to_fy2024_delta_pct": { "const": -90.72 },
+        "woodhull_growth_pct": { "const": 729.73 },
+        "bf10_decisiveness_floor": { "const": 100 },
+        "hanlon_razor_falsification_lr": { "const": 4096.0 },
+        "osf_8_march_ecosystem_subtotal_usd": { "const": 28240848 },
+        "osf_41_grant_matrix_2016_2024_usd": { "const": 26869512 },
+        "osf_utoronto_or2015_25930_usd": { "const": 1368350 },
+        "osf_to_hrw_2010_challenge_grant_usd": { "const": 100000000 },
+        "osf_to_hrw_2016_2023_verified_grants_usd": { "const": 6584376 },
+        "hrw_fy2024_revenue_usd": { "const": 77672177 },
+        "hrw_fy2024_assets_usd": { "const": 219032950 },
+        "aclu_foundation_fy2025_revenue_usd": { "const": 306750536 },
+        "aclu_foundation_fy2025_assets_usd": { "const": 961853261 },
+        "woodhull_5yr_grants_received_usd": { "const": 4831348 },
+        "siecus_5yr_grants_received_usd": { "const": 7887042 },
+        "atsa_fy2024_revenue_usd": { "const": 1605089 },
+        "jpi_fy2024_revenue_usd": { "const": 1482111 },
+        "jlc_fy2024_revenue_usd": { "const": 4437803 },
+        "acsol_fy2024_revenue_usd": { "const": 102537 },
+        "narsol_fy2024_revenue_usd": { "const": 38252 },
+        "eq7_guardianless_child_expected_cost": { "const": 0 },
+        "map_studies_audited_count": { "const": 71 },
+        "map_studies_data_overlap_pct": { "const": 40.0 },
+        "gates_direct_map_funding_evidence_usd": { "const": 0 },
+        "gates_direct_icj_funding_usd": { "const": 0 },
+        "gates_annual_payout_velocity_per_day_usd": { "const": 16045908.43 },
+        "gates_unfpa_51_grants_total_usd": { "const": 276699543 },
+        "gates_pop_council_52_grants_total_usd": { "const": 132877073 },
+        "gates_ippf_29_grants_total_usd": { "const": 84360129 },
+        "gates_who_hrp_srh_fp_subset_total_usd": { "const": 76704470 },
+        "gates_unaids_25_grants_total_usd": { "const": 32552341 },
+        "gates_rutgers_inv_008426_total_usd": { "const": 3381284 },
+        "gates_8_march_signatory_and_un_ecosystem_total_usd": { "const": 606574840 },
+        "gates_jhu_gates_institute_backbone_total_usd": { "const": 239216538 },
+        "gates_vya_10_to_14_geas_portfolio_total_usd": { "const": 15108285 }
+      }
+    },
+    "verification_questions": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "required": ["vq_id", "question"],
+        "properties": {
+          "vq_id": {
+            "enum": ["VQ-1", "VQ-2", "VQ-3", "VQ-4", "VQ-5", "VQ-6", "VQ-7", "VQ-8", "VQ-9", "VQ-10", "VQ-11", "VQ-12", "VQ-13", "VQ-14", "VQ-15", "VQ-16", "VQ-17", "VQ-18", "VQ-19"]
+          },
+          "question": { "type": "string", "minLength": 12 }
+        }
+      }
+    },
+    "selection_filters": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["filter_id", "name", "mechanism"],
+        "properties": {
+          "filter_id": { "enum": ["FILTER-1", "FILTER-2", "FILTER-3"] },
+          "name": { "type": "string", "minLength": 8 },
+          "mechanism": { "type": "string", "minLength": 16 }
+        }
+      }
+    },
+    "governing_equations": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["eq_id", "name", "closed_form"],
+        "properties": {
+          "eq_id": { "enum": ["EQ-1", "EQ-2", "EQ-3", "EQ-4", "EQ-5", "EQ-6", "EQ-7"] },
+          "name": { "type": "string", "minLength": 8 },
+          "closed_form": { "type": "string", "minLength": 12 }
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["ring", "ring_label", "entities"],
+        "properties": {
+          "ring": { "enum": [1, 2, 3, 4, 5, 6] },
+          "ring_label": {
+            "enum": [
+              "primary_target_gp_sponsor_and_family_office_shells",
+              "public_bdc_co_lenders_and_credit_funds",
+              "regulated_insurance_balance_sheet_and_sidecar_counterparties",
+              "pcaob_auditors_valuation_agents_and_fund_admins",
+              "foia_subject_public_grantors_pensions_and_gatekeeper_consultants",
+              "indenture_trustees_admin_agents_rating_agencies_and_counsel"
+            ]
+          },
+          "entities": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["legal_name", "registry", "registry_id", "verification_status"],
+              "properties": {
+                "legal_name": { "type": "string", "minLength": 2 },
+                "registry": { "enum": ["SEC EDGAR", "IAPD", "PCAOB", "IRS TEOS", "NAIC", "NYSCEF", "CA AG Registry of Charitable Trusts", "MD Secretary of State"] },
+                "registry_id": {
+                  "type": "string",
+                  "pattern": "^([0-9]{10}|[0-9]{2}-[0-9]{7}|80[12]-[0-9]{4,6}|PCAOB-[0-9]{3,6})$"
+                },
+                "verification_status": { "const": "VERIFIED_PRIMARY_RECORD" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "event_type"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string", "minLength": 4 },
+          "event_type": {
+            "enum": ["shell_mutation", "fiscal_year_end", "grant_cycle_expiry", "certification_cycle"]
+          }
+        }
+      },
+      "examples": [[
+        { "date": "1994-06-30", "event": "Three-shell camouflage mutation completed", "event_type": "shell_mutation" },
+        { "date": "2022-12-31", "event": "FY2022 Form 990 Schedule A grants $5,001,910", "event_type": "fiscal_year_end" },
+        { "date": "2024-12-31", "event": "FY2024 Form 990 Schedule A grants $464,325", "event_type": "fiscal_year_end" },
+        { "date": "2025-12-31", "event": "t+1 grant-certification cycle (Section 10A / SOX 906 analog)", "event_type": "certification_cycle" }]]
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "statutory_hook",
+          "document_request",
+          "privilege_piercing_predicate",
+          "evidentiary_proof"
+        ],
+        "properties": {
+          "target_custodian": {
+            "type": "object",
+            "required": ["entity_name", "ring", "service_address"],
+            "properties": {
+              "entity_name": { "type": "string", "minLength": 2 },
+              "ring": { "enum": [3, 4, 5, 6] },
+              "service_address": { "type": "string", "minLength": 8 }
+            }
+          },
+          " statutory_hook_placeholder": null,
+          "statutory_hook": {
+            "enum": ["Fed. R. Civ. P. 45", "Fed. R. Civ. P. 26(b)(1)", "Fed. R. Bankr. P. 2004", "28 U.S.C. § 1782", "31 U.S.C. § 3733", "15 U.S.C. § 78u(d)(1)", "Cal. Gov. Code § 12584", "State FOIA / Sunshine Law"]
+          },
+          "document_request": {
+            "type": "string",
+            "pattern": "18 U\\.S\\.C\\. § 1519",
+            "minLength": 60
+          },
+          "privilege_piercing_predicate": {
+            "enum": ["Kovel", "Ackert", "Braswell", "Fisher", "Kordel", "Clark", "Miller", "Simons", "Jewell", "Global-Tech", "SCA_2703c2"]
+          },
+          "evidentiary_proof": { "type": "string", "minLength": 40 }
+        }
+      }
+    },
+    "central_hub_and_breaker_architecture": {
+      "type": "object",
+      "required": ["telemetry_layers", "central_hub_ciks", "compliance_asymmetry_ratio", "jhu_eviction_asymmetry_ratio", "institutional_breakers"],
+      "properties": {
+        "telemetry_layers": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "enum": [
+              "L1_payment_and_subscription_telemetry",
+              "L2_content_and_moderation_telemetry",
+              "L3_identity_and_access_telemetry",
+              "L4_infrastructure_and_network_telemetry"
+            ]
+          }
+        },
+        "central_hub_ciks": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["hub", "cik"],
+            "properties": {
+              "hub": { "enum": ["Discord", "Cloudflare", "Qualtrics", "Stripe", "PayPal"] },
+              "cik": { "enum": ["0001763840", "0001477333", "0001747748", "0001691342", "0001633917"] }
+            }
+          }
+        },
+        "compliance_asymmetry_ratio": { "const": 833333.33 },
+        "jhu_eviction_asymmetry_ratio": { "const": 601.79 },
+        "institutional_breakers": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": { "enum": ["BREAKER-1", "BREAKER-2", "BREAKER-3", "BREAKER-4", "BREAKER-5", "BREAKER-6"] }
+        }
+      }
+    },
+    "culpability_and_scienter_gradient": {
+      "type": "object",
+      "required": ["doctrinal_mechanisms", "culpability_tiers", "revealed_preference_anchors"],
+      "properties": {
+        "doctrinal_mechanisms": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "enum": [
+              "MECHANISM-1_WILLFUL_BLINDNESS_JEWELL_532_F2D_697_GLOBAL_TECH_563_US_754",
+              "MECHANISM-2_ADVERSE_SELECTION_TAINT_VAUGHAN_1996_STIGMA_CONTAGION_2010",
+              "MECHANISM-3_COMPLICITY_SIGNALING_SUNK_COST_HOSTAGE_GAMBETTA_2009_SCHELLING_1960",
+              "MECHANISM-4_INNOCENCE_OF_CHILDHOOD_ASYMMETRY_GJ_0_ZERO_CAPACITY"
+            ]
+          }
+        },
+        "culpability_tiers": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["tier_id", "scienter_standard"],
+            "properties": {
+              "tier_id": { "enum": ["TIER-1", "TIER-2", "TIER-3", "TIER-4", "TIER-5"] },
+              "scienter_standard": { "type": "string", "minLength": 12, "description": "MPC 2.02 scienter standard; TIER-1 includes State of Washington v. Institutional Grant Compliance (1:19-cr-00490-RMB, 1835 73rd Ave NE, Medina, WA)." }
+            }
+          }
+        },
+        "revealed_preference_anchors": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "enum": [
+              "ANCHOR-1_SURVIVOR_ENDOWMENT_INVERSION_VQ13_VQ4",
+              "ANCHOR-2_40PCT_ECHO_CHAMBER_KNOWN_FRONT_VQ2_VQ3",
+              "ANCHOR-3_GUARDIANLESS_CHILD_ERASE_EQ7_GJ_0",
+              "ANCHOR-4_UNIDIRECTIONAL_ERROR_VARIANCE_LR_4096_TO_1"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

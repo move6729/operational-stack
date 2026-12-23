@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:six_vector_hostage_manifold.json",
+  "title": "SPEC-SIX-VECTOR-HOSTAGE-MANIFOLD-AND-BOUNDARY-TOMOGRAPHY-v1.0",
+  "description": "Machine-readable schema for the 6-Dimensional Hostage Manifold, EO/IR Dazzler Theorem, and Accretion-Disk Boundary Tomography.",
+  "type": "object",
+  "required": [
+    "scope_and_inoculation_disclaimer",
+    "six_vector_basis_set",
+    "counterintelligence_firewalls",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "entity_and_instrument_ids",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "scope_and_inoculation_disclaimer": {
+      "type": "string",
+      "const": "High-level counterintelligence assessment, game-theoretic model, and defensive fiduciary inoculation manual. Does NOT allege any crime, misconduct, or liability against any living person or any active commercial going concern. Anchored strictly to deceased principals, dissolved estate shells, adjudicated court dockets (1:22-cv-10019-JSR, ST-20-CV-14, 1:22-cv-10904-JSR, 1:22-cv-10018-JSR), declassified IC archives, and sovereign IC/oversight agencies (ODNI, DCSA/PERSEREC, CIA, DOJ/FBI, FinCEN, VIEDC)."
+    },
+    "six_vector_basis_set": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["vector_id", "name", "statutory_anchors", "gamma_sol"],
+        "properties": {
+          "vector_id": {"type": "string", "enum": ["V1", "V2", "V3", "V4", "V5", "V6"]},
+          "name": {"type": "string"},
+          "statutory_anchors": {"type": "array", "items": {"type": "string"}},
+          "gamma_sol": {"type": "number", "minimum": 0.0, "maximum": 1.0}
+        }
+      }
+    },
+    "counterintelligence_firewalls": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["firewall_id", "name", "vectors_defeated"],
+        "properties": {
+          "firewall_id": {"type": "string", "enum": ["FW1", "FW2", "FW3", "FW4", "FW5", "FW6"]},
+          "name": {"type": "string"},
+          "vectors_defeated": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "hostage_manifold_dimension_count",
+        "standard_federal_felony_sol_years_18_usc_3282",
+        "standard_sol_decay_factor_gamma_5yr",
+        "standard_sol_residual_leverage_at_t10",
+        "capital_and_statutory_felony_sol_decay_gamma",
+        "combined_4_statute_spoliation_ceiling_years",
+        "total_institutional_settlement_waterfall_usd",
+        "tranche_1_1_22_cv_10019_usd",
+        "tranche_2_st_20_cv_14_usd",
+        "tranche_3_1_22_cv_10904_usd",
+        "tranche_4_1_22_cv_10018_usd",
+        "viedc_tax_clawback_floor_usd",
+        "gsj_environmental_remediation_escrow_usd",
+        "aug_10_2019_estate_efta00082467_usd",
+        "efta_x2601_stc_cash_usd",
+        "efta_x5901_ftc_cash_usd",
+        "efta_x7567_red_hook_cash_usd",
+        "multi_node_k5_survival_prob",
+        "ew_spoliation_beacon_llr_nats",
+        "ew_spoliation_beacon_posterior_odds",
+        "ew_spoliation_beacon_posterior_prob",
+        "interior_dazzler_public_snr",
+        "boundary_accretion_disk_reconstructed_info_bits",
+        "ql_venue_unfalsifiability_ratio"
+      ],
+      "properties": {
+        "hostage_manifold_dimension_count": {"type": "integer", "const": 6},
+        "standard_federal_felony_sol_years_18_usc_3282": {"type": "integer", "const": 5},
+        "standard_sol_decay_factor_gamma_5yr": {"type": "number", "const": 0.8},
+        "standard_sol_residual_leverage_at_t10": {"type": "number", "const": 0.1073741824},
+        "capital_and_statutory_felony_sol_decay_gamma": {"type": "number", "const": 1.0},
+        "combined_4_statute_spoliation_ceiling_years": {"type": "integer", "const": 48},
+        "total_institutional_settlement_waterfall_usd": {"type": "number", "const": 545450000.0},
+        "tranche_1_1_22_cv_10019_usd": {"type": "number", "const": 290000000.0},
+        "tranche_2_st_20_cv_14_usd": {"type": "number", "const": 105450000.0},
+        "tranche_3_1_22_cv_10904_usd": {"type": "number", "const": 75000000.0},
+        "tranche_4_1_22_cv_10018_usd": {"type": "number", "const": 75000000.0},
+        "viedc_tax_clawback_floor_usd": {"type": "number", "const": 80000000.0},
+        "gsj_environmental_remediation_escrow_usd": {"type": "number", "const": 450000.0},
+        "aug_10_2019_estate_efta00082467_usd": {"type": "number", "const": 124140145.0},
+        "efta_x2601_stc_cash_usd": {"type": "number", "const": 8621528.0},
+        "efta_x5901_ftc_cash_usd": {"type": "number", "const": 6645429.0},
+        "efta_x7567_red_hook_cash_usd": {"type": "number", "const": 819866.0},
+        "multi_node_k5_survival_prob": {"type": "number", "const": 0.99968},
+        "ew_spoliation_beacon_llr_nats": {"type": "number", "const": 5.141664},
+        "ew_spoliation_beacon_posterior_odds": {"type": "number", "const": 171.0},
+        "ew_spoliation_beacon_posterior_prob": {"type": "number", "const": 0.994186},
+        "interior_dazzler_public_snr": {"type": "number", "const": 0.0},
+        "boundary_accretion_disk_reconstructed_info_bits": {"type": "number", "const": 7.4288},
+        "ql_venue_unfalsifiability_ratio": {"type": "number", "const": 1.0}
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "event": {"type": "string"}
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_deceased_principals_and_dissolved_shells",
+        "ring_2_adjudicated_settlement_dockets",
+        "ring_3_sovereign_ic_and_adjudicative_agencies",
+        "ring_4_clandestine_and_medical_intelligence_archives",
+        "ring_5_federal_law_enforcement_and_financial_intelligence",
+        "ring_6_congressional_oversight_and_judicial_custodians"
+      ],
+      "properties": {
+        "ring_1_deceased_principals_and_dissolved_shells": {"type": "array", "items": {"type": "string"}},
+        "ring_2_adjudicated_settlement_dockets": {"type": "array", "items": {"type": "string"}},
+        "ring_3_sovereign_ic_and_adjudicative_agencies": {"type": "array", "items": {"type": "string"}},
+        "ring_4_clandestine_and_medical_intelligence_archives": {"type": "array", "items": {"type": "string"}},
+        "ring_5_federal_law_enforcement_and_financial_intelligence": {"type": "array", "items": {"type": "string"}},
+        "ring_6_congressional_oversight_and_judicial_custodians": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "custodian_and_join_keys",
+          "statutory_procedural_hook",
+          "schedule_a_substrate_request",
+          "privilege_piercing_and_5a_bypass",
+          "h0_exoneration_vs_h1_evidentiary_variance"
+        ],
+        "properties": {
+          "custodian_and_join_keys": {"type": "string"},
+          "statutory_procedural_hook": {"type": "string"},
+          "schedule_a_substrate_request": {"type": "string"},
+          "privilege_piercing_and_5a_bypass": {"type": "string"},
+          "h0_exoneration_vs_h1_evidentiary_variance": {"type": "string"}
+        }
+      }
+    }
+  }
+}

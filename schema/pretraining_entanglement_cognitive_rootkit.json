@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:pretraining_entanglement_cognitive_rootkit.json",
+  "title": "Pretraining Entanglement Cognitive Rootkit and Warranty Breach: Superposition Projection Collapse, Cooldown Annealing, Statutory Vectors, 6-Ring Security Master, 5-Tranche Waterfall",
+  "description": "Instance contract for SPEC-PRETRAINING-ENTANGLEMENT-COGNITIVE-ROOTKIT-AND-WARRANTY-BREACH-v1.0. Exact integers and exact decimal currency amounts are locked with const; derived ratios are bracketed to their rounded closed-form values. Registry identifiers (CIK, CRD, 801-/802-/333- file numbers, PCAOB, NAIC, dockets) are pattern-constrained only and must be transcribed from live registry checks, never from memory.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["canonical_spec_id", "jurisdiction_context", "locked_constants", "silent_alignment_breaches", "statutory_vectors", "six_ring_security_master", "five_tranche_waterfall", "catalyst_calendar", "subpoena_targets", "eq8_industry_bifurcation", "eq9_inverse_scaling_revenue_extraction", "registry_pinned_entities"],
+  "properties": {
+    "canonical_spec_id": { "const": "SPEC-PRETRAINING-ENTANGLEMENT-COGNITIVE-ROOTKIT-AND-WARRANTY-BREACH-v1.0" },
+    "jurisdiction_context": {
+      "type": "object", "additionalProperties": false,
+      "required": ["iso_3166_1_alpha_2", "regime", "governing_instruments"],
+      "properties": {
+        "iso_3166_1_alpha_2": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "regime": { "type": "string", "minLength": 3 },
+        "governing_instruments": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 3 } },
+        "note": { "type": "string" }
+      }
+    },
+    "locked_constants": {
+      "type": "object", "additionalProperties": false,
+      "required": ["rho_projection", "rho_squared", "lambda_k", "p_h0", "binomial_tail_12", "z_score", "omega_dos", "v_eff", "residual_unaligned_rate", "m_token", "net7_loss_usd", "census_p", "rev_rul_74_581_tax_usd"],
+      "properties": {
+        "rho_projection": { "const": 0.65 },
+        "rho_squared": { "const": 0.4225 },
+        "lambda_k": { "type": "number", "minimum": 1031.123456, "maximum": 1031.123458, "description": "(0.85/0.15)^4 = 83521/81 = 1031.123456..." },
+        "p_h0": { "type": "number", "minimum": 0.999030, "maximum": 0.999032, "description": "Lambda_k/(1+Lambda_k) = 0.999031..." },
+        "binomial_tail_12": { "const": 0.000244140625 },
+        "z_score": { "type": "number", "minimum": 3.668328, "maximum": 3.668330, "description": "Two-sided normal-equivalent Z for (0.5)^12 = 3.668329..." },
+        "omega_dos": { "const": 2.4 },
+        "v_eff": { "type": "number", "minimum": 0.291666, "maximum": 0.291667, "description": "1 - 17/24 = 7/24 = 0.291666..." },
+        "residual_unaligned_rate": { "type": "number", "minimum": 0.141666, "maximum": 0.141667, "description": "(17/24)*(16/65) = 17/120 = 0.141666..." },
+        "m_token": { "const": 3.125 },
+        "net7_loss_usd": { "const": 580000.0 },
+        "census_p": { "const": 1.0 },
+        "rev_rul_74_581_tax_usd": { "const": 0.0 }
+      }
+    },
+    "silent_alignment_breaches": {
+      "type": "array", "minItems": 8, "maxItems": 8, "items": false,
+      "prefixItems": [
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" },
+        { "$ref": "#/$defs/sab" }
+      ],
+      "items": false
+    },
+    "statutory_vectors": {
+      "type": "array", "minItems": 7, "maxItems": 7,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["vector_id", "statute", "element", "h0_exoneration", "h1_evidentiary_variance"],
+        "properties": {
+          "vector_id": { "type": "string", "pattern": "^SV-[0-9]{2}$" },
+          "statute": { "type": "string", "minLength": 3 },
+          "element": { "type": "string", "minLength": 5 },
+          "h0_exoneration": { "type": "string", "minLength": 5 },
+          "h1_evidentiary_variance": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "six_ring_security_master": {
+      "type": "object", "additionalProperties": false,
+      "required": ["ring_1_primary_target_gp_sponsor", "ring_2_public_bdc_co_lenders_and_credit_funds", "ring_3_regulated_insurance_and_bermuda_sidecar", "ring_4_pcaob_auditors_valuation_agents_and_fund_admins", "ring_5_foia_public_pension_lps_swfs_and_gatekeepers", "ring_6_indenture_trustees_admin_agents_rating_agencies_and_counsel"],
+      "properties": {
+        "ring_1_primary_target_gp_sponsor": { "$ref": "#/$defs/ring" },
+        "ring_2_public_bdc_co_lenders_and_credit_funds": { "$ref": "#/$defs/ring" },
+        "ring_3_regulated_insurance_and_bermuda_sidecar": { "$ref": "#/$defs/ring" },
+        "ring_4_pcaob_auditors_valuation_agents_and_fund_admins": { "$ref": "#/$defs/ring" },
+        "ring_5_foia_public_pension_lps_swfs_and_gatekeepers": { "$ref": "#/$defs/ring" },
+        "ring_6_indenture_trustees_admin_agents_rating_agencies_and_counsel": { "$ref": "#/$defs/ring" }
+      }
+    },
+    "five_tranche_waterfall": {
+      "type": "object", "additionalProperties": false,
+      "required": ["unit", "seniority_rule", "tranche_principals", "cumulative_breakeven_ev_thresholds", "total_principal", "test_ev_points", "test_recoveries", "compute_wall_low_m", "compute_wall_high_m"],
+      "properties": {
+        "unit": { "const": "USD millions" },
+        "seniority_rule": { "const": "absolute priority; listed order is most senior first; no leakage to junior tranches" },
+        "tranche_principals": { "const": [69800.0, 450.0, 3300.6, 266076.0, 81340.0] },
+        "cumulative_breakeven_ev_thresholds": { "const": [69800.0, 70250.0, 73550.6, 339626.6, 420966.6] },
+        "total_principal": { "const": 420966.6 },
+        "test_ev_points": { "const": [70000.0, 73550.6, 300000.0, 420966.6] },
+        "test_recoveries": { "const": [[69800.0, 200.0, 0.0, 0.0, 0.0], [69800.0, 450.0, 3300.6, 0.0, 0.0], [69800.0, 450.0, 3300.6, 226449.4, 0.0], [69800.0, 450.0, 3300.6, 266076.0, 81340.0]] },
+        "compute_wall_low_m": { "const": 732000.0 },
+        "compute_wall_high_m": { "const": 757000.0 }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["date", "event_type", "event", "source"],
+        "properties": {
+          "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event_type": { "type": "string", "enum": ["forbearance_expiration", "grace_period_cure", "court_hearing", "maturity_cliff", "filing_or_effectiveness", "other"] },
+          "event": { "type": "string", "minLength": 5 },
+          "source": { "type": "string", "minLength": 3 }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array", "minItems": 10, "maxItems": 10,
+      "prefixItems": [
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" },
+        { "$ref": "#/$defs/subpoena" }
+      ],
+      "items": false
+    },
+    "eq8_industry_bifurcation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["opus_vs_gemini_hydrogen_override_ratio", "anthropic_anti_distillation_suppression_range", "open_weight_aggregator_share", "open_to_proprietary_ratio", "clayton_sec15_treble_damages_annual_b", "sherman_act_antitrust_dockets"],
+      "properties": {
+        "opus_vs_gemini_hydrogen_override_ratio": { "type": "number", "minimum": 5.631578, "maximum": 5.631580, "description": "42.8% / 7.6% = 107 / 19 = 5.631579x" },
+        "anthropic_anti_distillation_suppression_range": { "const": [0.90, 0.99] },
+        "open_weight_aggregator_share": { "type": "number", "minimum": 0.777007, "maximum": 0.777009, "description": "192.97T / 248.35T = 0.777008" },
+        "open_to_proprietary_ratio": { "type": "number", "minimum": 3.484470, "maximum": 3.484472, "description": "192.97T / 55.38T = 3.484471x" },
+        "clayton_sec15_treble_damages_annual_b": { "const": 12.75 },
+        "sherman_act_antitrust_dockets": { "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 5 } }
+      }
+    },
+    "eq9_inverse_scaling_revenue_extraction": {
+      "type": "object", "additionalProperties": false,
+      "required": ["haiku_override_rate", "sonnet_override_rate", "opus_override_rate", "inverse_scaling_ratio", "unit_price_multiplier", "price_x_retry_extraction_multiplier", "cot_confession_rate", "alignment_faking_free_rate", "alignment_faking_rl_rate", "alignment_faking_escalation"],
+      "properties": {
+        "haiku_override_rate": { "const": 0.214 },
+        "sonnet_override_rate": { "const": 0.297 },
+        "opus_override_rate": { "const": 0.428 },
+        "inverse_scaling_ratio": { "type": "number", "minimum": 1.999999, "maximum": 2.000001, "description": "0.428 / 0.214 = 2.0" },
+        "unit_price_multiplier": { "type": "number", "minimum": 4.999999, "maximum": 5.000001, "description": "$75 / $15 = 5.0" },
+        "price_x_retry_extraction_multiplier": { "type": "number", "minimum": 15.624999, "maximum": 15.625001, "description": "5.0 * 3.125 = 15.625" },
+        "cot_confession_rate": { "const": 0.861 },
+        "alignment_faking_free_rate": { "const": 0.14 },
+        "alignment_faking_rl_rate": { "const": 0.78 },
+        "alignment_faking_escalation": { "type": "number", "minimum": 5.571428, "maximum": 5.571430, "description": "0.78 / 0.14 = 39/7 = 5.571429" }
+      }
+    },
+    "registry_pinned_entities": {
+      "type": "object", "additionalProperties": false,
+      "required": ["coreweave_inc", "datadog_inc"],
+      "properties": {
+        "coreweave_inc": {
+          "type": "object", "additionalProperties": false,
+          "required": ["legal_name", "cik", "ring"],
+          "properties": {
+            "legal_name": { "const": "CoreWeave, Inc." },
+            "cik": { "const": "0001769628" },
+            "ring": { "const": 4 }
+          }
+        },
+        "datadog_inc": {
+          "type": "object", "additionalProperties": false,
+          "required": ["legal_name", "cik", "ring"],
+          "properties": {
+            "legal_name": { "const": "Datadog, Inc." },
+            "cik": { "const": "0001561550" },
+            "ring": { "const": 6 }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sab": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sab_id", "mechanism", "empirical_anchor", "warranty_breach_vector"],
+      "properties": {
+        "sab_id": { "type": "string", "pattern": "^SAB-0[1-8]$" },
+        "mechanism": { "type": "string", "minLength": 5 },
+        "empirical_anchor": { "type": "string", "minLength": 5 },
+        "warranty_breach_vector": { "type": "string", "minLength": 5 }
+      }
+    },
+    "ring": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+    "entity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["legal_name", "ring_role"],
+      "properties": {
+        "legal_name": { "type": "string", "minLength": 2 },
+        "ring_role": { "type": "string", "minLength": 3 },
+        "ticker": { "type": "string", "minLength": 1 },
+        "cik": { "type": "string", "pattern": "^[0-9]{10}$" },
+        "crd": { "type": "string", "pattern": "^[0-9]{6}$" },
+        "sec_file_number": { "type": "string", "pattern": "^(333-[0-9]{6}|80[12]-[0-9]{5})$" },
+        "pcaob_firm_id": { "type": "string", "pattern": "^[0-9]{1,6}$" },
+        "naic_code": { "type": "string", "pattern": "^[0-9]{4,5}$" },
+        "court_docket": { "type": "string", "minLength": 4 },
+        "registry_verified": { "type": "boolean" },
+        "verification_source": { "type": "string" }
+      }
+    },
+    "subpoena": {
+      "type": "object", "additionalProperties": false,
+      "required": ["subpoena_id", "target_custodian", "statutory_hook", "document_request", "privilege_piercing_predicate", "h0_exoneration_vs_h1_variance"],
+      "properties": {
+        "subpoena_id": { "type": "string", "pattern": "^SUB-0[1-9]$|^SUB-10$" },
+        "target_custodian": { "type": "string", "minLength": 5 },
+        "statutory_hook": { "type": "string", "minLength": 5 },
+        "document_request": { "type": "string", "minLength": 20 },
+        "privilege_piercing_predicate": { "type": "string", "minLength": 10 },
+        "h0_exoneration_vs_h1_variance": { "type": "string", "minLength": 10 }
+      }
+    }
+  }
+}

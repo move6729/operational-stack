@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:palantir_kllm_wrapper_and_ontology_procurement_arbitrage_v1.0.json",
+  "title": "Palantir kLLM-Wrapper and Ontology Procurement Arbitrage Analysis",
+  "type": "object",
+  "required": [
+    "revenue",
+    "rd_and_sm",
+    "gaap_net_income",
+    "stock_based_compensation",
+    "balance_sheet",
+    "spac_cohort",
+    "share_classes",
+    "procurement_arbitrage",
+    "tranche_waterfall"
+  ],
+  "properties": {
+    "revenue": {
+      "type": "object",
+      "required": ["fy2023_musd", "fy2024_musd", "fy2025_musd", "sum_musd", "fy2025_gov_musd", "fy2025_gov_pct", "fy2025_comm_musd", "fy2025_comm_pct"],
+      "properties": {
+        "fy2023_musd": {"type": "number", "const": 2225.012},
+        "fy2024_musd": {"type": "number", "const": 2865.507},
+        "fy2025_musd": {"type": "number", "const": 4475.446},
+        "sum_musd": {"type": "number", "const": 9565.965},
+        "fy2025_gov_musd": {"type": "number", "const": 2402.287},
+        "fy2025_gov_pct": {"type": "number", "const": 53.677},
+        "fy2025_comm_musd": {"type": "number", "const": 2073.159},
+        "fy2025_comm_pct": {"type": "number", "const": 46.323}
+      }
+    },
+    "rd_and_sm": {
+      "type": "object",
+      "required": ["rd_fy2023_musd", "rd_fy2024_musd", "rd_fy2025_musd", "rd_sum_musd", "rd_intensity_fy25_pct", "sm_fy2023_musd", "sm_fy2024_musd", "sm_fy2025_musd", "sm_sum_musd", "sm_intensity_fy25_pct", "sm_over_rd_fy25", "sm_over_rd_3yr"],
+      "properties": {
+        "rd_fy2023_musd": {"type": "number", "const": 404.624},
+        "rd_fy2024_musd": {"type": "number", "const": 507.878},
+        "rd_fy2025_musd": {"type": "number", "const": 557.677},
+        "rd_sum_musd": {"type": "number", "const": 1470.179},
+        "rd_intensity_fy25_pct": {"type": "number", "const": 12.4608},
+        "sm_fy2023_musd": {"type": "number", "const": 744.992},
+        "sm_fy2024_musd": {"type": "number", "const": 887.755},
+        "sm_fy2025_musd": {"type": "number", "const": 1056.859},
+        "sm_sum_musd": {"type": "number", "const": 2689.606},
+        "sm_intensity_fy25_pct": {"type": "number", "const": 23.6146},
+        "sm_over_rd_fy25": {"type": "number", "const": 1.8951},
+        "sm_over_rd_3yr": {"type": "number", "const": 1.8294}
+      }
+    },
+    "gaap_net_income": {
+      "type": "object",
+      "required": ["fy2023_musd", "fy2024_musd", "fy2025_musd", "sum_musd", "fy2023_24_sum_musd"],
+      "properties": {
+        "fy2023_musd": {"type": "number", "const": 209.825},
+        "fy2024_musd": {"type": "number", "const": 462.190},
+        "fy2025_musd": {"type": "number", "const": 1625.033},
+        "sum_musd": {"type": "number", "const": 2297.048},
+        "fy2023_24_sum_musd": {"type": "number", "const": 672.015}
+      }
+    },
+    "stock_based_compensation": {
+      "type": "object",
+      "required": ["fy2023_musd", "fy2024_musd", "fy2025_musd", "sum_musd", "pct_of_3yr_ni", "fy2023_24_sum_musd", "pct_of_fy2023_24_ni"],
+      "properties": {
+        "fy2023_musd": {"type": "number", "const": 475.903},
+        "fy2024_musd": {"type": "number", "const": 691.638},
+        "fy2025_musd": {"type": "number", "const": 684.033},
+        "sum_musd": {"type": "number", "const": 1851.574},
+        "pct_of_3yr_ni": {"type": "number", "const": 80.6067},
+        "fy2023_24_sum_musd": {"type": "number", "const": 1167.541},
+        "pct_of_fy2023_24_ni": {"type": "number", "const": 173.7372}
+      }
+    },
+    "balance_sheet": {
+      "type": "object",
+      "required": ["accumulated_deficit_musd", "cash_musd", "market_securities_musd", "cash_and_securities_musd", "total_assets_musd", "total_liabilities_musd"],
+      "properties": {
+        "accumulated_deficit_musd": {
+          "type": "object",
+          "required": ["fy2023", "fy2024", "fy2025"],
+          "properties": {
+            "fy2023": {"type": "number", "const": -5649.613},
+            "fy2024": {"type": "number", "const": -5187.423},
+            "fy2025": {"type": "number", "const": -3562.390}
+          }
+        },
+        "cash_musd": {"type": "number", "const": 1423.796},
+        "market_securities_musd": {"type": "number", "const": 5753.247},
+        "cash_and_securities_musd": {"type": "number", "const": 7177.043},
+        "total_assets_musd": {"type": "number", "const": 8900.392},
+        "total_liabilities_musd": {"type": "number", "const": 1412.381}
+      }
+    },
+    "spac_cohort": {
+      "type": "object",
+      "required": ["funded_musd", "allocations_musd", "peak_contracts_musd", "peak_options_musd", "fy2025_contracts_musd", "fy2025_options_musd", "contraction_musd", "contraction_pct"],
+      "properties": {
+        "funded_musd": {"type": "number", "const": 124.5},
+        "allocations_musd": {
+          "type": "array",
+          "items": {"type": "number"},
+          "minItems": 7,
+          "maxItems": 7
+        },
+        "peak_contracts_musd": {"type": "number", "const": 492.7},
+        "peak_options_musd": {"type": "number", "const": 63.7},
+        "fy2025_contracts_musd": {"type": "number", "const": 326.1},
+        "fy2025_options_musd": {"type": "number", "const": 0.0},
+        "contraction_musd": {"type": "number", "const": 166.6},
+        "contraction_pct": {"type": "number", "const": -33.8137}
+      }
+    },
+    "share_classes": {
+      "type": "object",
+      "required": ["class_a_shares", "class_b_shares", "class_b_votes_per_share", "class_f_shares", "pre_class_f_vote_share_pct", "vote_cap_pct", "synthetic_wedge_pct"],
+      "properties": {
+        "class_a_shares": {"type": "integer", "const": 2291470751},
+        "class_b_shares": {"type": "integer", "const": 99199960},
+        "class_b_votes_per_share": {"type": "integer", "const": 10},
+        "class_f_shares": {"type": "integer", "const": 1005000},
+        "pre_class_f_vote_share_pct": {"type": "number", "const": 30.2121},
+        "vote_cap_pct": {"type": "number", "const": 49.999999},
+        "synthetic_wedge_pct": {"type": "number", "const": 19.7879}
+      }
+    },
+    "procurement_arbitrage": {
+      "type": "object",
+      "required": ["cots_margin_pct", "far15_margin_pct", "margin_spread_pct", "excess_rent_annual_musd", "excess_rent_5yr_musd"],
+      "properties": {
+        "cots_margin_pct": {"type": "number", "const": 66.0},
+        "far15_margin_pct": {"type": "number", "const": 9.0},
+        "margin_spread_pct": {"type": "number", "const": 57.0},
+        "excess_rent_annual_musd": {"type": "number", "const": 1369.3036},
+        "excess_rent_5yr_musd": {"type": "number", "const": 6846.518}
+      }
+    },
+    "tranche_waterfall": {
+      "type": "object",
+      "required": ["ev_multiple", "ev_musd", "tranches"],
+      "properties": {
+        "ev_multiple": {"type": "number", "const": 3.0},
+        "ev_musd": {"type": "number", "const": 13426.338},
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "claim", "principal_claimed_musd", "recovery_musd", "cents_on_dollar"],
+            "properties": {
+              "tranche": {"type": "string"},
+              "claim": {"type": "string"},
+              "principal_claimed_musd": {"type": "number"},
+              "recovery_musd": {"type": "number"},
+              "cents_on_dollar": {"type": "number", "minimum": 0, "maximum": 100}
+            }
+          }
+        }
+      }
+    }
+  }
+}

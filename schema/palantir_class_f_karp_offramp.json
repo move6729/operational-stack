@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:palantir_class_f_karp_offramp.json",
+  "title": "Palantir Class F Voting Trust Collapse and Karp Fiduciary Off-Ramp Bundle Schema",
+  "description": "Draft 2020-12 instance schema for SPEC-PALANTIR-CLASS-F-VOTING-TRUST-COLLAPSE-AND-KARP-FIDUCIARY-OFFRAMP-v1.0: 6-ring security-master cross-index with verified Form 3/4 CIKs, locked constants and outputs, catalyst calendar, sovereign value waterfall, two-tier defense-prime isomorphism, and the 5-column Rule 45 third-party subpoena schedule.",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "sovereign_value_waterfall",
+    "two_tier_defense_prime_isomorphism",
+    "subpoena_targets",
+    "ring_6_litigation_docket_precedents"
+  ],
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "const": "SPEC-PALANTIR-CLASS-F-VOTING-TRUST-COLLAPSE-AND-KARP-FIDUCIARY-OFFRAMP-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verified_reporting_owner_ciks",
+        "ring_1_primary_issuers_and_founders_fund_salon_conduits",
+        "ring_2_credit_facilities_and_co_lenders",
+        "ring_3_insurance_underwriters_and_side_abc_do_carriers",
+        "ring_4_pcaob_auditors_voting_trustees_and_fund_admins",
+        "ring_5_institutional_shareholders_and_sovereign_procurement_counterparties",
+        "ring_6_litigation_dockets_and_statutory_registries"
+      ],
+      "properties": {
+        "verified_reporting_owner_ciks": {
+          "type": "object",
+          "const": {
+            "Peter Andreas Thiel": "0001211060",
+            "Alexander Caedmon Karp": "0001823951",
+            "Stephen Andrew Cohen": "0001823920",
+            "Shyam Sankar": "0001824159",
+            "David A. Glazer": "0001823940",
+            "Ryan D. Taylor": "0001823923",
+            "Alexander D. Moore": "0001823952",
+            "Eric H. Woersching": "0001930526",
+            "Lauren Elaina Friedman Stat": "0001840244",
+            "Spencer Rascoff": "0001705189"
+          }
+        },
+        "ring_1_primary_issuers_and_founders_fund_salon_conduits": { "$ref": "#/$defs/entity_ring" },
+        "ring_2_credit_facilities_and_co_lenders": { "$ref": "#/$defs/entity_ring" },
+        "ring_3_insurance_underwriters_and_side_abc_do_carriers": { "$ref": "#/$defs/entity_ring" },
+        "ring_4_pcaob_auditors_voting_trustees_and_fund_admins": { "$ref": "#/$defs/entity_ring" },
+        "ring_5_institutional_shareholders_and_sovereign_procurement_counterparties": { "$ref": "#/$defs/entity_ring" },
+        "ring_6_litigation_dockets_and_statutory_registries": { "$ref": "#/$defs/entity_ring" }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "const": {
+        "pltr_class_a_shares_2025_12_31": 2290986536,
+        "pltr_class_b_shares_2025_12_31": 99200290,
+        "pltr_class_a_shares_record_2026_02_10": 2291470751,
+        "pltr_class_b_shares_record_2026_02_10": 99199960,
+        "pltr_class_f_shares_total": 1005000,
+        "pltr_class_f_shares_per_founder": 335000,
+        "pltr_class_f_remaining_karp_cohen_shares": 670000,
+        "pltr_class_f_voting_cap_pct": 49.999999,
+        "pltr_ownership_threshold_shares": 100000000,
+        "karp_cohen_pre_exclusion_trust_share_pct": 66.6667,
+        "karp_cohen_post_exclusion_trust_share_pct": 100.0,
+        "karp_cohen_trust_voting_accretion_delta_pct": 33.3333,
+        "capital_gains_tax_on_ex_9_2_withdrawal_usd": 0.0,
+        "credit_facility_undrawn_commitment_usd": 500000000.0,
+        "pltr_fy2025_revenue_usd": 4475446000.0,
+        "pltr_us_federal_revenue_baseline_usd": 1720000000.0,
+        "pltr_fcl_dependent_ev_10x_usd": 17200000000.0,
+        "pltr_cash_and_treasuries_2025_12_31_usd": 7177043000.0,
+        "pltr_cash_and_equivalents_2025_12_31_usd": 1423796000.0,
+        "pltr_short_term_us_treasuries_2025_12_31_usd": 5753247000.0,
+        "pltr_drawn_debt_2025_12_31_usd": 0.0,
+        "pltr_fy2023_2025_cumulative_gaap_net_income_usd": 2297048000.0,
+        "cohen_estimated_economic_ownership_pct": 2.035,
+        "cohen_fcl_at_risk_equity_slice_usd": 350020000.0,
+        "sox_906_max_criminal_fine_usd": 5000000.0,
+        "sox_906_max_imprisonment_years": 20,
+        "karp_glazer_sox_302_906_signature_share_pct": 100.0,
+        "thiel_sox_302_906_signature_share_pct": 0.0,
+        "epstein_southern_trust_valar_lp_initial_usd": 40000000.0,
+        "epstein_southern_trust_valar_lp_current_usd": 170000000.0,
+        "epstein_southern_trust_valar_moic": 4.25,
+        "epstein_southern_trust_pltr_anduril_capital_usd": 0.0,
+        "uk_nhs_fdp_contract_gbp": 330000000.0,
+        "uk_nhs_fdp_contract_usd": 420000000.0,
+        "uk_mod_contract_floor_gbp": 75000000.0,
+        "karp_goethe_frankfurt_phd_year": 2002,
+        "contested_european_nato_procurement_unlock_usd": 1500000000.0,
+        "anduril_series_g_valuation_usd": 30500000000.0,
+        "anduril_titan_cca_joint_warfighter_slice_usd": 3050000000.0,
+        "total_protected_sovereign_enterprise_value_usd": 21750000000.0,
+        "luckey_oculus_meta_sale_usd": 2000000000.0,
+        "luckey_independent_proceeds_floor_usd": 700000000.0,
+        "luckey_nimble_america_2016_donation_usd": 10000.0,
+        "clarium_capital_peak_to_trough_drawdown_pct": 90.0,
+        "clarium_capital_aum_destroyed_usd": 6500000000.0,
+        "founders_fund_svb_run_single_day_outflow_usd": 42000000000.0,
+        "founders_fund_svb_run_day2_queued_outflow_usd": 100000000000.0,
+        "svb_total_asset_collapse_usd": 209000000000.0,
+        "svb_fdic_deposit_insurance_fund_loss_usd": 20000000000.0,
+        "pltr_2021_2022_spac_program_commitment_usd": 492700000.0,
+        "pltr_2021_2022_spac_program_count": 15,
+        "builders_epstein_9_east_71st_meetings_count": 0,
+        "thiel_sead4_composite_score": 0.965,
+        "karp_cohen_sankar_glazer_schimpf_luckey_sead4_score": 0.0,
+        "sead4_revocation_threshold": 0.25,
+        "nz_citizenship_presence_days": 12,
+        "nz_statutory_baseline_days": 1350,
+        "nz_waiver_discount_pct": 99.1111
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "enum": ["2020-09-17", "2023-02-16", "2023-03-09", "2023-11-21", "2024-04-12", "2025-09-15", "2026-02-17", "2026-06-15", "2027-03-31"]
+          },
+          "event": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "sovereign_value_waterfall": {
+      "type": "object",
+      "const": {
+        "tranches": [
+          { "tranche_id": "T1", "component": "US DoD FCL-linked Enterprise Value", "principal_usd": 17200000000.0 },
+          { "tranche_id": "T2", "component": "EU/UK/NATO sovereign procurement unlock (NHS FDP £330M / Bundeswehr / NATO Maven)", "principal_usd": 1500000000.0 },
+          { "tranche_id": "T3", "component": "Anduril TITAN/CCA joint warfighter slice (10% of $30.5B Series G)", "principal_usd": 3050000000.0 }
+        ],
+        "total_protected_sovereign_enterprise_value_usd": 21750000000.0
+      }
+    },
+    "two_tier_defense_prime_isomorphism": {
+      "type": "object",
+      "const": {
+        "tier_a_cleared_operational_builders": [
+          { "entity": "Dr. Alexander C. Karp (Goethe-Universität Frankfurt Ph.D. 2002; MSC regular)", "cik": "0001823951", "sead4_composite_score": 0.0 },
+          { "entity": "Stephen Andrew Cohen (Stanford CS; 2-of-3 Swing Trustee)", "cik": "0001823920", "sead4_composite_score": 0.0 },
+          { "entity": "Shyam Sankar (CTO & EVP)", "cik": "0001824159", "sead4_composite_score": 0.0 },
+          { "entity": "David A. Glazer (CFO; terminated 2021-2022 $492.7M SPAC program)", "cik": "0001823940", "sead4_composite_score": 0.0 },
+          { "entity": "Ryan D. Taylor (CRO & CLO)", "cik": "0001823923", "sead4_composite_score": 0.0 },
+          { "entity": "Brian William Schimpf (Anduril CEO; Cornell B.S.; Palantir Dir. of Eng. 2007-2017)", "cik": null, "sead4_composite_score": 0.0 },
+          { "entity": "Palmer Freeman Luckey (b. 1992-09-19 Long Beach CA; $2.0B Oculus exit -> ~$700M+ net; Lattice/Roadrunner/Fury/Dive-LD/SRM; $10k NimbleAmerica / Gaetz / Erebor = 0 SEAD-4 foreign-allegiance triggers)", "cik": null, "sead4_composite_score": 0.0 },
+          { "entity": "Matthew Grimm (Anduril COO)", "cik": null, "sead4_composite_score": 0.0 }
+        ],
+        "tier_b_non_operational_salon_chairmen": [
+          { "entity": "Peter Andreas Thiel (NZ 12-day waiver DIA OIA 2526-0457; 2022 Malta passport; 2014-2016 9 E 71st St Epstein meetings; $40M->$170M Southern Trust Valar LP; Carbyne w/ Ehud Barak; Clarium -90%; Mithril CRD 164135 w/ Ajay Royan & Crystal Paul litigation; ATAI/CMPS w/ Angermayer)", "cik": "0001211060", "sead4_composite_score": 0.965 },
+          { "entity": "William 'Trae' Stephens III (non-engineer Georgetown BSFS 2005; Founders Fund GP; Nov 2016-Jan 2017 DoD Transition Landing Team pre-June 2017 Anduril launch; Working in the Presence of God; 2023 SVB run; 2025-2026 Praxis/Greenland lobbying)", "cik": null, "sead4_composite_score": null },
+          { "entity": "Acts 17 Collective (Michelle & Trae Stephens; Sept-Oct 2025 Thiel Antichrist lectures)", "ein": "99-4890712", "sead4_composite_score": null },
+          { "entity": "Founders Fund LLC (2023-03-09 SVB run: $42B Day-1 / $100B Day-2 outflow / $20B FDIC loss)", "crd": "155462", "sead4_composite_score": null }
+        ],
+        "sead4_revocation_threshold": 0.25,
+        "isomorphism": "The Cleared Operational Builder vs. Non-Operational Salon Chairman partition holds identically at Palantir (Karp/Cohen/Sankar/Glazer vs. Thiel) and Anduril (Schimpf/Luckey/Grimm vs. Trae Stephens / Acts 17)."
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": { "$ref": "#/$defs/subpoena_target" }
+    },
+    "ring_6_litigation_docket_precedents": {
+      "type": "array",
+      "minItems": 4,
+      "const": [
+        "In re Oracle Corp. Derivative Litigation, 824 A.2d 917 (Del. Ch. 2003)",
+        "UFCW Northern California Employers Benefit Fund v. Zuckerberg, 262 A.3d 1034 (Del. 2021)",
+        "Delaware County Employees Retirement Fund v. Sanchez, 124 A.3d 1017 (Del. 2015)",
+        "Tornetta v. Musk (In re Tesla Motors, Inc. Stockholder Litigation), 298 A.3d 717 (Del. 2023)"
+      ]
+    }
+  },
+  "$defs": {
+    "entity_ring": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["entity", "identifiers", "role"],
+        "properties": {
+          "entity": { "type": "string", "minLength": 1 },
+          "identifiers": { "type": "string", "minLength": 1 },
+          "role": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "subpoena_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "custodian_id",
+        "target_custodian_and_service_address",
+        "statutory_hook",
+        "schedule_a_substrate_request",
+        "privilege_piercing_predicate",
+        "h0_exoneration_vs_h1_evidentiary_variance"
+      ],
+      "properties": {
+        "custodian_id": {
+          "type": "string",
+          "enum": [
+            "CUSTODIAN-1-WILMINGTON-TRUST-CLASS-F-VOTING-TRUSTEE",
+            "CUSTODIAN-2-ERNST-AND-YOUNG-PCAOB-42-SECTION-10A",
+            "CUSTODIAN-3-VALAR-MITHRIL-FUND-ADMINS-AND-JPMORGAN-USVI",
+            "CUSTODIAN-4-ACTS-17-AND-DIALOG-NONPROFIT-HOSTS",
+            "CUSTODIAN-5-CHUBB-AIG-DO-UNDERWRITERS-AND-WELLS-FARGO-AGENT"
+          ]
+        },
+        "target_custodian_and_service_address": { "type": "string", "minLength": 1 },
+        "statutory_hook": { "type": "string", "minLength": 1 },
+        "schedule_a_substrate_request": { "type": "string", "minLength": 1 },
+        "privilege_piercing_predicate": { "type": "string", "minLength": 1 },
+        "h0_exoneration_vs_h1_evidentiary_variance": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

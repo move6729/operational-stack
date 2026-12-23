@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:untyped_mental_compiler.json",
+  "title": "SPEC-UNTYPED-MENTAL-COMPILERS-AND-PROJECTIVE-HEAP-BLEED-v1.0",
+  "description": "Schema for the 5-Basin Latent Topology, Compile-Time Provenance Tiers, CVE-2014-0160 Heartbleed Projective Heap Dump, DIA AAWSAP 38-DIRD Pipeline, Two-Branch Dominance Proof, Dual-Basin Archon KL Convergence, $4,500.0M Waterfall, and 6-Row Rule 45 Subpoena Schedule.",
+  "type": "object",
+  "required": [
+    "canonical_spec_id",
+    "five_basin_topology",
+    "compile_time_provenance_tiers",
+    "four_vector_longitudinal_quotes",
+    "dia_aawsap_pipeline",
+    "two_branch_dominance_proof",
+    "dual_basin_archon_convergence",
+    "entity_and_instrument_ids",
+    "capital_waterfall",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_spec_id": {
+      "type": "string",
+      "const": "SPEC-UNTYPED-MENTAL-COMPILERS-AND-PROJECTIVE-HEAP-BLEED-v1.0"
+    },
+    "five_basin_topology": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["basin_id", "name", "purge_probability", "divergence_tax_tau"],
+        "properties": {
+          "basin_id": {"type": "string", "enum": ["Basin_A", "Basin_B", "Basin_C", "Basin_D", "Basin_E"]},
+          "name": {"type": "string"},
+          "purge_probability": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+          "divergence_tax_tau": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+          "pathology": {"type": "string"}
+        }
+      }
+    },
+    "compile_time_provenance_tiers": {
+      "type": "object",
+      "required": [
+        "Tier_0_Physical_Law_T",
+        "Tier_1_Primary_Record_T",
+        "Tier_2_Bounded_Model_T",
+        "Tier_3_Sociological_Map_Or_Fiction_T"
+      ],
+      "properties": {
+        "Tier_0_Physical_Law_T": {"type": "string"},
+        "Tier_1_Primary_Record_T": {"type": "string"},
+        "Tier_2_Bounded_Model_T": {"type": "string"},
+        "Tier_3_Sociological_Map_Or_Fiction_T": {"type": "string"}
+      }
+    },
+    "four_vector_longitudinal_quotes": {
+      "type": "object",
+      "required": [
+        "vector_1_jre_2190_2024_08_16",
+        "vector_2_cato_unbound_2009_04_13",
+        "vector_3_hoover_2024_11_18",
+        "vector_4_commonwealth_club_2025_09_15_to_10_06"
+      ],
+      "properties": {
+        "vector_1_jre_2190_2024_08_16": {"type": "string"},
+        "vector_2_cato_unbound_2009_04_13": {"type": "string"},
+        "vector_3_hoover_2024_11_18": {"type": "string"},
+        "vector_4_commonwealth_club_2025_09_15_to_10_06": {"type": "string"}
+      }
+    },
+    "dia_aawsap_pipeline": {
+      "type": "object",
+      "required": ["foia_release_date", "dird_count", "contract_usd_m", "key_paper_id"],
+      "properties": {
+        "foia_release_date": {"type": "string", "const": "2019-01-16"},
+        "dird_count": {"type": "integer", "const": 38},
+        "contract_usd_m": {"type": "number", "const": 22.0},
+        "key_paper_id": {"type": "string", "const": "DIA-08-0911-003"},
+        "subcontractor": {"type": "string"}
+      }
+    },
+    "two_branch_dominance_proof": {
+      "type": "object",
+      "required": ["branch_1_sap_auto_hypnosis", "branch_2_afosi_bennewitz_elicitation"],
+      "properties": {
+        "branch_1_sap_auto_hypnosis": {"type": "string"},
+        "branch_2_afosi_bennewitz_elicitation": {"type": "string"}
+      }
+    },
+    "dual_basin_archon_convergence": {
+      "type": "object",
+      "required": ["kl_divergence_thiel_icke", "credibility_contamination_identity"],
+      "properties": {
+        "kl_divergence_thiel_icke": {"type": "number", "minimum": 0.0},
+        "credibility_contamination_identity": {"type": "string"}
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "palantir_cik",
+        "thiel_cik",
+        "founders_fund_crd",
+        "mithril_crd",
+        "thiel_capital_exemption"
+      ],
+      "properties": {
+        "palantir_cik": {"type": "string", "const": "0001321655"},
+        "thiel_cik": {"type": "string", "const": "0001211060"},
+        "founders_fund_crd": {"type": "string", "const": "155462 / 802-75555"},
+        "mithril_crd": {"type": "string", "const": "164135 / 802-77043"},
+        "thiel_capital_exemption": {"type": "string", "const": "17 C.F.R. § 275.202(a)(11)(G)-1"}
+      }
+    },
+    "capital_waterfall": {
+      "type": "object",
+      "required": ["total_capital_at_risk_usd_m", "tranches"],
+      "properties": {
+        "total_capital_at_risk_usd_m": {"type": "number", "const": 4500.0},
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["tranche_id", "principal_usd_m", "breakeven_ev_usd_m"],
+            "properties": {
+              "tranche_id": {"type": "string"},
+              "principal_usd_m": {"type": "number"},
+              "breakeven_ev_usd_m": {"type": "number"}
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "event": {"type": "string"}
+        }
+      }
+    },
+    "subpoena_targets": {
+      "description": "Neutral third-party Ring 3-6 custodians not accused of wrongdoing; specifies objective primary records to test H_0 (lawful safe-harbor baseline when Delta = 0) vs. H_1 (conditional documentary predicate when Delta > 0 and prospective t + 1 inquiry notice under 15 U.S.C. § 78j-1(b)) without alleging un-adjudicated crimes.",
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "column_1_custodian_and_join_keys",
+          "column_2_statutory_procedural_hook",
+          "column_3_exact_schedule_a_substrate_and_temporal_window",
+          "column_4_privilege_piercing_and_fifth_amendment_bypass",
+          "column_5_h0_exoneration_vs_h1_statutory_element_and_t_plus_1_evidentiary_variance"
+        ],
+        "properties": {
+          "column_1_custodian_and_join_keys": {"type": "string"},
+          "column_2_statutory_procedural_hook": {"type": "string"},
+          "column_3_exact_schedule_a_substrate_and_temporal_window": {"type": "string"},
+          "column_4_privilege_piercing_and_fifth_amendment_bypass": {
+            "type": "string",
+            "description": "Non-party production doctrines including conditional Crime-Fraud Exception threshold standard under Clark v. United States, 289 U.S. 1 (1933), and In re Grand Jury Subpoena, 745 F.3d 681 (5th Cir. 2014), cited strictly as the governing judicial test if a party seeks to withhold divergent dual-ledger records."
+          },
+          "column_5_h0_exoneration_vs_h1_statutory_element_and_t_plus_1_evidentiary_variance": {
+            "type": "string",
+            "description": "Conditional bilateral evidentiary gate contrasting H_0 (Delta = 0 safe-harbor baseline) against H_1 (Delta > 0 documentary predicate and t + 1 Section 10A inquiry notice)."
+          }
+        }
+      }
+    }
+  }
+}

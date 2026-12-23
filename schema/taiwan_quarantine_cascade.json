@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:taiwan_quarantine_cascade.json",
+  "title": "Taiwan Maritime Quarantine, LEO Kessler Percolation & GPU-SPV Contagion Cascade Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "tranche_stack",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-TAIWAN-QUARANTINE-CASCADE-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_chokepoint_issuers",
+        "ring_2_bdc_and_private_credit_lenders",
+        "ring_3_insurance_and_bermuda_reinsurance",
+        "ring_4_pcaob_auditors_and_valuation_agents",
+        "ring_5_public_pension_lps",
+        "ring_6_trustees_and_shipping_syndicate_banks"
+      ],
+      "properties": {
+        "ring_1_chokepoint_issuers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "default": [
+            "TSM (CIK 0001046179)",
+            "NVDA (CIK 0001045810)",
+            "CoreWeave (CIK 0001769628; $21.6B total debt; $2.3B CCAC II DDTL 1.0; $7.6B CCAC IV DDTL 2.0)",
+            "LMT (CIK 0000936468)",
+            "NOC (CIK 0001133421)",
+            "RTX (CIK 0000101829)",
+            "LHX (CIK 0000202058)"
+          ]
+        },
+        "ring_2_bdc_and_private_credit_lenders": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "default": [
+            "BXSL (CIK 0001736035) / BX (CIK 0001393818)",
+            "OBDC (CIK 0001655888) / OWL (CIK 0001823945)",
+            "ARCC (CIK 0001287750) / ARES (CIK 0001176948, CRD 130074 / 801-63800)",
+            "APO (CIK 0001858681) / MFIC (CIK 0001278752)"
+          ]
+        },
+        "ring_3_insurance_and_bermuda_reinsurance": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "default": [
+            "Lloyd's Joint War Committee (JWLA)",
+            "Athene Holding Ltd. (CIK 0001527469 / AAIA / ALRe Bermuda Class E Schedule BA)",
+            "RenaissanceRe Holdings Ltd. (CIK 0000913144)",
+            "Chubb Ltd. (CIK 0000896159)",
+            "AIG (CIK 0000005272)"
+          ]
+        },
+        "ring_4_pcaob_auditors_and_valuation_agents": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "default": [
+            "Deloitte & Touche (PCAOB 34 / TW 1060)",
+            "PwC (PCAOB 238)",
+            "EY (PCAOB 42)",
+            "KPMG (PCAOB 185)",
+            "Houlihan Lokey (CIK 0001302215)",
+            "Kroll"
+          ]
+        },
+        "ring_5_public_pension_lps": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "default": ["CalPERS", "CalSTRS", "WSIB", "TSP"]
+        },
+        "ring_6_trustees_and_shipping_syndicate_banks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 4,
+          "default": [
+            "Wilmington Trust (MTB)",
+            "U.S. Bank Trust Co. (USB)",
+            "Citibank N.A. (C)",
+            "JPMorgan Chase (JPM)",
+            "Alter Domus"
+          ]
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lng_reserve_days_min",
+        "lng_reserve_days_max",
+        "taiwan_energy_import_pct",
+        "base_war_risk_rate",
+        "jwla_surcharge_rate_low",
+        "jwla_surcharge_rate_high",
+        "leo_v_rel_kms",
+        "nma_464_insured_pct",
+        "tsmc_leading_edge_share_pct",
+        "total_pe_pc_bermuda_exposure_usd_b",
+        "maanshan_unit_2_shutdown_date",
+        "coreweave_total_debt_usd_b",
+        "coreweave_ccac_ii_ddtl_1_usd_b",
+        "coreweave_ccac_iv_ddtl_2_usd_b"
+      ],
+      "properties": {
+        "lng_reserve_days_min": { "type": "integer", "const": 11 },
+        "lng_reserve_days_max": { "type": "integer", "const": 14 },
+        "taiwan_energy_import_pct": { "type": "number", "const": 97.0 },
+        "base_war_risk_rate": { "type": "number", "const": 0.00025 },
+        "jwla_surcharge_rate_low": { "type": "number", "const": 0.025 },
+        "jwla_surcharge_rate_high": { "type": "number", "const": 0.05 },
+        "leo_v_rel_kms": { "type": "number", "const": 15.2 },
+        "nma_464_insured_pct": { "type": "number", "const": 0.0 },
+        "tsmc_leading_edge_share_pct": { "type": "number", "const": 90.0 },
+        "total_pe_pc_bermuda_exposure_usd_b": { "type": "number", "const": 2100.0 },
+        "maanshan_unit_2_shutdown_date": { "type": "string", "const": "2025-05-18" },
+        "coreweave_total_debt_usd_b": { "type": "number", "const": 21.6 },
+        "coreweave_ccac_ii_ddtl_1_usd_b": { "type": "number", "const": 2.3 },
+        "coreweave_ccac_iv_ddtl_2_usd_b": { "type": "number", "const": 7.6 }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "tranche_stack": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tranche", "principal_usd_b", "seniority"],
+        "properties": {
+          "tranche": { "type": "string" },
+          "principal_usd_b": { "type": "number", "minimum": 0 },
+          "seniority": { "type": "integer", "minimum": 1, "maximum": 4 }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "custodian_id",
+          "ring_and_entity",
+          "statutory_hook",
+          "schedule_a_substrate",
+          "privilege_and_fifth_amendment_doctrine",
+          "bilateral_evidentiary_gate"
+        ],
+        "properties": {
+          "custodian_id": { "type": "string" },
+          "ring_and_entity": { "type": "string" },
+          "statutory_hook": { "type": "string" },
+          "schedule_a_substrate": { "type": "string" },
+          "privilege_and_fifth_amendment_doctrine": { "type": "string" },
+          "bilateral_evidentiary_gate": { "type": "string" }
+        }
+      }
+    }
+  }
+}

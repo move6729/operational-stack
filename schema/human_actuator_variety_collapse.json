@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:human_actuator_variety_collapse.json",
+  "title": "Human Actuator Variety Collapse and Sovereign OODA Truncation Analysis Record",
+  "description": "Canonical record schema for the human actuator variety collapse bundle: 6-ring entity and instrument cross-index, hard-date catalyst calendar, locked constants and outputs for six governing equations, parameterized tranche recovery waterfall over the $35,000.0M four-tranche capital stack, and the 5-column Rule 45 third-party subpoena schedule.",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "entity_and_instrument_ids",
+    "catalyst_calendar",
+    "locked_constants_and_outputs",
+    "tranche_recovery",
+    "subpoena_targets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "const": "SPEC-HUMAN-ACTUATOR-VARIETY-COLLAPSE-AND-SOVEREIGN-OODA-TRUNCATION-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_primary_targets_and_oem_platforms",
+        "ring_2_public_bdc_and_private_credit_co_lenders",
+        "ring_3_regulated_insurance_and_bermuda_sidecars",
+        "ring_4_pcaob_auditors_valuation_agents_and_admins",
+        "ring_5_foia_public_pensions_swfs_and_gatekeeper_consultants",
+        "ring_6_trustees_admin_agents_rating_agencies_and_counsel"
+      ],
+      "properties": {
+        "ring_1_primary_targets_and_oem_platforms": {"type": "array", "items": {"type": "string"}, "minItems": 4, "uniqueItems": true},
+        "ring_2_public_bdc_and_private_credit_co_lenders": {"type": "array", "items": {"type": "string"}, "minItems": 3, "uniqueItems": true},
+        "ring_3_regulated_insurance_and_bermuda_sidecars": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "ring_4_pcaob_auditors_valuation_agents_and_admins": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "ring_5_foia_public_pensions_swfs_and_gatekeeper_consultants": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "ring_6_trustees_admin_agents_rating_agencies_and_counsel": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true}
+      },
+      "examples": [{
+        "ring_1_primary_targets_and_oem_platforms": [
+          "Apple Inc. (CIK 0000320193)",
+          "Deere & Company (CIK 0000315189)",
+          "Meta Platforms, Inc. (CIK 0001326801)",
+          "Snap Inc. (CIK 0001564408)",
+          "Alphabet Inc. (CIK 0001652044)",
+          "Workday, Inc. (CIK 0001327811)",
+          "ByteDance Ltd. / TikTok (private; no SEC CIK; PRC CAC-regulated)",
+          "U.S. Department of Defense / U.S. Navy / U.S. Air Force (F-35 ODIN, LCS, M-SHORAD)"
+        ],
+        "ring_2_public_bdc_and_private_credit_co_lenders": [
+          "Blue Owl Capital Corporation (OBDC)",
+          "Ares Capital Corporation (ARCC)",
+          "Blackstone Secured Lending Fund (BXSL)"
+        ],
+        "ring_3_regulated_insurance_and_bermuda_sidecars": [
+          "Athene Holding Ltd. (NAIC 61689) and Global Atlantic Financial Group (NAIC 63088) — OEM captive insurance and Bermuda sidecar counterparties (F-35 ODIN / LCS / M-SHORAD warranty reserves)"
+        ],
+        "ring_4_pcaob_auditors_valuation_agents_and_admins": [
+          "PCAOB-registered independent auditors and valuation agents for Ring 1 issuers (PCAOB Firm IDs 42, 34, 238, 185)"
+        ],
+        "ring_5_foia_public_pensions_swfs_and_gatekeeper_consultants": [
+          "Hamilton Lane (CRD 107876) and StepStone Group (CRD 143635) — public pension LPs, SWFs, and gatekeeper consultants with BDC/PE roll-up exposure (FOIA-subject)"
+        ],
+        "ring_6_trustees_admin_agents_rating_agencies_and_counsel": [
+          "Corporation Service Company (CSC, 251 Little Falls Dr, Wilmington, DE 19808) — statutory registered agent; indenture trustees, administrative agents, rating agencies, and restructuring/litigation counsel for the $35.0B tranche stack"
+        ]
+      }]
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "statutory_hook", "tranche", "ring"],
+        "additionalProperties": false,
+        "properties": {
+          "date": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "event": {"type": "string", "minLength": 1},
+          "statutory_hook": {"type": "string", "minLength": 1},
+          "tranche": {"type": "string", "enum": ["T1", "T2", "T3", "T4", "ALL"]},
+                    "ring": {"type": "integer", "minimum": 1, "maximum": 6}
+        }
+      },
+      "examples": [[
+        {"date": "1998-10-28", "event": "DMCA enactment (17 U.S.C. § 1201) creates statutory anti-circumvention boundary for sealed black-box hardware", "statutory_hook": "17 U.S.C. § 1201", "tranche": "T2", "ring": 1},
+        {"date": "2025-01-15", "event": "FTC v. Deere & Co. complaint filed on right-to-repair and proprietary diagnostic locks", "statutory_hook": "FTC Act; 17 U.S.C. § 1201", "tranche": "T2", "ring": 1},
+        {"date": "2026-12-31", "event": "End of 2026 actuator-variety observation window for DMCA, interrupt-feed, SOP, and PE roll-up vectors", "statutory_hook": "10 U.S.C. § 4328; 15 U.S.C. § 78j-1(b)", "tranche": "ALL", "ring": 1},
+        {"date": "2027-01-01", "event": "Next annual MOSA and right-to-repair compliance certification cycle", "statutory_hook": "10 U.S.C. § 4328", "tranche": "T1", "ring": 1},
+        {"date": "2027-06-30", "event": "Tranche 1 forbearance and remediation milestone for DoD/Navy/Air Force CLS backlog", "statutory_hook": "Fed. R. Civ. P. 45; 10 U.S.C. § 4328", "tranche": "T1", "ring": 1},
+        {"date": "2028-01-01", "event": "Ten-year cohort regeneration checkpoint under tau_myelin = 10.0 years", "statutory_hook": "Eq_3 myelination hysteresis", "tranche": "ALL", "ring": 1},
+        {"date": "2032-11-15", "event": "Six-year statutory limitations horizon for FY2025 filings", "statutory_hook": "26 U.S.C. § 6531", "tranche": "ALL", "ring": 4}
+      ]]
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "V_Architect_bits", "V_Compiler_bits", "V_Actuators_1970_bits", "V_Actuators_2026_bits",
+        "V_Delivered_1970_bits", "V_Delivered_2026_bits", "delivered_variety_drop_pct", "stranded_compiler_capacity_pct",
+        "D_steps", "tau_step_s", "lambda_IRQ_low_per_s", "lambda_IRQ_high_per_s", "P_complete_low", "P_complete_high", "collapse_factor",
+        "tau_CapEx_yrs", "tau_school_yrs", "tau_myelin_yrs", "t_mobilization_yrs", "K_phys_at_3yrs", "K_phys_at_3yrs_pct",
+        "V_hum_recovery_at_3yrs_pct", "tau_lag_50pct_yrs", "V_hum_recovery_at_14yrs_pct",
+        "p_novel", "C_blame", "improvise_expected_payoff", "checklist_expected_payoff", "nash_equilibrium",
+        "baseline_failure_rate", "checklist_failure_rate", "failure_surge_factor",
+        "N_workforce", "W_mean_usd", "wage_pool_usd", "phi_actuator", "direct_waste_usd", "bottleneck_multiplier",
+        "total_dwl_usd", "total_dwl_billions_usd",
+        "total_stack_musd", "tranche_1_musd", "tranche_2_musd", "tranche_3_musd", "tranche_4_musd",
+        "breakeven_ev_t1_musd", "breakeven_ev_t2_musd", "breakeven_ev_t3_musd", "breakeven_ev_t4_musd"
+      ],
+      "properties": {
+        "V_Architect_bits": {"type": "number", "const": 1000.0},
+        "V_Compiler_bits": {"type": "number", "const": 600.0},
+        "V_Actuators_1970_bits": {"type": "number", "const": 450.0},
+        "V_Actuators_2026_bits": {"type": "number", "const": 36.0},
+        "V_Delivered_1970_bits": {"type": "number", "const": 450.0},
+        "V_Delivered_2026_bits": {"type": "number", "const": 36.0},
+        "delivered_variety_drop_pct": {"type": "number", "const": 92.0},
+        "stranded_compiler_capacity_pct": {"type": "number", "const": 94.0},
+        "D_steps": {"type": "integer", "const": 6},
+        "tau_step_s": {"type": "number", "const": 300.0},
+        "lambda_IRQ_low_per_s": {"type": "number", "const": 0.0002},
+        "lambda_IRQ_high_per_s": {"type": "number", "const": 0.005},
+        "P_complete_low": {"type": "number", "const": 0.697676326071031},
+        "P_complete_high": {"type": "number", "const": 0.00012340980408667956},
+        "collapse_factor": {"type": "number", "const": 5653.329824436014},
+        "tau_CapEx_yrs": {"type": "number", "const": 2.5},
+        "tau_school_yrs": {"type": "number", "const": 4.0},
+        "tau_myelin_yrs": {"type": "number", "const": 10.0},
+        "t_mobilization_yrs": {"type": "number", "const": 3.0},
+        "K_phys_at_3yrs": {"type": "number", "const": 0.6988057880877978},
+        "K_phys_at_3yrs_pct": {"type": "number", "const": 69.88},
+        "V_hum_recovery_at_3yrs_pct": {"type": "number", "const": 0.0},
+        "tau_lag_50pct_yrs": {"type": "number", "const": 14.0},
+        "V_hum_recovery_at_14yrs_pct": {"type": "number", "const": 63.21},
+        "p_novel": {"type": "number", "const": 0.3},
+        "C_blame": {"type": "number", "const": 100.0},
+        "improvise_expected_payoff": {"type": "number", "const": -30.0},
+        "checklist_expected_payoff": {"type": "number", "const": 0.0},
+        "nash_equilibrium": {"type": "string", "const": "CHECKLIST"},
+        "baseline_failure_rate": {"type": "number", "const": 0.02},
+        "checklist_failure_rate": {"type": "number", "const": 0.3},
+        "failure_surge_factor": {"type": "number", "const": 15.0},
+        "N_workforce": {"type": "integer", "const": 80000000},
+        "W_mean_usd": {"type": "number", "const": 100000.0},
+        "wage_pool_usd": {"type": "number", "const": 8000000000000.0},
+        "phi_actuator": {"type": "number", "const": 0.2},
+        "direct_waste_usd": {"type": "number", "const": 1600000000000.0},
+        "bottleneck_multiplier": {"type": "number", "const": 1.55},
+        "total_dwl_usd": {"type": "number", "const": 2480000000000.0},
+        "total_dwl_billions_usd": {"type": "number", "const": 2480.0},
+        "total_stack_musd": {"type": "number", "const": 35000.0},
+        "tranche_1_musd": {"type": "number", "const": 10000.0},
+        "tranche_2_musd": {"type": "number", "const": 8500.0},
+        "tranche_3_musd": {"type": "number", "const": 9500.0},
+        "tranche_4_musd": {"type": "number", "const": 7000.0},
+        "breakeven_ev_t1_musd": {"type": "number", "const": 10000.0},
+        "breakeven_ev_t2_musd": {"type": "number", "const": 18500.0},
+        "breakeven_ev_t3_musd": {"type": "number", "const": 28000.0},
+        "breakeven_ev_t4_musd": {"type": "number", "const": 35000.0}
+      }
+    },
+    "tranche_recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["function", "total_stack_musd", "tranches", "breakeven_ev_thresholds_musd", "sample_ev_outputs"],
+      "properties": {
+        "function": {"type": "string", "const": "tranche_recovery(ev_musd)"},
+        "total_stack_musd": {"type": "number", "const": 35000.0},
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_musd", "coupon_pik", "collateral_guarantor_box", "seniority", "breakeven_ev_musd"],
+            "additionalProperties": false,
+            "properties": {
+              "tranche": {"type": "string", "enum": ["T1", "T2", "T3", "T4"]},
+              "principal_musd": {"type": "number", "minimum": 0, "maximum": 35000.0},
+              "coupon_pik": {"type": "string", "minLength": 1},
+              "collateral_guarantor_box": {"type": "string", "minLength": 1},
+              "seniority": {"type": "integer", "minimum": 1, "maximum": 4},
+              "breakeven_ev_musd": {"type": "number", "minimum": 0, "maximum": 35000.0}
+            }
+          }
+        },
+        "breakeven_ev_thresholds_musd": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {"type": "number", "minimum": 0}
+        },
+        "sample_ev_outputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["ev_musd", "tranche_recoveries_musd", "recovery_cents_on_dollar", "residual_ev_musd"],
+            "additionalProperties": false,
+            "properties": {
+              "ev_musd": {"type": "number", "minimum": 0},
+              "tranche_recoveries_musd": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0}},
+              "recovery_cents_on_dollar": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0, "maximum": 1}},
+              "residual_ev_musd": {"type": "number", "minimum": 0}
+            }
+          },
+          "examples": [[
+            {"ev_musd": 0.0, "tranche_recoveries_musd": [0.0, 0.0, 0.0, 0.0], "recovery_cents_on_dollar": [0.0, 0.0, 0.0, 0.0], "residual_ev_musd": 0.0},
+            {"ev_musd": 10000.0, "tranche_recoveries_musd": [10000.0, 0.0, 0.0, 0.0], "recovery_cents_on_dollar": [1.0, 0.0, 0.0, 0.0], "residual_ev_musd": 0.0},
+            {"ev_musd": 18500.0, "tranche_recoveries_musd": [10000.0, 8500.0, 0.0, 0.0], "recovery_cents_on_dollar": [1.0, 1.0, 0.0, 0.0], "residual_ev_musd": 0.0},
+            {"ev_musd": 28000.0, "tranche_recoveries_musd": [10000.0, 8500.0, 9500.0, 0.0], "recovery_cents_on_dollar": [1.0, 1.0, 1.0, 0.0], "residual_ev_musd": 0.0},
+            {"ev_musd": 35000.0, "tranche_recoveries_musd": [10000.0, 8500.0, 9500.0, 7000.0], "recovery_cents_on_dollar": [1.0, 1.0, 1.0, 1.0], "residual_ev_musd": 0.0},
+            {"ev_musd": 50000.0, "tranche_recoveries_musd": [10000.0, 8500.0, 9500.0, 7000.0], "recovery_cents_on_dollar": [1.0, 1.0, 1.0, 1.0], "residual_ev_musd": 15000.0}
+          ]]
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian_and_service_address",
+          "statutory_procedural_hook",
+          "schedule_a_substrate_and_temporal_window",
+          "privilege_piercing_and_fifth_amendment_bypass",
+          "h0_exoneration_vs_h1_evidentiary_variance"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "target_custodian_and_service_address": {"type": "string", "minLength": 1},
+          "statutory_procedural_hook": {"type": "string", "minLength": 1},
+          "schedule_a_substrate_and_temporal_window": {"type": "string", "minLength": 1},
+          "privilege_piercing_and_fifth_amendment_bypass": {"type": "string", "minLength": 1},
+          "h0_exoneration_vs_h1_evidentiary_variance": {"type": "string", "minLength": 1}
+        }
+      },
+      "examples": [[
+        {"target_custodian_and_service_address": "Apple Inc. (CIK 0000320193), c/o Corporation Service Company, 251 Little Falls Dr, Wilmington, DE 19808", "statutory_procedural_hook": "Fed. R. Civ. P. 45; 17 U.S.C. § 1201; 15 U.S.C. § 78u(d)(1)", "schedule_a_substrate_and_temporal_window": "Native-format ESI [2020-01-01..2026-12-31]: parts-pairing and diagnostic-lock firmware, service manuals, repair-revenue ledgers, SHA-256 manifest under FRE 902(13)-(14).", "privilege_piercing_and_fifth_amendment_bypass": "Kovel/Ackert third-party waiver; Braswell/Fisher; Kordel/Dresser non-stay.", "h0_exoneration_vs_h1_evidentiary_variance": "H0 safe-harbor contractual/timing variance vs H1 statutory/accounting variance; t+1 Section 10A inquiry notice."},
+        {"target_custodian_and_service_address": "Deere & Company (CIK 0000315189), c/o Corporation Service Company, 251 Little Falls Dr, Wilmington, DE 19808", "statutory_procedural_hook": "Fed. R. Civ. P. 45; FTC Act; 17 U.S.C. § 1201", "schedule_a_substrate_and_temporal_window": "Native-format ESI [2020-01-01..2026-12-31]: diagnostic software, parts-pairing, dealer service revenue, FTC v. Deere & Co. (2025-01-15) production, SHA-256 manifest.", "privilege_piercing_and_fifth_amendment_bypass": "Kovel/Ackert third-party waiver; Braswell/Fisher; Kordel/Dresser non-stay.", "h0_exoneration_vs_h1_evidentiary_variance": "H0 safe-harbor contractual/timing variance vs H1 statutory/accounting variance; t+1 Section 10A inquiry notice."},
+        {"target_custodian_and_service_address": "Meta Platforms, Inc. (CIK 0001326801), c/o Corporation Service Company, 251 Little Falls Dr, Wilmington, DE 19808", "statutory_procedural_hook": "Fed. R. Civ. P. 45; 15 U.S.C. § 78u(d)(1); MDL 3047", "schedule_a_substrate_and_temporal_window": "Native-format ESI [2018-01-01..2026-12-31]: engagement/interrupt algorithms, notification logs, youth ad-revenue ledgers, internal research, SHA-256 manifest.", "privilege_piercing_and_fifth_amendment_bypass": "Kovel/Ackert third-party waiver; Braswell/Fisher; Kordel/Dresser non-stay.", "h0_exoneration_vs_h1_evidentiary_variance": "H0 safe-harbor contractual/timing variance vs H1 statutory/accounting variance; t+1 Section 10A inquiry notice."},
+        {"target_custodian_and_service_address": "Blue Owl Capital Corporation (OBDC), c/o Corporation Service Company, 251 Little Falls Dr, Wilmington, DE 19808", "statutory_procedural_hook": "Fed. R. Civ. P. 45; Fed. R. Bankr. P. 2004", "schedule_a_substrate_and_temporal_window": "Native-format ESI [2020-01-01..2026-12-31]: Schedule of Investments, credit agreements, valuation marks, SHA-256 manifest.", "privilege_piercing_and_fifth_amendment_bypass": "Kovel/Ackert third-party waiver; Braswell/Fisher; Kordel/Dresser non-stay.", "h0_exoneration_vs_h1_evidentiary_variance": "H0 safe-harbor contractual/timing variance vs H1 statutory/accounting variance; t+1 Section 10A inquiry notice."},
+        {"target_custodian_and_service_address": "Ring 6 indenture trustee / administrative agent, Wilmington Trust, 1100 North Market Street, Wilmington, DE 19801", "statutory_procedural_hook": "Fed. R. Civ. P. 45; Fed. R. Bankr. P. 2004", "schedule_a_substrate_and_temporal_window": "Native-format ESI [2020-01-01..2026-12-31]: credit agreements, trustee reports, rating models, SHA-256 manifest.", "privilege_piercing_and_fifth_amendment_bypass": "Kovel/Ackert third-party waiver; Braswell/Fisher; Kordel/Dresser non-stay.", "h0_exoneration_vs_h1_evidentiary_variance": "H0 safe-harbor contractual/timing variance vs H1 statutory/accounting variance; t+1 Section 10A inquiry notice."}
+      ]]
+    }
+  }
+}

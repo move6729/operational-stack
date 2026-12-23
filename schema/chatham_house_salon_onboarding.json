@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:chatham_house_salon_onboarding.json",
+  "title": "SPEC-CHATHAM-HOUSE-SALON-ONBOARDING-AND-FOUNDATION-CULT-ARCHITECTURE-v1.0",
+  "description": "Draft 2020-12 schema for Chatham House salon onboarding, 501(c)(3) foundation cult architecture, FDA NDA #217655 unblinding, $5,263.2M capital-at-risk waterfall, EQ1-EQ6, and Rule 45 subpoena schedule.",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "governing_equations",
+    "capital_waterfall",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-CHATHAM-HOUSE-SALON-ONBOARDING-AND-FOUNDATION-CULT-ARCHITECTURE-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_target_and_gp_shells",
+        "ring_2_public_bdc_co_lenders",
+        "ring_3_insurance_balance_sheet_and_sidecar_counterparties",
+        "ring_4_pcaob_auditors_and_fund_admins",
+        "ring_5_federal_procurement_foia_agencies_and_public_pension_lps",
+        "ring_6_indenture_trustees_admin_agents_and_registered_agents"
+      ],
+      "properties": {
+        "ring_1_primary_target_and_gp_shells": { "type": "array", "minItems": 1 },
+        "ring_2_public_bdc_co_lenders": { "type": "array", "minItems": 1 },
+        "ring_3_insurance_balance_sheet_and_sidecar_counterparties": { "type": "array", "minItems": 1 },
+        "ring_4_pcaob_auditors_and_fund_admins": { "type": "array", "minItems": 1 },
+        "ring_5_federal_procurement_foia_agencies_and_public_pension_lps": { "type": "array", "minItems": 1 },
+        "ring_6_indenture_trustees_admin_agents_and_registered_agents": { "type": "array", "minItems": 1 }
+      },
+      "additionalProperties": true
+    },
+    "governing_equations": {
+      "type": "object",
+      "required": ["EQ1", "EQ2", "EQ3", "EQ4", "EQ5", "EQ6"],
+      "properties": {
+        "EQ1": {
+          "type": "object",
+          "required": ["delta_cult_flip", "basin_e_3_cycle_purge_survival"],
+          "properties": {
+            "delta_cult_flip": { "type": "number", "const": 1.0 },
+            "basin_e_3_cycle_purge_survival": { "type": "number", "const": 8e-6 }
+          }
+        },
+        "EQ2": {
+          "type": "object",
+          "required": ["asch_baseline", "rebus_dolen_primed", "type_barrier_decay"],
+          "properties": {
+            "asch_baseline": { "type": "number" },
+            "rebus_dolen_primed": { "type": "number" },
+            "type_barrier_decay": {
+              "type": "array",
+              "items": { "type": "number" },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          }
+        },
+        "EQ3": {
+          "type": "object",
+          "required": ["delta_y", "priming_share", "rebus_suggestibility_weight"],
+          "properties": {
+            "delta_y": { "type": "number" },
+            "priming_share": { "type": "number" },
+            "rebus_suggestibility_weight": { "type": "number" }
+          }
+        },
+        "EQ4": {
+          "type": "object",
+          "required": ["n_silos", "cost_ratio", "hsieh_estate_usd_m", "hsieh_disputed_claims_usd_m"],
+          "properties": {
+            "n_silos": { "type": "integer", "const": 1000 },
+            "cost_ratio": { "type": "number", "const": 0.001 },
+            "hsieh_estate_usd_m": { "type": "number", "const": 840.0 },
+            "hsieh_disputed_claims_usd_m": { "type": "number", "const": 75.0 }
+          }
+        },
+        "EQ5": {
+          "type": "object",
+          "required": ["total_capital_at_risk_usd_m", "tax_subsidy_pct", "flywheel_roi_pct"],
+          "properties": {
+            "total_capital_at_risk_usd_m": { "type": "number", "const": 5263.2 },
+            "tax_subsidy_pct": { "type": "number", "const": 60.8 },
+            "flywheel_roi_pct": { "type": "number", "const": 487.12 }
+          }
+        },
+        "EQ6": {
+          "type": "object",
+          "required": ["p_hat_enforce", "i_opsec_star", "exposure_gap"],
+          "properties": {
+            "p_hat_enforce": { "type": "number", "const": 0.0 },
+            "i_opsec_star": { "type": "number", "const": 0.0 },
+            "exposure_gap": { "type": "number", "const": 0.85 }
+          }
+        }
+      }
+    },
+    "capital_waterfall": {
+      "type": "object",
+      "required": ["total_capital_at_risk_usd_m", "tranches"],
+      "properties": {
+        "total_capital_at_risk_usd_m": { "type": "number", "const": 5263.2 },
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["tranche_id", "principal_usd_m", "breakeven_ev_usd_m"],
+            "properties": {
+              "tranche_id": { "type": "string" },
+              "principal_usd_m": { "type": "number" },
+              "breakeven_ev_usd_m": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "column_1_custodian_and_join_keys",
+          "column_2_statutory_procedural_hook",
+          "column_3_exact_schedule_a_substrate_and_temporal_window",
+          "column_4_privilege_piercing_and_fifth_amendment_bypass",
+          "column_5_h0_exoneration_vs_h1_statutory_element_and_t_plus_1_evidentiary_variance"
+        ],
+        "properties": {
+          "column_1_custodian_and_join_keys": { "type": "string" },
+          "column_2_statutory_procedural_hook": { "type": "string" },
+          "column_3_exact_schedule_a_substrate_and_temporal_window": { "type": "string" },
+          "column_4_privilege_piercing_and_fifth_amendment_bypass": {
+            "type": "string",
+            "description": "Governing non-party production, Rule 26(b)(5)(A) metadata privilege-log, Fifth-Amendment boundary doctrines (Braswell/Fisher/Kordel), and conditional Crime-Fraud Exception threshold standard under Clark v. United States, 289 U.S. 1 (1933), and In re Grand Jury Subpoena, 745 F.3d 681 (cited strictly as the governing judicial test if a party seeks to withhold divergent dual-ledger records)."
+          },
+          "column_5_h0_exoneration_vs_h1_statutory_element_and_t_plus_1_evidentiary_variance": {
+            "type": "string",
+            "description": "Bilateral Evidentiary Gate: H0 confirms a lawful contractual, governance, cost-allocation, or timing variance within statutory safe harbors when Delta = 0; H1 specifies the Delta > 0 that, if present on the synchronous non-party ledger, provides the objective documentary predicate to evaluate compliance under enumerated civil, regulatory, or statutory provisions and establishes documented prospective inquiry notice under 15 U.S.C. § 78j-1(b) prior to t + 1 certification, without alleging un-adjudicated crimes."
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

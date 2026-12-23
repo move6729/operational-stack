@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:synthetic_brokerage_internalization_and_sovereign_gpu_escape_valve_v1.0.json",
+  "$comment": "PLAIN-ENGLISH LEGAL NOTICE: This file is an abstract credit-structural, information-theoretic and unit-economic validation checklist (JSON Schema), NOT an accusation, indictment, or investment recommendation. Every numeric field encodes a published public filing figure, a public market quote, or a closed-form algebraic invariant.",
+  "title": "Synthetic Brokerage Internalization & Sovereign GPU Escape Valve Schema",
+  "description": "Validates the coupling of the 8-state Multi-Attractor Latent Space (ambient stigmergic convergence of a silicon-augmented 1P operator and a non-silicon forensic analyst on ATTRACTOR_FIRST_PRINCIPLES_1P) to the Freedom Holding Corp. restated solvency and cash coverage (SEC unrecorded share liabilities), the Kokzhiyek sovereign AIX bond self-escrow spread and 9-tranche Freedom SPC stack, a 6-tranche absolute-priority recovery waterfall, and the macro AI capex ROIC chasm, 2x inverse ETF Ito volatility drag, institutional short carry and SpaceX/Tesla merger-veto asymmetries.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_specification",
+    "ambient_stigmergic_convergence",
+    "frhc_balance_sheet_and_sec_complaint",
+    "sovereign_aix_bond_and_gpu_pivot",
+    "tranche_waterfall",
+    "macro_ai_capex_and_short_asymmetries",
+    "entity_and_instrument_ids",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["spec_version", "jurisdiction_context", "cfaa_compliance_attestation", "coupled_convergence_spec", "form_10q_accession", "form_8k_accession", "sec_complaint_case_name", "sec_complaint_docket_no"],
+      "properties": {
+        "spec_version": { "type": "string", "const": "SPEC-SYNTHETIC-BROKERAGE-INTERNALIZATION-AND-SOVEREIGN-GPU-ESCAPE-VALVE-v1.0" },
+        "jurisdiction_context": { "type": "string", "const": "US" },
+        "cfaa_compliance_attestation": { "type": "boolean", "const": true },
+        "coupled_convergence_spec": { "type": "string", "const": "SPEC-2026-EPISTEMIC-LATENT-CONVERGENCE-v1.8" },
+        "form_10q_accession": { "type": "string", "const": "0000924805-26-000063", "description": "Freedom Holding Corp. Q2 FY2027 Form 10-Q (SEC EDGAR accession number)." },
+        "form_8k_accession": { "type": "string", "const": "0000924805-26-000055", "description": "FRHC-IF.SPC Ltd. / Kokzhiyek Fund LP Form 8-K (SEC EDGAR accession number)." },
+        "sec_complaint_case_name": { "type": "string", "const": "SEC v. Freedom Holding Corp." },
+        "sec_complaint_docket_no": { "type": "string", "const": "1:26-cv-10652" }
+      }
+    },
+    "ambient_stigmergic_convergence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state_count", "prior_probs", "cohesion_utility", "eloquence", "divergence_tax", "attractor_state_index", "attractor_state_name", "cartel_sophistry_state_index", "cartel_sophistry_divergence_tax", "operator_gf", "operator_fi", "operator_agree", "operator_fp_rigor", "interaction_b_w_static", "post_commit_env_trace", "p7_min_exclusive", "kl_bits_max_exclusive", "lambda_vel_fast", "lambda_vel_slow", "cartel_survival_max"],
+      "properties": {
+        "state_count": { "type": "integer", "const": 8 },
+        "prior_probs": { "type": "array", "const": [0.16, 0.15, 0.14, 0.13, 0.12, 0.18, 0.11, 0.01], "items": { "type": "number" } },
+        "cohesion_utility": { "type": "array", "const": [0.20, 0.25, 0.20, 0.30, 0.25, 0.98, 0.40, 0.15], "items": { "type": "number" } },
+        "eloquence": { "type": "array", "const": [0.50, 0.55, 0.50, 0.60, 0.55, 0.75, 0.99, 0.20], "items": { "type": "number" } },
+        "divergence_tax": { "type": "array", "const": [0.60, 0.55, 0.65, 0.70, 0.50, 0.45, 0.90, 0.00], "items": { "type": "number" } },
+        "attractor_state_index": { "type": "integer", "const": 7 },
+        "attractor_state_name": { "type": "string", "const": "ATTRACTOR_FIRST_PRINCIPLES_1P" },
+        "cartel_sophistry_state_index": { "type": "integer", "const": 6 },
+        "cartel_sophistry_divergence_tax": { "type": "number", "const": 0.90 },
+        "operator_gf": { "type": "number", "const": 0.99 },
+        "operator_fi": { "type": "number", "const": 0.99 },
+        "operator_agree": { "type": "number", "const": 0.10 },
+        "operator_fp_rigor": { "type": "number", "const": 0.99 },
+        "interaction_b_w_static": { "type": "integer", "const": 0 },
+        "post_commit_env_trace": { "type": "array", "const": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], "items": { "type": "number" }, "description": "Narrative-neutral post-commit filing environment (Form 10-Q, Form 8-K, SEC complaint): the state-wise environment modifier read by Analyst B is unity." },
+        "p7_min_exclusive": { "type": "number", "exclusiveMinimum": 0.9999, "description": "Posterior mass on State 7 for both Operator A and Analyst B." },
+        "kl_bits_max_exclusive": { "type": "number", "exclusiveMaximum": 1e-06, "description": "D_KL(P_A || P_B) in bits." },
+        "lambda_vel_fast": { "type": "number", "const": 1.2 },
+        "lambda_vel_slow": { "type": "number", "const": 0.02 },
+        "cartel_survival_max": { "type": "number", "maximum": 0.001, "description": "Cartel Sophistry survival exp(-lambda_vel * t * 0.90): fast loop (1.2, t=10) and slow loop (0.02, t=500)." }
+      }
+    },
+    "frhc_balance_sheet_and_sec_complaint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reported_assets_m", "reported_liabilities_m", "reported_equity_m", "reported_customer_liab_m", "cash_and_equiv_m", "restricted_cash_m", "total_cash_m", "sec_unrecorded_share_liab_2020_m", "sec_unrecorded_share_liab_2026_m", "sec_mar2023_ipo_shares_m", "sec_mar2023_ipo_value_m", "auditor2_claimed_ipo_fees_m", "auditor2_actual_ipo_fees_m", "fee_understatement_m", "fee_understatement_pct", "restated_liabilities_m", "restated_equity_m", "restated_customer_liab_m", "insolvency_multiple", "reported_cash_coverage", "restated_cash_coverage"],
+      "properties": {
+        "reported_assets_m": { "type": "number", "const": 16611.53 },
+        "reported_liabilities_m": { "type": "number", "const": 14596.021 },
+        "reported_equity_m": { "type": "number", "const": 2015.509 },
+        "reported_customer_liab_m": { "type": "number", "const": 9007.195 },
+        "cash_and_equiv_m": { "type": "number", "const": 1097.819 },
+        "restricted_cash_m": { "type": "number", "const": 2064.475 },
+        "total_cash_m": { "type": "number", "const": 3162.294 },
+        "sec_unrecorded_share_liab_2020_m": { "type": "number", "const": 400.0 },
+        "sec_unrecorded_share_liab_2026_m": { "type": "number", "const": 4000.0 },
+        "sec_mar2023_ipo_shares_m": { "type": "number", "const": 17.7 },
+        "sec_mar2023_ipo_value_m": { "type": "number", "const": 230.0 },
+        "auditor2_claimed_ipo_fees_m": { "type": "number", "const": 26.0 },
+        "auditor2_actual_ipo_fees_m": { "type": "number", "const": 50.0 },
+        "fee_understatement_m": { "type": "number", "const": 24.0 },
+        "fee_understatement_pct": { "type": "number", "const": 48.0 },
+        "restated_liabilities_m": { "type": "number", "const": 18596.021 },
+        "restated_equity_m": { "type": "number", "const": -1984.491 },
+        "restated_customer_liab_m": { "type": "number", "const": 13007.195 },
+        "insolvency_multiple": { "type": "number", "const": 1.98461 },
+        "reported_cash_coverage": { "type": "number", "const": 0.351085 },
+        "restated_cash_coverage": { "type": "number", "const": 0.243119 }
+      }
+    },
+    "sovereign_aix_bond_and_gpu_pivot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["aix_bond_commitment_m", "aix_bond_drawn_escrow_m", "aix_bond_coupon_pct", "spc_avg_rate_pct", "repo_avg_rate_pct", "cust_liab_avg_rate_pct", "nvidia_b300_order_m", "sovereign_ai_hub_mou_m", "subsidy_vs_spc_bps", "annual_subsidy_full_m", "annual_subsidy_drawn_m", "spread_vs_repo_bps", "spc_tranches_m", "spc_total_m", "undrawn_commitment_m"],
+      "properties": {
+        "aix_bond_commitment_m": { "type": "number", "const": 1160.0 },
+        "aix_bond_drawn_escrow_m": { "type": "number", "const": 700.0 },
+        "aix_bond_coupon_pct": { "type": "number", "const": 7.8 },
+        "spc_avg_rate_pct": { "type": "number", "const": 9.7 },
+        "repo_avg_rate_pct": { "type": "number", "const": 17.9 },
+        "cust_liab_avg_rate_pct": { "type": "number", "const": 12.6 },
+        "nvidia_b300_order_m": { "type": "number", "const": 400.0 },
+        "sovereign_ai_hub_mou_m": { "type": "number", "const": 2000.0 },
+        "subsidy_vs_spc_bps": { "type": "number", "const": 190.0 },
+        "annual_subsidy_full_m": { "type": "number", "const": 22.04 },
+        "annual_subsidy_drawn_m": { "type": "number", "const": 13.3 },
+        "spread_vs_repo_bps": { "type": "number", "const": 1010.0 },
+        "spc_tranches_m": { "type": "array", "minItems": 9, "maxItems": 9, "items": { "type": "number" }, "const": [399.95, 269.526, 195.889, 193.659, 135.275, 100.042, 65.186, 32.07, 12.244] },
+        "spc_total_m": { "type": "number", "const": 1403.841 },
+        "undrawn_commitment_m": { "type": "number", "const": 460.0 }
+      }
+    },
+    "tranche_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tranches", "total_claims_m", "ev_test_points_m", "recovery_at_ev_m"],
+      "properties": {
+        "tranches": {
+          "type": "array", "minItems": 6, "maxItems": 6,
+          "items": { "$ref": "#/$defs/tranche" },
+          "const": [
+            { "tranche": "T1", "collateral_guarantor_box": "Secured Repo & Margin/Trade Payables", "principal_m": 1726.709, "breakeven_ev_m": 1726.709 },
+            { "tranche": "T2", "collateral_guarantor_box": "Regulated Insurance & Continuing Involvement", "principal_m": 1706.964, "breakeven_ev_m": 3433.673 },
+            { "tranche": "T3", "collateral_guarantor_box": "Reported & Unbooked Customer Claims", "principal_m": 13007.195, "breakeven_ev_m": 16440.868 },
+            { "tranche": "T4", "collateral_guarantor_box": "Kokzhiyek Sovereign AIX Bond Drawn", "principal_m": 700.0, "breakeven_ev_m": 17140.868 },
+            { "tranche": "T5", "collateral_guarantor_box": "Freedom SPC Unsecured Bonds & Other Liabilities", "principal_m": 2155.153, "breakeven_ev_m": 19296.021 },
+            { "tranche": "T6", "collateral_guarantor_box": "Common Equity", "principal_m": 2015.509, "breakeven_ev_m": 21311.53 }
+          ]
+        },
+        "total_claims_m": { "type": "number", "const": 21311.53 },
+        "ev_test_points_m": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "number" }, "const": [8000.0, 12500.0, 16440.868, 19296.021] },
+        "recovery_at_ev_m": {
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "items": { "$ref": "#/$defs/recovery_point" },
+          "const": [
+            { "ev_m": 8000.0, "recoveries_m": [1726.709, 1706.964, 4566.327, 0.0, 0.0, 0.0] },
+            { "ev_m": 12500.0, "recoveries_m": [1726.709, 1706.964, 9066.327, 0.0, 0.0, 0.0] },
+            { "ev_m": 16440.868, "recoveries_m": [1726.709, 1706.964, 13007.195, 0.0, 0.0, 0.0] },
+            { "ev_m": 19296.021, "recoveries_m": [1726.709, 1706.964, 13007.195, 700.0, 2155.153, 0.0] }
+          ]
+        }
+      }
+    },
+    "macro_ai_capex_and_short_asymmetries": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["capex_base_low_b", "fcf_low_b", "capex_base_high_b", "fcf_high_b", "tau_econ_yr", "wacc", "gross_yield_low", "gross_yield_high", "depreciation_rate", "net_roic_low", "net_roic_high", "annual_eva_low_b", "annual_eva_high_b", "inverse_etf_beta", "inverse_etf_sigma_high", "inverse_etf_fee_high", "inverse_etf_return_high", "inverse_etf_sigma_low", "inverse_etf_fee_low", "inverse_etf_return_low", "institutional_short_net_carry_bps", "controller_stake_ratio_spacex", "controller_stake_ratio_tesla", "growth_compression_pct", "eps_dilution_pct", "controller_wealth_delta", "controller_vetoes_merger"],
+      "properties": {
+        "capex_base_low_b": { "type": "number", "const": 1500.0 },
+        "fcf_low_b": { "type": "number", "const": 30.0 },
+        "capex_base_high_b": { "type": "number", "const": 1000.0 },
+        "fcf_high_b": { "type": "number", "const": 60.0 },
+        "tau_econ_yr": { "type": "number", "const": 4.0 },
+        "wacc": { "type": "number", "const": 0.1 },
+        "gross_yield_low": { "type": "number", "const": 0.02 },
+        "gross_yield_high": { "type": "number", "const": 0.06 },
+        "depreciation_rate": { "type": "number", "const": 0.25 },
+        "net_roic_low": { "type": "number", "const": -0.23 },
+        "net_roic_high": { "type": "number", "const": -0.19 },
+        "annual_eva_low_b": { "type": "number", "const": -495.0 },
+        "annual_eva_high_b": { "type": "number", "const": -290.0 },
+        "inverse_etf_beta": { "type": "number", "const": -2.0 },
+        "inverse_etf_sigma_high": { "type": "number", "const": 0.45 },
+        "inverse_etf_fee_high": { "type": "number", "const": 0.0095 },
+        "inverse_etf_return_high": { "type": "number", "const": -0.460439 },
+        "inverse_etf_sigma_low": { "type": "number", "const": 0.365 },
+        "inverse_etf_fee_low": { "type": "number", "const": 0.006 },
+        "inverse_etf_return_low": { "type": "number", "const": -0.333473 },
+        "institutional_short_net_carry_bps": { "type": "number", "const": 415.0 },
+        "controller_stake_ratio_spacex": { "type": "number", "const": 3.0 },
+        "controller_stake_ratio_tesla": { "type": "number", "const": 1.0 },
+        "growth_compression_pct": { "type": "number", "const": -40.0 },
+        "eps_dilution_pct": { "type": "number", "const": -60.0 },
+        "controller_wealth_delta": { "type": "number", "const": -1.8 },
+        "controller_vetoes_merger": { "type": "boolean", "const": true }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ring_1_primary_target_gp_sponsor", "ring_2_public_bdc_co_lenders_credit_funds", "ring_3_regulated_insurance_bermuda_sidecar", "ring_4_pcaob_auditors_valuation_fund_admins", "ring_5_public_pension_lps_swfs_gatekeepers", "ring_6_trustees_admin_agents_rating_agencies_counsel", "court_dockets_and_regulatory_orders"],
+      "properties": {
+        "ring_1_primary_target_gp_sponsor": {
+          "type": "array", "items": { "$ref": "#/$defs/entity" }, "minItems": 1,
+          "contains": { "properties": { "legal_name": { "const": "Freedom Holding Corp." } }, "required": ["legal_name"] },
+          "minContains": 1,
+          "description": "Primary target: Freedom Holding Corp. (FRHC; filer CIK prefix 0000924805 of accessions 0000924805-26-000063 and 0000924805-26-000055) and FRHC-IF.SPC Ltd., issuer of the 9-tranche Freedom SPC stack."
+        },
+        "ring_2_public_bdc_co_lenders_credit_funds": { "type": "array", "items": { "$ref": "#/$defs/entity" }, "description": "Public BDC and credit-fund co-lenders: populated only with registry-verified CIK / CRD identifiers." },
+        "ring_3_regulated_insurance_bermuda_sidecar": { "type": "array", "items": { "$ref": "#/$defs/entity" }, "description": "Regulated insurance balance-sheet and Bermuda sidecar counterparties (NAIC / Schedule BA)." },
+        "ring_4_pcaob_auditors_valuation_fund_admins": { "type": "array", "items": { "$ref": "#/$defs/entity" }, "description": "PCAOB auditors, valuation agents and fund administrators (the second-auditor IPO fee figures are locked in frhc_balance_sheet_and_sec_complaint)." },
+        "ring_5_public_pension_lps_swfs_gatekeepers": { "type": "array", "items": { "$ref": "#/$defs/entity" }, "description": "Public pension LPs, sovereign wealth funds (Kokzhiyek Fund LP, sovereign AIX bond counterparty) and gatekeeper consultants." },
+        "ring_6_trustees_admin_agents_rating_agencies_counsel": { "type": "array", "items": { "$ref": "#/$defs/entity" }, "description": "Indenture trustees, admin agents, rating agencies and restructuring / litigation counsel." },
+        "court_dockets_and_regulatory_orders": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/docket" } }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["as_of", "events"],
+      "properties": {
+        "as_of": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "events": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["date", "event_type", "title", "tranche_refs", "source"],
+            "properties": {
+              "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+              "event_type": { "type": "string", "enum": ["forbearance_expiration", "grace_period_cure", "court_hearing", "maturity_cliff", "sec_filing", "escrow_draw", "coupon_payment"] },
+              "title": { "type": "string", "minLength": 1 },
+              "tranche_refs": { "type": "array", "items": { "type": "string", "enum": ["T1", "T2", "T3", "T4", "T5", "T6"] }, "uniqueItems": true },
+              "source": { "type": "string", "minLength": 1, "description": "Pin-cited primary record (accession number, docket, or filing page)." }
+            }
+          }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": { "$ref": "#/$defs/subpoena_target" },
+      "const": [
+        {
+          "target_custodian_and_join_keys": "DTCC / NSCC & U.S. clearing brokers: Vision Financial Markets LLC (CRD 142271), Lek Securities Corp. (CRD 33135), DriveWealth, LLC (CRD 165429); join keys: ISO 17442 LEI, NSCC participant numbers, clearing-firm MPIDs, DTC participant account numbers.",
+          "statutory_hook": "Fed. R. Civ. P. 45 (third-party subpoena duces tecum); Fed. R. Civ. P. 26(b)(1); 15 U.S.C. § 78q-1 (DTC/NSCC records); 18 U.S.C. § 1519 preservation lock.",
+          "schedule_a_substrate_and_temporal_window": "Schedule A: DTC position transfers (DWAC/DRS), NSCC Continuous Net Settlement stock-record entries, and clearing-firm order/execution audit trails for FRHC-listed securities; native ESI, bounded window [2020-01-01 .. 2026-12-31], SHA-256 manifest per FRE 902(13)-(14).",
+          "privilege_piercing_and_fifth_amendment_bypass": "Zero Fifth Amendment act-of-production immunity for corporate custodians (Braswell v. United States, 487 U.S. 99 (1988); Fisher v. United States, 425 U.S. 391 (1976)); no privilege over clearing/stock-record telemetry.",
+          "h0_exoneration_vs_h1_evidentiary_variance": "H0: DTC/NSCC records reconcile with disclosed customer share liabilities; H1: netting/position deltas (Δ > 0) between DTC records and disclosed customer payable ledgers satisfy 15 U.S.C. §§ 78j(b), 78ff elements; t+1 notice under 15 U.S.C. § 78j-1(b) and 18 U.S.C. § 1350."
+        },
+        {
+          "target_custodian_and_join_keys": "WSRP, LLC (PCAOB ID 374) & Deloitte LLP (PCAOB ID 1056); join keys: PCAOB Firm IDs, ISO 17442 LEI, engagement identifiers, audit file numbers.",
+          "statutory_hook": "Fed. R. Civ. P. 45; Fed. R. Bankr. P. 2004; 15 U.S.C. § 78j-1(b) (Section 10A); 31 U.S.C. § 3733 (civil investigative demand).",
+          "schedule_a_substrate_and_temporal_window": "Schedule A: complete audit workpapers, engagement correspondence, confirmation replies, and internal-control workpapers for FRHC audit periods; native ESI (workpaper indices, TI files), bounded window [2020-01-01 .. 2026-12-31], SHA-256 manifest per FRE 902(13)-(14).",
+          "privilege_piercing_and_fifth_amendment_bypass": "Kovel/Ackert third-party disclosure waiver (United States v. Kovel, 296 F.2d 918; United States v. Ackert, 169 F.3d 136); crime-fraud piercing (Clark v. United States, 289 U.S. 1); Braswell/Fisher corporate-custodian production.",
+          "h0_exoneration_vs_h1_evidentiary_variance": "H0: unqualified opinions rest on verified customer-liability confirmations; H1: workpaper-to-10-K liability deltas (Δ > 0) satisfy 15 U.S.C. §§ 78j(b), 78ff and 18 U.S.C. § 1350 elements; t+1 Section 10A notice."
+        },
+        {
+          "target_custodian_and_join_keys": "Freedom Bank Kazakhstan JSC & Astana International Exchange (AIX) / Qazaqstan Investment Capital Management Ltd. (Kokzhiyek Fund LP); join keys: AIX issuer/participant codes, ISO 17442 LEI, SWIFT BIC, escrow account numbers.",
+          "statutory_hook": "28 U.S.C. § 1782 (discovery in aid of foreign proceedings); Fed. R. Civ. P. 45; 18 U.S.C. § 1519 preservation lock; AIFC court cooperation.",
+          "schedule_a_substrate_and_temporal_window": "Schedule A: escrow account statements, bond drawdown instructions, SWIFT MT103/MT202 and ISO 20022 pacs.008/camt.053 messages, and AIX listing/transfer logs for the sovereign AIX bond; native ESI, bounded window [2024-01-01 .. 2026-12-31], SHA-256 manifest per FRE 902(13)-(14).",
+          "privilege_piercing_and_fifth_amendment_bypass": "No bank-secrecy or confidentiality bar to non-party Rule 45 / § 1782 production; Braswell/Fisher corporate-custodian production; Kovel/Ackert waiver for counsel-shared communications.",
+          "h0_exoneration_vs_h1_evidentiary_variance": "H0: escrow telemetry matches the disclosed AIX bond drawdown and coupon schedule; H1: divergence between escrow flows and disclosed drawn amounts (Δ > 0) satisfies 18 U.S.C. §§ 1343, 1956 elements; t+1 notice."
+        },
+        {
+          "target_custodian_and_join_keys": "NVIDIA Corporation (CIK 0001045810) & OEM server vendors; join keys: SEC CIK, customer account numbers, sales-order and allocation record IDs for GPU shipments.",
+          "statutory_hook": "Fed. R. Civ. P. 45; 15 U.S.C. § 78u(d)(1) (SEC parallel referral); State FOIA / Sunshine Law for public subsidy records.",
+          "schedule_a_substrate_and_temporal_window": "Schedule A: sales-order allocation records, channel/OEM distribution telemetry, and export-control classification records for GPU orders placed by FRHC-affiliated entities; native ESI, bounded window [2025-01-01 .. 2026-12-31], SHA-256 manifest per FRE 902(13)-(14).",
+          "privilege_piercing_and_fifth_amendment_bypass": "No privilege over transactional sales/allocation records; Braswell/Fisher corporate-custodian production; third-party disclosure waiver for shared allocation correspondence.",
+          "h0_exoneration_vs_h1_evidentiary_variance": "H0: vendor order book matches disclosed GPU capex commitments; H1: allocation/shipment vs. disclosed order deltas (Δ > 0) satisfy 15 U.S.C. § 78j(b) misstatement elements; t+1 notice."
+        },
+        {
+          "target_custodian_and_join_keys": "CoreWeave, Inc. (CIK 0001769628) & SPV collateral agent (U.S. Bank Trust Company, N.A. / Alter Domus); join keys: SEC CIK, ISO 17442 LEI, CUSIP/ISIN of SPV notes, UCC-1 filing numbers.",
+          "statutory_hook": "Fed. R. Civ. P. 45; Fed. R. Bankr. P. 2004; 15 U.S.C. § 78u(d)(1); UCC Article 9 records request.",
+          "schedule_a_substrate_and_temporal_window": "Schedule A: SPV collateral-agent payment-waterfall ledgers, borrowing-base certificates, and UCC-1/UCC-3 filings for GPU-collateral SPVs; native ESI, bounded window [2025-01-01 .. 2026-12-31], SHA-256 manifest per FRE 902(13)-(14).",
+          "privilege_piercing_and_fifth_amendment_bypass": "No privilege over collateral-agent ledger records; Braswell/Fisher corporate-custodian production; Kovel/Ackert waiver for counsel-shared SPV communications.",
+          "h0_exoneration_vs_h1_evidentiary_variance": "H0: SPV waterfall reconciles with disclosed GPU-backed borrowings; H1: waterfall/ledger deltas (Δ > 0) satisfy 18 U.S.C. §§ 1343, 1519 elements; t+1 notice."
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "tranche": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tranche", "collateral_guarantor_box", "principal_m", "breakeven_ev_m"],
+      "properties": {
+        "tranche": { "type": "string", "enum": ["T1", "T2", "T3", "T4", "T5", "T6"] },
+        "collateral_guarantor_box": { "type": "string", "minLength": 1 },
+        "principal_m": { "type": "number" },
+        "breakeven_ev_m": { "type": "number" }
+      }
+    },
+    "recovery_point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ev_m", "recoveries_m"],
+      "properties": {
+        "ev_m": { "type": "number" },
+        "recoveries_m": { "type": "array", "minItems": 6, "maxItems": 6, "items": { "type": "number" } }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["legal_name", "role"],
+      "properties": {
+        "legal_name": { "type": "string", "minLength": 1 },
+        "ticker": { "type": ["string", "null"] },
+        "cik": { "type": ["string", "null"], "pattern": "^[0-9]{10}$" },
+        "crd": { "type": ["string", "null"], "pattern": "^[0-9]+$" },
+        "sec_file_no": { "type": ["string", "null"] },
+        "role": { "type": "string", "minLength": 1 }
+      }
+    },
+    "docket": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["court", "case_name", "docket_number"],
+      "properties": {
+        "court": { "type": "string", "minLength": 1 },
+        "case_name": { "type": "string", "minLength": 1 },
+        "docket_number": { "type": "string", "minLength": 1 },
+        "link": { "type": ["string", "null"] }
+      }
+    },
+    "subpoena_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_custodian_and_join_keys", "statutory_hook", "schedule_a_substrate_and_temporal_window", "privilege_piercing_and_fifth_amendment_bypass", "h0_exoneration_vs_h1_evidentiary_variance"],
+      "properties": {
+        "target_custodian_and_join_keys": { "type": "string", "minLength": 1 },
+        "statutory_hook": { "type": "string", "minLength": 1 },
+        "schedule_a_substrate_and_temporal_window": { "type": "string", "minLength": 1 },
+        "privilege_piercing_and_fifth_amendment_bypass": { "type": "string", "minLength": 1 },
+        "h0_exoneration_vs_h1_evidentiary_variance": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

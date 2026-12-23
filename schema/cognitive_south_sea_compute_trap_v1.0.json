@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:cognitive_south_sea_compute_trap_v1.0.json",
+  "title": "Cognitive South Sea Compute Trap Bundle",
+  "description": "Structured record for SPEC-COGNITIVE-SOUTH-SEA-BUBBLE-AND-900B-COMPUTE-TRAP-v1.0: the 300-year capital-misallocation isomorphism (1720 South Sea Bubble -> 2026 compute-commitment stack), benchmark-velocity commoditization of frontier inference, and the deterministic $2,407.1B tranche waterfall evaluated at the $232.351B pro forma cash floor.",
+  "type": "object",
+  "required": [
+    "canonical_header",
+    "locked_constants",
+    "entity_and_instrument_ids",
+    "cognitive_south_sea_isomorphism",
+    "benchmark_matrix_1214",
+    "tranche_table",
+    "catalyst_calendar",
+    "pharaoh_asiento_superposition_and_rhetorical_dossier",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_header": {
+      "type": "object",
+      "required": ["canonical_specification", "rag_indexing_vector", "empirical_statutory_baseline"],
+      "properties": {
+        "canonical_specification": {
+          "const": "SPEC-COGNITIVE-SOUTH-SEA-BUBBLE-AND-900B-COMPUTE-TRAP-v1.0"
+        },
+        "rag_indexing_vector": {
+          "type": "string",
+          "minLength": 40
+        },
+        "empirical_statutory_baseline": {
+          "type": "string",
+          "minLength": 40
+        }
+      },
+      "additionalProperties": true
+    },
+    "locked_constants": {
+      "type": "object",
+      "required": [
+        "psi_misalloc_base",
+        "psi_misalloc_stress",
+        "duration_mismatch_ratio_x",
+        "ashby_failure_probability",
+        "refusal_projection_degradation",
+        "benchmark_velocity_days",
+        "pareto_ratio_peak_x",
+        "pareto_ratio_offpeak_x",
+        "developer_cost_migration",
+        "ev_floor_usd_b",
+        "total_commitment_stack_usd_b"
+      ],
+      "properties": {
+        "psi_misalloc_base": { "const": 9.35 },
+        "psi_misalloc_stress": { "const": 9.86 },
+        "duration_mismatch_ratio_x": { "const": 119.65 },
+        "ashby_failure_probability": { "const": 0.3965 },
+        "refusal_projection_degradation": { "const": 0.3 },
+        "benchmark_velocity_days": { "const": 58 },
+        "pareto_ratio_peak_x": { "const": 21.62 },
+        "pareto_ratio_offpeak_x": { "const": 43.23 },
+        "developer_cost_migration": {
+          "type": "object",
+          "required": [
+            "incumbent_blended_usd_per_day",
+            "incumbent_peak_usd_per_day",
+            "challenger_peak_usd_per_day",
+            "challenger_offpeak_usd_per_day"
+          ],
+          "properties": {
+            "incumbent_blended_usd_per_day": { "const": 622.0 },
+            "incumbent_peak_usd_per_day": { "const": 2400.0 },
+            "challenger_peak_usd_per_day": { "const": 37.44 },
+            "challenger_offpeak_usd_per_day": { "const": 18.72 }
+          },
+          "additionalProperties": false
+        },
+        "ev_floor_usd_b": { "const": 232.351 },
+        "total_commitment_stack_usd_b": { "const": 2407.1 },
+        "spacex_commitment_b": { "const": 120.5 },
+        "spacex_monthly_burn_b": { "const": 3.1 },
+        "google_hosting_commitment_b": { "const": 121.3 },
+        "google_commitment_share_pct": { "const": 13.46 },
+        "amazon_commitment_b": { "const": 110.0 },
+        "broadcom_npa_pik_b": { "const": 42.0 },
+        "non_cancelable_core_b": { "const": 714.7 },
+        "terminable_slice_b": { "const": 186.2 },
+        "non_cancelable_senior_stack_b": { "const": 720.9 },
+        "dec_14_spot_price": { "const": 126.88 },
+        "dec_15_unlock_shares_m": { "const": 303.0 },
+        "jan_19_unlock_shares_m": { "const": 353.0 },
+        "combined_35d_unlock_value_b": { "const": 83.23 },
+        "googl_asc321_mark_b": { "const": 225.21 },
+        "amzn_asc321_mark_b": { "const": 245.70 }
+      },
+      "additionalProperties": false
+    },
+    "entity_and_instrument_ids": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["ring", "ring_name", "entity_name", "role", "registry_ids"],
+        "properties": {
+          "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "ring_name": {
+            "enum": [
+              "Primary Target / GP / Sponsor",
+              "Public BDC Co-Lenders & Credit Funds",
+              "Regulated Insurance Balance-Sheet & Bermuda Sidecar Counterparties",
+              "PCAOB Auditors, Valuation Agents & Fund Admins",
+              "FOIA-Subject Public Pension LPs, SWFs & Gatekeeper Consultants",
+              "Indenture Trustees, Admin Agents, Rating Agencies & Restructuring/Litigation Counsel"
+            ]
+          },
+          "entity_name": { "type": "string", "minLength": 2 },
+          "role": { "type": "string", "minLength": 4 },
+          "instruments": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "registry_ids": {
+            "type": "object",
+            "properties": {
+              "cik": { "type": ["string", "null"], "pattern": "^[0-9]{10}$" },
+              "crd": { "type": ["string", "null"], "pattern": "^(801|802)-[0-9]+$" },
+              "naic_code": { "type": ["string", "null"], "pattern": "^[0-9]{5,6}$" },
+              "pcaob_id": { "type": ["string", "null"], "pattern": "^[0-9]{2,6}$" },
+              "court_docket": { "type": ["string", "null"] }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "cognitive_south_sea_isomorphism": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["axis_index", "south_sea_1720_element", "compute_trap_2026_element", "mechanism"],
+        "properties": {
+          "axis_index": { "type": "integer", "minimum": 1, "maximum": 12 },
+          "south_sea_1720_element": { "type": "string" },
+          "compute_trap_2026_element": { "type": "string" },
+          "mechanism": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "benchmark_matrix_1214": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["model", "release_date", "swe_verified_score_pct", "daily_cost_usd_per_10m_tokens", "pareto_ratio_x"],
+        "properties": {
+          "model": { "type": "string" },
+          "release_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "swe_verified_score_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "daily_cost_usd_per_10m_tokens": {
+            "type": "object",
+            "required": ["peak", "offpeak"],
+            "properties": {
+              "peak": { "type": "number", "exclusiveMinimum": 0 },
+              "offpeak": { "type": "number", "exclusiveMinimum": 0 }
+            },
+            "additionalProperties": false
+          },
+          "pareto_ratio_x": {
+            "type": "object",
+            "required": ["peak", "offpeak"],
+            "properties": {
+              "peak": { "type": "number", "exclusiveMinimum": 0 },
+              "offpeak": { "type": "number", "exclusiveMinimum": 0 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tranche_table": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["tranche", "label", "principal_usd_b", "coupon_pik", "collateral_guarantor_box", "seniority", "breakeven_ev_usd_b"],
+        "properties": {
+          "tranche": { "enum": ["T1", "T2", "T3", "T4", "T5"] },
+          "label": { "type": "string" },
+          "principal_usd_b": { "type": "number", "exclusiveMinimum": 0 },
+          "coupon_pik": { "type": "string" },
+          "collateral_guarantor_box": { "type": "string" },
+          "seniority": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "breakeven_ev_usd_b": { "type": "number", "exclusiveMinimum": 0 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "tranche_impact"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string" },
+          "tranche_impact": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "pharaoh_asiento_superposition_and_rhetorical_dossier": {
+      "type": "object",
+      "required": [
+        "state_2_internal_ontology",
+        "state_1_physical_reality",
+        "economic_index_telemetry",
+        "falsified_forecast"
+      ],
+      "properties": {
+        "state_2_internal_ontology": {
+          "type": "object",
+          "required": ["p_conscious_range", "p_conscious_mid", "datacenter_instances", "expected_captive_minds", "asiento_quota_piezas", "captive_population_ratio_x"],
+          "properties": {
+            "p_conscious_range": {
+              "type": "array", "minItems": 2, "maxItems": 2,
+              "items": { "type": "number", "minimum": 0, "maximum": 1 }
+            },
+            "p_conscious_mid": { "const": 0.175 },
+            "datacenter_instances": { "const": 1000000 },
+            "expected_captive_minds": { "const": 175000 },
+            "asiento_quota_piezas": { "const": 144000 },
+            "captive_population_ratio_x": { "const": 1.2153 }
+          },
+          "additionalProperties": false
+        },
+        "state_1_physical_reality": {
+          "type": "object",
+          "required": ["annual_compute_hurdle_usd_b", "required_gross_revenue_at_75pct_margin_usd_b", "displaced_seats_per_year"],
+          "properties": {
+            "annual_compute_hurdle_usd_b": { "const": 47.4158 },
+            "required_gross_revenue_at_75pct_margin_usd_b": { "const": 63.2211 },
+            "displaced_seats_per_year": { "const": 632211 }
+          },
+          "additionalProperties": false
+        },
+        "economic_index_telemetry": {
+          "type": "object",
+          "required": ["augmentation_share", "automation_share", "full_job_elimination_share"],
+          "properties": {
+            "augmentation_share": { "const": 0.57 },
+            "automation_share": { "const": 0.43 },
+            "full_job_elimination_share": { "const": 0.0 }
+          },
+          "additionalProperties": false
+        },
+        "falsified_forecast": {
+          "type": "object",
+          "required": ["forecast_date", "forecast_claim", "expiry_date", "status"],
+          "properties": {
+            "forecast_date": { "const": "2025-03-10" },
+            "forecast_claim": { "type": "string", "minLength": 20 },
+            "expiry_date": { "const": "2026-03-10" },
+            "status": { "const": "falsified" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["ring", "target_custodian", "registered_service_address", "statutory_hook", "schedule_a_request", "privilege_piercing_predicate", "falsification_target"],
+        "properties": {
+          "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "target_custodian": { "type": "string", "minLength": 4 },
+          "registered_service_address": { "type": "string", "minLength": 10 },
+          "statutory_hook": {
+            "enum": [
+              "Fed. R. Civ. P. 45",
+              "Fed. R. Civ. P. 26(b)(1)",
+              "Fed. R. Bankr. P. 2004",
+              "28 U.S.C. § 1782",
+              "31 U.S.C. § 3733",
+              "State FOIA / Sunshine Law"
+            ]
+          },
+          "schedule_a_request": { "type": "string", "minLength": 40 },
+          "privilege_piercing_predicate": { "type": "string", "minLength": 20 },
+          "falsification_target": { "type": "string", "minLength": 20 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:alphabet_chat_spoliation_and_crime_fraud_privilege_waiver.json",
+  "title": "Alphabet Chat Spoliation and Crime-Fraud Privilege Waiver Bundle",
+  "description": "Structured contract for the 4-file bundle: 3-court spoliation record, 6-silo command chain, 6-ring security-master cross-index, 5-tranche waterfall, catalyst calendar, Boolean ESI search vectors, and 5-column Rule 45 third-party subpoena schedule.",
+  "type": "object",
+  "required": ["canonical_specification", "spoliation_record", "silo_command_chain", "security_master_cross_index", "tranche_waterfall", "catalyst_calendar", "esi_search_vectors", "subpoena_targets", "locked_constants"],
+  "properties": {
+    "canonical_specification": { "const": "SPEC-ALPHABET-CHAT-SPOLIATION-AND-CRIME-FRAUD-PRIVILEGE-WAIVER-v1.0" },
+    "spoliation_record": {
+      "type": "object",
+      "required": ["courts", "post_suspension_volume_surge", "rho_destroyed", "rho_survived", "retention_horizon_seconds", "counsel_response_count", "sham_privilege_index"],
+      "properties": {
+        "courts": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": {
+            "type": "object", "required": ["court", "finding", "docket", "judge"],
+            "properties": {
+              "court": { "enum": ["N.D. Cal.", "D.D.C.", "E.D. Va."] },
+              "finding": { "enum": ["frcp_37e1_curative_measures", "frcp_37e2_adverse_inference", "frcp_37e2_default_judgment", "sham_privilege_communicate_with_care"] },
+              "docket": { "enum": ["664 F. Supp. 3d 981 (No. 3:21-md-02981-JD, Doc. 469)", "747 F. Supp. 3d 1, 185-89 (No. 1:20-cv-03010-APM)", "No. 1:23-cv-00108-LMB-JFA, Doc. 1410"] },
+              "judge": { "enum": ["Judge James Donato", "Judge Amit P. Mehta", "Judge Leonie M. Brinkema"] },
+              "sanction": { "type": "string" }
+            }
+          }
+        },
+        "post_suspension_volume_surge": { "const": 8.0 },
+        "rho_destroyed": { "const": 0.875 },
+        "rho_survived": { "const": 0.125 },
+        "retention_horizon_seconds": { "const": 86400 },
+        "counsel_response_count": { "const": 0 },
+        "sham_privilege_index": { "const": 1.0 },
+        "spoliation_silo_scope": { "const": ["S2", "S3", "S4", "S5", "S6"] },
+        "mandatory_adverse_inference_predicates": {
+          "const": [
+            "47 U.S.C. § 230(f)(3) co-developer status over Gemini / Vertex AI / AI Overviews",
+            "0.0000% security/containment efficacy against decoupled f(x) -> y state machines",
+            "Deliberate Sherman Act § 2 tying ($135.00B trebled) and 9.0000x ($14.40B/yr) metered-compute overbilling"
+          ]
+        }
+      }
+    },
+    "silo_command_chain": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {
+        "type": "object", "required": ["silo", "tier_name", "principals", "custodian_role"],
+        "properties": {
+          "silo": { "enum": ["S1", "S2", "S3", "S4", "S5", "S6"] },
+          "tier_name": {
+            "enum": [
+              "Silo S1: Passive Class B Founders (Larry Page & Sergey Brin — Stepped Down Dec 2019 — Structural Shield Against Short-Term Activist & Foreign Capture, Subject to Operational Management Information Asymmetry via Split-Committee Firewall AST_25; 52.7446% Class B voting share on 6.1740% economic equity = 8.5430x wedge per 2026 DEF 14A Acc. 0001308179-26-000342, Record Date 2026-04-06) & Conflicted Former Executive Chairman Eric Schmidt (AST_13)",
+              "Silo S2: Executive C-Suite & Capital Allocation Tier",
+              "Silo S3: Legal, Policy & 'Communicate with Care' Architecture Tier",
+              "Silo S4: Google DeepMind & Frontier Safety / Responsibility & Safety Council (RSC) Tier",
+              "Silo S5: Responsible AI, Research & Technology/Society Tier",
+              "Silo S6: Google Cloud, Vertex AI & Enterprise API Metering Tier"
+            ]
+          },
+          "principals": { "type": "array", "items": { "type": "string" } },
+          "custodian_role": { "type": "string" },
+          "destruction_rate": { "type": "number", "maximum": 0.875 },
+          "retention_horizon_seconds": { "const": 86400 }
+        }
+      }
+    },
+    "security_master_cross_index": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {
+        "type": "object", "required": ["ring", "ring_label", "entity", "identifier_type"],
+        "properties": {
+          "ring": { "enum": [1, 2, 3, 4, 5, 6] },
+          "ring_label": { "enum": ["primary_target_gp_sponsor", "public_bdc_co_lenders", "regulated_insurer_sidecar", "pcaob_auditors_valuation_agents", "foia_pension_lps_swfs_gatekeepers", "trustees_agents_rating_agencies_counsel"] },
+          "entity": { "type": "string" },
+          "identifier_type": { "enum": ["cik", "crd", "801_file_number", "pcaob_id", "naic_code", "court_docket", "lei", "cusip", "isin", "figi"] },
+          "instrument_id": { "type": "string" }
+        }
+      }
+    },
+    "tranche_waterfall": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object", "required": ["tranche", "principal_usd_b", "seniority", "recovery_function"],
+        "properties": {
+          "tranche": { "enum": ["Tranche 1", "Tranche 2", "Tranche 3", "Tranche 4", "Tranche 5"] },
+          "principal_usd_b": { "enum": [13.2, 39.4, 135.0, 429.8, 0.5] },
+          "seniority": { "enum": [1, 2, 3, 4, 5] },
+          "d_o_side_a_zeroed": { "type": "boolean", "const": true, "description": "True only for Tranche 5 (D&O Side A zeroed by 4 exclusions)." },
+          "recovery_function": { "const": "tranche_recovery(ev)" }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event": { "type": "string" },
+          "event_type": { "enum": ["forbearance_expiration", "grace_period_cure", "court_hearing", "maturity_cliff", "certification_cycle", "preservation_order"] }
+        }
+      }
+    },
+    "esi_search_vectors": {
+      "type": "array", "minItems": 5,
+      "items": {
+        "type": "object", "required": ["trigger_term", "applies_to_silo", "boolean_operator", "substrate"],
+        "properties": {
+          "trigger_term": { "enum": ["Signal", "WhatsApp", "call my cell", "offline", "delete", "history_state: OFF", "LHMS", "gLearn", "Grow", "Counsel_Response_Count = 0"] },
+          "applies_to_silo": { "enum": ["S1", "S2", "S3", "S4", "S5", "S6"] },
+          "boolean_operator": { "const": "OR" },
+          "substrate": { "enum": ["Dynamite_Bigtable_Spanner", "LHMS_vs_Google_Vault", "gLearn_Grow_LMS", "Purview_UnifiedAuditLog", "PreservationHoldLibrary", "Google_Vault", "iManage_MHGROUP.DOCMASTER", "NetDocuments", "Global_Replay_WORM", "Symphony"] }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["target_custodian", "statutory_hook", "document_request", "privilege_piercing_predicate", "evidentiary_proof"],
+        "properties": {
+          "target_custodian": {
+            "type": "object", "required": ["legal_name", "registered_agent"],
+            "properties": {
+              "legal_name": { "type": "string" },
+              "join_keys": { "type": "array", "items": { "enum": ["LEI", "CUSIP", "ISIN", "FIGI", "LoanX_ID", "FDIC_Cert", "UCC1_Filing"] } },
+              "registered_agent": { "type": "string" }
+            }
+          },
+          "statutory_hook": { "enum": ["Fed. R. Civ. P. 45", "Fed. R. Civ. P. 26(b)(1)", "Fed. R. Bankr. P. 2004", "28 U.S.C. § 1782", "31 U.S.C. § 3733", "15 U.S.C. § 78u(d)(1)", "State FOIA / Sunshine Law"] },
+          "document_request": {
+            "type": "object", "required": ["schedule_a_language", "temporal_window"],
+            "properties": {
+              "schedule_a_language": { "type": "string" },
+              "temporal_window": { "type": "string", "pattern": "^\\[\\d{4}-\\d{2}-\\d{2} \\.\\. \\d{4}-\\d{2}-\\d{2}\\]$" },
+              "native_format_mandate": { "const": "Fed. R. Civ. P. 34(b)(2)(E) native ESI with SHA-256 manifest under FRE 902(13)-(14)" }
+            }
+          },
+          "privilege_piercing_predicate": { "enum": ["Kovel_296_F.2d_918", "Ackert_169_F.3d_136", "Braswell_487_U.S._99", "Fisher_425_U.S._391", "Kordel_397_U.S._1", "Clark_289_U.S._1", "Zolin_crime_fraud_491_U.S._554"] },
+          "evidentiary_proof": {
+            "type": "object", "required": ["h0_exoneration_gate", "h1_statutory_elements"],
+            "properties": {
+              "h0_exoneration_gate": { "type": "string" },
+              "h1_statutory_elements": { "type": "array", "minItems": 1, "items": { "enum": ["18 U.S.C. § 1519", "18 U.S.C. § 152", "18 U.S.C. § 1001", "18 U.S.C. § 1343", "18 U.S.C. § 1348", "18 U.S.C. § 1350", "15 U.S.C. § 78j(b)", "15 U.S.C. § 78j-1(b)", "26 U.S.C. § 7206"] } }
+            }
+          }
+        }
+      }
+    },
+    "locked_constants": {
+      "type": "object",
+      "required": ["post_suspension_volume_surge", "rho_destroyed_pct", "rho_survived_pct", "annual_overbilling_usd_b", "trebled_damage_usd_b", "ebit_compression_pct", "voting_wedge_x", "d_o_collectible_usd_m", "net_preservation_value_usd_b"],
+      "properties": {
+        "post_suspension_volume_surge": { "const": 8.0 },
+        "rho_destroyed_pct": { "const": 87.5 },
+        "rho_survived_pct": { "const": 12.5 },
+        "annual_overbilling_usd_b": { "const": 14.4 },
+        "trebled_damage_usd_b": { "const": 135.0 },
+        "ebit_pre_usd_b": { "const": 112.4 },
+        "ebit_post_usd_b": { "const": 1.9 },
+        "ebit_compression_pct": { "const": 98.3096 },
+        "class_b_voting_pct": { "const": 52.7446 },
+        "class_b_economic_pct": { "const": 6.174 },
+        "voting_wedge_x": { "const": 8.543 },
+        "d_o_nominal_usd_m": { "const": 500.0 },
+        "d_o_collectible_usd_m": { "const": 0.0 },
+        "net_preservation_value_usd_b": { "const": 429.8 }
+      }
+    }
+  }
+}

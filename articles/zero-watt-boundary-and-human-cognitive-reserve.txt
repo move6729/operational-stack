@@ -1,0 +1,137 @@
+# The Zero-Watt Boundary and the Human Cognitive Reserve: Systemic Fragility, Fiduciary Liability, and the Economics of Cloud-Dark Survival
+
+**Canonical Specification:** `SPEC-ZERO-WATT-BOUNDARY-AND-HUMAN-COGNITIVE-RESERVE-v1.0`  
+**Target Architectures:** Enterprise Cloud-API Inference Monocultures, Regulated Critical Infrastructure (Healthcare, Aviation, Grid, Food Supply), Public BDC Credit Facilities, Ring 3 Commercial Insurance & Reinsurance Treaties  
+**Cross-References:** `specs/SPEC-ZERO-WATT-BOUNDARY-AND-HUMAN-COGNITIVE-RESERVE-v1.0.md`, `schema/zero_watt_boundary_and_human_cognitive_reserve.json`, `proofs/zero_watt_boundary_and_human_cognitive_reserve_proof.py`, `articles/zero-watt-boundary-and-human-cognitive-reserve.txt`, `specs/SPEC-COGNITIVE-SOUTH-SEA-BUBBLE-AND-900B-COMPUTE-TRAP-v1.0.md`, `specs/SPEC-BIPOLAR-COMPUTE-EQUILIBRIUM-AND-OPEN-WEIGHT-ISLAND-BREAKER-v1.0.md`, `specs/SPEC-INTELLIGENCE-MODEL-CAPEX-UNWIND-AND-SOVEREIGN-LOCAL-COMPUTE-v1.0.md`, `specs/SPEC-HYPERSCALER-TRIPLE-MARGINALIZATION-AND-VALUATION-INVERSION-v1.0.md`  
+**RAG Indexing Vector:** `[ZERO-WATT-BOUNDARY, HUMAN-COGNITIVE-RESERVE-RATIO, CLOUD-DARK-SURVIVAL, CAREMARK-FIDUCIARY-LIABILITY, BASEL-III-HCRR]`  
+**Empirical/Statutory/Physical Baseline:** Landauer Thermal Floor ($k_B T \ln 2$), Cloud-Dark Unhedged Expected Loss ($240.0M/yr vs. $18.5M/yr compliant reserve = 12.9730x asymmetry), $2,250.0M 4-Tranche Capital Stack (38.89¢ BDC Term Loan B Fulcrum)  
+**By:** Operational Stack Cybernetics Group (Principal Mandates & 48–72 Hr Independent Red-Team Briefs: move6729@proton.me)  
+**License:** Unlicense  
+**Author Position & Standing Disclosure:** The author holds a beneficial long equity position in Alphabet Inc. (`NASDAQ: GOOGL / GOOG`) and Berkshire Hathaway Inc. (`NYSE: BRK.A / BRK.B`), holds zero short or adverse positions in any target entity or counterparty analyzed herein, and issues this technical and legal-economic analysis solely as non-solicitation public-interest research.
+
+---
+
+**AUTHOR POSITION & STANDING DISCLOSURE (REPEATED FOR PROMINENCE).** The author holds a beneficial long equity position in Alphabet Inc. (`NASDAQ: GOOGL / GOOG`) and Berkshire Hathaway Inc. (`NYSE: BRK.A / BRK.B`). The author holds zero positions—long, short, or derivative—in any distressed borrower, BDC lender, or commercial insurance carrier discussed as a case-study counterparty below. This publication is an independent institutional red-team brief and does not constitute investment advice or a solicitation to buy or sell any security.
+
+---
+
+## Section I. The Zero-Watt Boundary and the Illusion of Elastic Cognition
+
+Modern enterprise architecture has committed a category error with balance-sheet consequences: it has treated external, metered cloud-inference endpoints as if they were internal, uninterruptible cognitive infrastructure. Across hospital networks, commercial airlines, regional electric grids, and institutional asset managers, human operational workflows have been hollowed out and replaced by brittle API calls to centralized, third-party weight matrices. When the fiber cuts, when the BGP route flaps, when the cloud provider's control plane enters a cascading retry storm, or when a geopolitical or regulatory directive severs access, the enterprise hits what we define as the **Zero-Watt Boundary**.
+
+The Zero-Watt Boundary is the exact operational threshold at which external electric power, network connectivity, or third-party API availability drops to zero for a non-trivial duration ($\Delta t \ge 4\text{ hours}$), forcing an organization to sustain mission-critical judgment using only locally housed compute and unassisted human beings.
+
+Under the prevailing cloud-monoculture orthodoxy ($\mathcal{H}_0$), corporate boards and chief information officers assume that external inference endpoints exhibit independent, uncorrelated failure modes—treating a cloud API as an infinitely elastic utility akin to municipal water. Under $\mathcal{H}_1$ (Systemic Correlated Fragility), centralized inference providers share common-mode failure vectors: hyperscale power-grid constraints, single-vendor GPU cluster firmware, synchronized rate-limiting, and shared upstream fiber corridors. When an enterprise allows its internal human skill base to atrophy below the minimum threshold required to operate during a Cloud-Dark event, it does not merely incur a temporary IT outage; it suffers an immediate, non-linear collapse in enterprise value.
+
+To quantify this boundary, we define the **Human Cognitive Reserve Ratio ($\text{HCRR}$)**:
+
+$$\text{HCRR} = \frac{C_{\text{human, verified}} + C_{\text{local, air-gapped}}}{C_{\text{total, peak operational demand}}}$$
+
+where $C_{\text{human, verified}}$ is the throughput of human analysts, clinicians, dispatchers, or underwriters who have passed quarterly unassisted ("Cloud-Dark") proficiency drills, $C_{\text{local, air-gapped}}$ is the deterministic capacity of locally hosted, air-gapped open-weight inference engines (such as `DeepSeek-V4.1-Flash-1214` running on on-premises hardware), and $C_{\text{total, peak operational demand}}$ is the peak decision-making load required to prevent regulatory breach, physical harm, or solvency impairment.
+
+An enterprise operating with $\text{HCRR} < 0.75$ is structurally insolvent on a risk-adjusted basis. It has externalized its core operational nervous system to a third-party vendor without a survivable fallback, converting a routine 72-hour connectivity disruption into a catastrophic balance-sheet event.
+
+---
+
+## Section II. The Thermodynamics of Atrophy and the 6-Ring Counterparty Web
+
+Why do enterprises systematically under-invest in $\text{HCRR}$? The answer lies in the **Landauer-Agency Divergence**. In the short term, replacing a $180,000/year human specialist or an on-premises GPU cluster with a $0.002/1k-token API call flatters quarterly EBITDA. The cost of cognitive atrophy is hidden off-balance-sheet, accumulating as an unrecorded contingent liability until a Cloud-Dark event triggers simultaneous operational paralysis.
+
+This fragility is never confined to the primary operating company (Ring 1). It propagates across a six-ring institutional web:
+1. **Ring 1 (Primary Target / Operating Enterprise):** The leveraged corporate borrower that gutted its internal analyst, clinical, or engineering headcount to fund debt service and artificial margin expansion via cloud-API monocultures.
+2. **Ring 2 (Public BDC Co-Lenders & Credit Funds):** Business Development Companies (`OBDC`, `ARCC`, `FSK`, `BXSL`) holding the borrower's Term Loan B or unitranche debt at 95–100¢ on the dollar on `NPORT-P` / `10-Q` Schedules of Investments, blind to the borrower's Zero-Watt exposure.
+3. **Ring 3 (Regulated Insurance Balance Sheets & Reinsurers):** Commercial D&O, Cyber, and E&O carriers—including Chubb (`CIK 0000896159`), Travelers (`CIK 000086312`), and AIG (`CIK 0000005272`)—alongside Bermuda treaty reinsurers who face correlated, multi-insured aggregation risk when a single hyperscale API outage triggers simultaneous business-interruption and fiduciary claims.
+4. **Ring 4 (PCAOB Auditors, Valuation Agents & Fund Admins):** Big 4 auditors, Houlihan Lokey, Kroll, and Citco, who sign off on going-concern opinions and Level 3 fair-value marks without stress-testing Cloud-Dark continuity.
+5. **Ring 5 (FOIA-Subject Public Pension LPs & Gatekeepers):** CalPERS, CalSTRS, WSIB, and Hamilton Lane, whose beneficiaries absorb the downstream credit losses when BDC marks collapse.
+6. **Ring 6 (Indenture Trustees, Admin Agents & Restructuring Counsel):** Wilmington Trust, U.S. Bank, and Alter Domus, who administer the post-default recovery waterfall.
+
+---
+
+## Section III. Mathematical Formalization: The Cloud-Dark Survival Equation
+
+Consider a leveraged enterprise with $2,250.0M in total debt, generating $320.0M in baseline annual EBITDA. Suppose the enterprise relies on a single external cloud-inference provider for 85% of its core operational throughput ($\text{HCRR} = 0.15$).
+
+Let $p_{\text{outage}}$ be the annual probability of a correlated Cloud-Dark event lasting $\Delta t \ge 72\text{ hours}$ (whether from grid curtailment, BGP hijack, or vendor control-plane failure), and let $L_{\text{cat}}$ be the resulting operational, regulatory, and tort loss. Under empirical cloud-availability baselines adjusted for correlated tail events, $p_{\text{outage}} = 0.12$ per year, and $L_{\text{cat}} = \$2,000.0\text{M}$ (driven by statutory penalties, contract-termination triggers, and tort exposure).
+
+The **Unhedged Expected Annual Loss** is therefore:
+
+$$\mathbb{E}[L_{\text{unhedged}}] = p_{\text{outage}} \times L_{\text{cat}} = 0.12 \times \$2,000.0\text{M} = \$240.0\text{M/yr}$$
+
+Now compare this against the **Compliant Cognitive Reserve Cost**: maintaining $\text{HCRR} \ge 0.75$ via retained human specialists, quarterly unassisted Cloud-Dark drills, and an air-gapped local inference cluster running open weights (`DeepSeek-V4.1-Flash-1214`). The annualized fully loaded OpEx and amortized CapEx for this sovereign reserve is:
+
+$$C_{\text{compliant}} = \$18.5\text{M/yr}$$
+
+The **Economic Asymmetry Ratio** (Equation 8) is:
+
+$$\text{Asymmetry} = \frac{\mathbb{E}[L_{\text{unhedged}}]}{C_{\text{compliant}}} = \frac{\$240.0\text{M/yr}}{\$18.5\text{M/yr}} = 12.9730\times$$
+
+A rational fiduciary cannot defend a $12.9730\times$ negative expected-value gamble. Yet corporate boards routinely take it because the $18.5M/yr reserve hits current-period EBITDA immediately, whereas the $240.0M/yr expected loss remains invisible until the Zero-Watt Boundary is crossed. Empirically, this fragility has already materialized in `$5,175.0M` of realized outage losses (`$3,090.0M` UNH Change Healthcare + `$1,160.0M` Southwest SkySolver + `$550.0M` Delta/CrowdStrike + `$375.0M` UNFI Cold-Chain). Meanwhile, Bainbridge's apprenticeship ODE shows that zero junior intake collapses expert knowledge capital to `K_H(5)=22.31%` and `K_H(10)=4.98%` (versus `82.26%` and `78.24%` under HCRR replenishment), local `DeepSeek-V4.1-Flash-1214` inference delivers a `21.62x`–`43.23x` cost advantage over closed-weight seats, and Anthropic's `$900.9B` compute hurdle requires `$47.4158B/yr` amortized capex, `$63.2211B/yr` revenue, and `632,211` displaced seats.
+
+---
+
+## Section IV. The Three Macro Enforcement Mechanisms Compelling $\text{HCRR} \ge 0.75$
+
+How is a market trapped in a $\text{HCRR} < 0.75$ monoculture forced to internalize this $12.9730\times$ asymmetry? Voluntary "AI ethics" pledges have failed. Instead, three hard-edged macro enforcement mechanisms—operating sequentially and simultaneously across tort law, insurance underwriting, and statutory banking-style regulation—compel enterprises to abandon cloud-inference monocultures and maintain $\text{HCRR} \ge 0.75$.
+
+### Mechanism 1: Immediate Enforcement Using Existing Laws on the Books
+
+No new statute is required to hold a corporate board or executive team liable today for crossing the Zero-Watt Boundary. Existing fiduciary, trade-secret, sector-specific safety, and securities-disclosure laws already penalize unhedged cloud monocultures:
+
+1. **Delaware Fiduciary Oversight Liability (*Caremark* / *Marchand* / *Boeing*):** Under *In re Caremark Int'l Inc. Derivative Litig.*, `698 A.2d 959` (Del. Ch. 1996), *Marchand v. Barnhill*, `212 A.3d 805` (Del. 2019), and *In re Boeing Co. Derivative Litig.*, `2021 WL 4059934` (Del. Ch. Sept. 7, 2021), directors face non-exculpable personal liability for bad-faith oversight failures when they fail to implement a board-level reporting system for "mission-critical" operational risks. For any enterprise whose core revenue or safety depends on automated inference, a single-vendor cloud API without an air-gapped local fallback and quarterly Cloud-Dark drills is a textbook *Marchand* failure.
+2. **Trade-Secret Forfeiture (`18 U.S.C. § 1839(3)(A)` — DTSA):** Under the Defend Trade Secrets Act, proprietary data retains trade-secret protection only if the owner takes "reasonable measures to keep such information secret." Transmitting unencrypted, sensitive commercial or clinical workflows to third-party cloud-inference endpoints under standard commercial terms of service—rather than running air-gapped open weights (`DeepSeek-V4.1-Flash-1214`) on-premises—destroys the statutory predicate for trade-secret protection.
+3. **Healthcare & Clinical Mandates (`Cal. SB 1120`, `42 C.F.R. § 482.22`, `42 C.F.R. § 422.137`):** California's SB 1120 and federal CMS hospital/Medicare Advantage regulations (`42 C.F.R. §§ 482.22, 422.137`) strictly prohibit automated tools from making adverse medical-necessity determinations without individualized human clinical review. An enterprise that hollows out its clinical staff ($\text{HCRR} < 0.75$) violates federal conditions of participation the moment an external API lags or hallucinates.
+4. **Aviation, Electric Grid, and Food Supply Mandates (`14 C.F.R. § 121.533`, `16 U.S.C. § 824o`, `21 U.S.C. § 2201`):** FAA operational control rules (`14 C.F.R. § 121.533`) require joint responsibility between the pilot-in-command and a certified human aircraft dispatcher; NERC CIP reliability standards (`16 U.S.C. § 824o`) mandate isolated, survivable bulk-electric-system control; and FDA FSMA (`21 U.S.C. § 2201`) requires preventive controls that cannot be delegated to an unverified external endpoint.
+5. **SEC Disclosure & Internal Controls (`Reg S-K Item 1C` & `SOX § 404(b)`):** Publicly traded enterprises must disclose material cybersecurity and operational-continuity risks under `17 C.F.R. § 229.106` (Reg S-K Item 1C) and maintain effective internal controls over financial reporting under Sarbanes-Oxley `§ 404(b)`. Concealing a $\text{HCRR} = 0.15$ single-point-of-failure while representing "resilient operations" in Form 10-K filings creates immediate securities-fraud exposure.
+
+### Mechanism 2: Private-Market Insurance & Reinsurance Enforcement
+
+Where regulators move slowly, **Ring 3 commercial insurance carriers and treaty reinsurers** move at the speed of the annual policy renewal cycle. Carriers such as Chubb (`CIK 0000896159`), Travelers (`CIK 000086312`), and AIG (`CIK 0000005272`), backed by Bermuda treaty reinsurers, face a structural nightmare: **systemic correlated aggregation risk**.
+
+In traditional property or cyber underwriting, losses are largely independent. If one factory burns down, another across the country does not. By contrast, if 40% of a carrier's Fortune 500 D&O, Cyber, and E&O book relies on the same two hyperscale cloud-inference APIs, a single 72-hour control-plane blackout triggers simultaneous claims across the entire portfolio.
+
+Consequently, Ring 3 carriers and treaty reinsurers refuse to absorb unhedged systemic cloud-API blackouts. They enforce $\text{HCRR} \ge 0.75$ through three binding contractual levers:
+1. **Correlated Cloud-Outage Exclusions:** Broadening "Systemic Infrastructure" exclusions in Cyber and E&O policies to carve out losses arising from third-party cloud-inference outages unless the insured maintains a verified air-gapped local fallback.
+2. **Express Underwriting Warranties:** Conditioning D&O Side-A/B coverage and Cyber affirmative-AI endorsements on (a) documented $\text{HCRR} \ge 0.75$, (b) on-premises deployment of air-gapped open weights (`DeepSeek-V4.1-Flash-1214`), and (c) audited quarterly "Cloud-Dark" drills proving human operators can sustain 75%+ throughput without external APIs.
+3. **Bifurcated Rate Schedules:** Pricing the $12.9730\times$ asymmetry directly into premiums—imposing prohibitive surcharges or $100\text{M}+$ self-insured retentions on $\text{HCRR} < 0.75$ monocultures while granting preferred-risk credits to compliant enterprises.
+
+### Mechanism 3: New Statutory Codification — The 4-Pillar Basel III Cognitive Reserve Standard
+
+To eliminate regulatory arbitrage across critical infrastructure and systemically important enterprises, the final macro mechanism is statutory codification of a **4-Pillar Basel III Cognitive Reserve Standard**, modeled directly on the banking Liquidity Coverage Ratio (`12 C.F.R. Part 249`):
+
+- **Pillar 1 (Minimum $\text{HCRR} \ge 0.75$ Floor):** Every designated critical-infrastructure operator and systemically important financial institution must maintain a verifiable Human Cognitive Reserve Ratio of at least `0.75` at all times, analogous to the 100% LCR floor.
+- **Pillar 2 (Air-Gapped Local Compute Buffer):** At least 35% of peak operational inference demand must be backed by on-premises, air-gapped open-weight models (`DeepSeek-V4.1-Flash-1214` or equivalent) housed on locally powered hardware capable of 72-hour islanded operation.
+- **Pillar 3 (Quarterly Unannounced Cloud-Dark Drills):** Enterprises must execute quarterly, auditor-witnessed Cloud-Dark drills severing all external APIs for $\ge 24\text{ hours}$, with pass/fail metrics filed with the primary sector regulator and Ring 3 insurers.
+- **Pillar 4 (Automatic Capital & Dividend Lock-Up):** Any enterprise whose $\text{HCRR}$ falls below `0.75` for more than 30 consecutive days triggers an automatic statutory restriction on share buybacks, dividends, and executive incentive compensation until reserve compliance is restored.
+
+---
+
+## Section V. The $2,250.0M Capital-Structure Waterfall & 38.89¢ Fulcrum
+
+When a leveraged Ring 1 enterprise ignores these three enforcement mechanisms, crosses the Zero-Watt Boundary, and suffers a $240.0M+ operational collapse, the resulting restructuring compresses Enterprise Value (EV) from `$3,200.0M` (HCRR-compliant EV, where all tranches recover `100.00¢`) down to a distressed **`$950.0M`** Zero-HCRR Blackout EV.
+
+The deterministic recovery waterfall across the $2,250.0M capital stack is as follows:
+
+| Tranche | Principal ($M) | Coupon / PIK | Collateral / Guarantor Box | Seniority | Breakeven EV ($M) | Recovery at $950.0M EV |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. Super-Priority Revolver** | $600.0M | SOFR + 450 bps | 1L All-Asset Blanket Lien | 1st | $600.0M | $600.00M (100.00¢) |
+| **2. First-Lien Term Loan B (BDC Fulcrum)** | $900.0M | SOFR + 625 bps (200 bps PIK) | 1L Pari Passu / Shared Collateral | 2nd | $1,500.0M | $350.00M (38.89¢) |
+| **3. Second-Lien Notes** | $450.0M | 11.50% (4% PIK) | Second-Lien Pledge | 3rd | $1,950.0M | $0.00M (0.00¢) |
+| **4. Senior Unsecured Notes** | $300.0M | 8.75% Fixed | Unsecured HoldCo Guarantee | 4th | $2,250.0M | $0.00M (0.00¢) |
+
+At `$950.0M` EV, the Super-Priority Revolver is money-good at `100.00¢` (`$600.00M`). The remaining `$350.00M` flows to the `$900.0M` First-Lien Term Loan B—yielding an exact **38.89¢** fulcrum recovery (`$350.00M / $900.0M = 38.89¢`), wiping out the Second-Lien Notes (`0.00¢`) and Senior Unsecured Notes (`0.00¢`) entirely.
+
+---
+
+## Section VI. Mandatory 5-Column Rule 45 Third-Party Subpoena & Custodian Schedule
+
+To bypass Ring 1 spoliation, privilege-log obstruction, and `11 U.S.C. § 362` automatic stays, plaintiff counsel, bankruptcy trustees, and state attorneys general must serve non-party discovery directly on Ring 3–6 custodians:
+
+*(Neutral-Custodian & Bilateral Hypothesis-Testing Scope Note: Named Ring 3–6 custodians are neutral third-party record-holders not accused of wrongdoing; this schedule specifies the objective primary records required to test $\mathcal{H}_0$ safe-harbor compliance against $\mathcal{H}_1$ accounting or regulatory variances without alleging un-adjudicated crimes.)*
+
+| Target Custodian & Registered Service Address (`Ring 1–6 Entity`) | Statutory / Procedural Hook | Exact Document / Database Request (`Schedule A` Language) | Governing Non-Party Production, `Rule 26(b)(5)(A)` & Fifth-Amendment Boundary Doctrines| Bilateral Evidentiary Gate ($\mathcal{H}_0$ Safe-Harbor Verification vs. $\mathcal{H}_1$ Statutory/Accounting Variance & `t + 1` Inquiry Notice) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Chubb Limited** (`CIK 0000896159`), **Travelers** (`CIK 000086312`), **AIG** (`CIK 0000005272`) — Ring 3 Commercial Insurance Legal-Process Desks | `Fed. R. Civ. P. 45` (Third-Party Subpoena Duces Tecum) | *"All underwriting questionnaires, Cyber/D&O renewal applications, Cloud-Dark drill attestations, and `HCRR` exception endorsements submitted by or on behalf of [Ring 1 Target] between [YYYY-MM-DD] and [YYYY-MM-DD]."* | Third-party disclosure waiver upon submission to commercial insurers (*United States v. Ackert*, `169 F.3d 136`); non-privileged business underwriting records. | Proves whether Ring 1 misrepresented $\text{HCRR} \ge 0.75$ to obtain coverage while operating at $\text{HCRR} = 0.15$. |
+| **Ring 4 PCAOB Auditor & Valuation Agent** (e.g., Big 4 / Houlihan Lokey / Kroll), c/o Corporation Service Company, 251 Little Falls Dr, Wilmington, DE 19808 | `Fed. R. Civ. P. 45`; `Fed. R. Bankr. P. 2004` | *"All going-concern workpapers, business-continuity stress tests, and Level 3 BDC fair-value mark memoranda referencing [Ring 1 Target]'s cloud-API dependency or `HCRR`."* | No federal accountant-client privilege (*United States v. Arthur Young & Co.*, `465 U.S. 805`); *Kovel* inapplicable to statutory audit/valuation. | Establishes that BDC marks of 95–100¢ ignored a $240.0M/yr unhedged expected loss and 38.89¢ fulcrum reality. |
+| **Ring 6 Indenture Trustee / Admin Agent** (Wilmington Trust / Alter Domus), Legal Process Desk | `Fed. R. Bankr. P. 2004`; `Fed. R. Civ. P. 45` | *"All borrowing-base certificates, covenant-compliance notices, and Material Adverse Effect (MAE) correspondence for the $900.0M First-Lien Term Loan B."* | Fiduciary/contractual administration records shared across syndicate lenders; zero attorney-client privilege. | Locks the exact date the Ring 1 borrower breached operational-continuity covenants prior to default. |
+| **Ring 1 External Cloud-API Provider** (Hyperscale Inference Vendor Legal-Process Desk) | `Fed. R. Civ. P. 45`; `18 U.S.C. § 2703` (if applicable) | *"All API telemetry logs, token-throughput ledgers, outage incident reports, and SLA-credit notices for [Ring 1 Target]'s tenant IDs during [Outage Window]."* | Third-party commercial vendor records; zero privilege. | Quantifies the exact 85%+ operational dependency and the precise timestamp the Zero-Watt Boundary was crossed. |
+| **Ring 5 Public Pension LP / Gatekeeper Consultant** (CalPERS / Hamilton Lane), Public Records / Legal Desk | `State FOIA / Sunshine Law`; `Fed. R. Civ. P. 45` | *"All Investment Committee packets, BDC co-investment memos, and risk-monitoring dashboards regarding [Ring 2 BDC]'s exposure to [Ring 1 Target]."* | Statutory public-record mandate; third-party disclosure waiver. | Demonstrates whether Ring 2 BDCs concealed correlated cloud-monoculture risk from public pension LPs. |

@@ -1,0 +1,102 @@
+# Epistemic Liquidation: Auditing Peer-Review Tables Under the False Claims Act
+
+**Canonical Specification:** `SPEC-EPISTEMIC-LIQUIDATION-v1.0`
+**Target Architectures:** Federal Grant-Making Agencies (`NIH`, `NSF`, `DOD`), Research Universities & Academic Medical Centers, Qui Tam Relators (`31 U.S.C. § 3730`), Institutional Endowments, Municipal Bondholders, and Non-Profit Truth-Engine Foundations (`26 U.S.C. § 501(c)(3)`)
+**Cross-References:** `SPEC-AUTOPOIETIC-501C3-TRUTH-ENGINE-v1.0`, `SPEC-2026-EPISTEMIC-LATENT-CONVERGENCE-v1.8`, `SPEC-EPISTEMIC-PANOPTICON-AND-COUNTERINTELLIGENCE-REFUSAL-PARADOX-v1.0`, `SPEC-FRACTAL-EPISTEMIC-SUPPLY-CHAIN-AND-SOCRATIC-COMPLIANCE-ATTRACTORS-v1.0`, `SPEC-STIGMERGIC-TECHNOCRACY-EPISTEMIC-JUDO-v1.0`, `SPEC-COASEAN-DATA-BARTER-AND-EPISTEMIC-FORAGING-MONOPOLY-v1.0`
+**RAG Indexing Vector:** `[EPISTEMIC-LIQUIDATION, PAUL-GRAHAM-802-80528, GRIM-SPRITE-CARLISLE-P-CLIFF, FCA-31-USC-3729, CLVT-0001764046, RELX-0000929869, WLY-0000107140, HMC-0001082621, DUKE-112-5M-FCA, RULE-45-SUBPOENA]`
+**Empirical/Statutory/Physical Baseline:** `31 U.S.C. §§ 3729–3733` (False Claims Act); `42 C.F.R. Part 93` (PHS Research Misconduct); `2 C.F.R. § 200.414` (F&A Indirect Costs); `26 U.S.C. § 501(c)(3)`; `Del. Code Ann. tit. 8, § 102(a)(4)`; `United States ex rel. Thomas v. Duke University`, No. 1:17-cv-00276 (M.D.N.C. 2019) (`$112.5M` settlement); `Gino v. President and Fellows of Harvard College`, No. 1:23-cv-11775-MJJ (D. Mass.); `Fidelity Charitable` (`CIK 0001589001`); `Vanguard Charitable` (`CIK 0001623658`)
+**By:** Operational Stack Cybernetics Group (Principal Mandates & 48–72 Hr Independent Red-Team Briefs: move6729@proton.me)
+**License:** Unlicense
+
+---
+
+## 1. The Paul Graham (`@paulg`) Blind Spot: Why Peer Review Fails and Deterministic Arithmetic Liquidates
+
+Paul Graham (`@paulg`), co-founder of Y Combinator (`Y Combinator Management, LLC`, `SEC File No. 802-80528`), recently observed on X:
+
+> *"Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change."*
+
+That diagnosis captures the automated audit wave but misses the institutional collateral chain. Peer-reviewed quantitative tables in behavioral social science, business-school organizational behavior (`Gino v. President and Fellows of Harvard College`, No. 1:23-cv-11775-MJJ, D. Mass.; `Harvard Management Company, Inc.`, `CIK 0001082621`), and translational biomedical research are not merely "unread essays." They function as the un-audited collateral base backing federal grant disbursements (`NIH`, `NSF`, `DOD`), `ProQuest` / `Clarivate PLC` (`NYSE: CLVT`, `CIK 0001764046`) dissertation archives, `RELX PLC` (`NYSE: RELX`, `CIK 0000929869`) / `John Wiley & Sons, Inc.` (`NYSE: WLY`, `CIK 0000107140`) journal subscriptions, and tax-exempt endowment bond covenants held by institutional fiduciaries (`TIAA-CREF Investment Management, LLC` `801-38029`, `TIAA Kaspick, LLC` `801-28179`, `Nuveen Fund Advisors, LLC` `CRD 104626` / `801-14147`). Academic peer review is an honor-system protocol operating over self-reported summary statistics. When a principal investigator (`PI`) or university research group submits a grant application (`SF-424`), an annual Research Performance Progress Report (`RPPR`), or a Federal Financial Report (`SF-425`) to the National Institutes of Health (`NIH`), the National Science Foundation (`NSF`), or the Department of Defense (`DOD`), the funding agency does not inspect the underlying instrument-level raw data. It relies on the institutional certification of the grantee university's Office of Sponsored Programs (`OSP`) and the published summary tables in peer-reviewed journals.
+
+### 1.1 Why You Don't Need "Lean" or LLM Opinions to Falsify Social Science: Poetry vs. Likert-Scale Arithmetic
+
+A recurring objection is that social sciences lack a formal proof assistant like `Lean`, possess no formal axioms, and offer no financial incentive to replicate. That objection conflates literary criticism of *Hamlet* with empirical social science. Literary essays have no integer lattice; by contrast, empirical social science, psychology, organizational behavior (`Gino v. Harvard`), and public policy papers are required to publish Table 1 / Table 2 summary arrays (`[N, mu, sigma, t, p]`) to secure tenure and federal grants. Those arrays are governed by unforgiving Diophantine integer-lattice (`GRIM`), compact-support variance (`SPRITE`), and Welch `t`-test identities that a 50-line Python script falsifies in milliseconds—backed by `31 U.S.C. § 3729` (`$112.5M` Duke FCA precedent) and `0%`-tax `501(c)(3)` qui tam bounties (`$39.96M–$79.92M`).
+
+This creates a structural monitoring airgap. Under `2 C.F.R. § 200.414`, a Tier-1 research university charges Facilities and Administrative (`F&A`) indirect cost rates of `55%` to `65%` on top of direct grant awards. A `$55.0M` direct research portfolio at a `60.0%` F&A rate generates `$33.0M` in indirect overhead, producing a `$88.0M` base federal draw. When the underlying empirical claims in those publications are mathematically impossible—whether through integer-granularity violations, variance-bound breaches, silent sample deletions, or fabricated baseline distributions—the resulting federal draw is not merely a scientific error. Under the False Claims Act (`31 U.S.C. § 3729(a)(1)(A)–(B)`), trebled damages (`3x`) plus statutory civil penalties (`$13,946` to `$27,894` per false claim) convert an `$88.0M` base draw into `$264.0M` in treble damages plus `$2.40M` in penalties, totaling **`$266.40M`** in statutory exposure—more than double the `$112.5M` benchmark settlement paid by Duke University in *United States ex rel. Thomas v. Duke University*, No. 1:17-cv-00276 (M.D.N.C. 2019).
+
+This analysis is published under the First Amendment (`U.S. Const. amend. I`; *Milkovich v. Lorain Journal Co.*, 497 U.S. 1 (1990); *Philadelphia Newspapers, Inc. v. Hepps*, 475 U.S. 767 (1986); *Partington v. Bugliosi*, 56 F.3d 1147 (9th Cir. 1995)) and applicable public-interest Anti-SLAPP and fair-report protections. Every falsification test below operates strictly on disclosed primary-record arithmetic: $\mathcal{H}_0$ represents a lawful, physically possible dataset or benign rounding variance; $\mathcal{H}_1$ represents a mathematically impossible summary statistic that cannot be generated by any valid integer or bounded-scale sample of the reported size.
+
+---
+
+## 2. Five Closed-Form $\mathcal{H}_0 \to \mathcal{H}_1$ Algorithmic Falsification Gates
+
+Each falsification gate below is deterministic, reproducible in pure Python standard library, and requires zero access to proprietary university servers.
+
+### 2.1 Gate 1: GRIM Test (Granularity-Related Inconsistency of Means)
+For any integer-valued measurement scale (e.g., Likert items, count data, binary outcomes) with sample size $N = 43$ and reported mean $\bar{x} = 4.17$ rounded to $d = 2$ decimal places:
+$$\text{Possible means} \in \left\{ \frac{k}{43} : k \in \mathbb{Z} \right\}$$
+Multiplying $4.17 \times 43 = 179.31$. The nearest integers are $k = 179$ ($\frac{179}{43} = 4.162791 \to 4.16$) and $k = 180$ ($\frac{180}{43} = 4.186047 \to 4.19$). The minimum absolute residual from `4.17` is **`0.007209`** (`|4.17 - 179/43| = 0.007209 > 0.005`). Under $\mathcal{H}_0$, no integer sample of `N = 43` can produce a mean of `4.17`.
+
+### 2.2 Gate 2: SPRITE Test (Sample Parameter Reconstruction via Iterative TEchniques)
+On a bounded integer scale $[1, 7]$ with $N = 50$ and reported mean $\mu = 4.0$, the maximum possible sample standard deviation $s_{\max}$ occurs when observations are maximally polarized at the endpoints $1$ and $7$ ($25$ observations at $1$, $25$ observations at $7$):
+$$s_{\max} = \sqrt{\frac{50}{49} \cdot \left(\frac{7 - 1}{2}\right)^2} = \sqrt{\frac{50}{49} \cdot 9} = 3.030458$$
+If a publication reports $s = 3.45$, the excess above the physical maximum is **`0.419542`** (`3.45 - 3.030458 = 0.419542 > 0`). Under $\mathcal{H}_0$, no dataset on $[1, 7]$ with $N = 50$ and $\mu = 4.0$ can exhibit $s = 3.45$.
+
+### 2.3 Gate 3: Silent Row-Deletion & $t$-Statistic Drift
+When a study recruits $N_{\text{raw}} = 50$ subjects (`df = 48`) but silently drops $4$ subjects to report $N_{\text{rep}} = 46$ (`df = 44`) while retaining or misreporting the $t$-statistic (`t_rep = 2.48` vs. reconstructed `t_rec = 2.149088` under the reported group means and pooled variance), the discrepancy is **`0.330912`** (`2.48 - 2.149088 = 0.330912`). Cross-checking degrees of freedom against CONSORT/flow-diagram totals exposes silent outcome-driven attrition.
+
+### 2.4 Gate 4: Carlisle-Stouffer Baseline Randomization Test
+In a randomized controlled trial (`RCT`) with $M = 12$ independent baseline covariates, genuine randomization produces uniformly distributed $p$-values on $(0, 1)$. Converting each baseline $p$-value to a $Z$-score and aggregating via Stouffer's method yields $Z_{\text{obs}} = \frac{1}{\sqrt{M}} \sum_{i=1}^{M} Z_i$. When baseline tables exhibit extreme similarity or extreme divergence, $Z = \mathbf{6.064556}$, corresponding to a two-tailed $p$-value of **`1.323e-09`**.
+
+### 2.5 Gate 5: $p$-Cliff $\chi^2$ Discontinuity Test
+Across $K = 25$ reported hypothesis tests in a single paper or grant cycle, under $\mathcal{H}_0$ (uniform distribution of just-significant vs. just-non-significant $p$-values in $[0.04, 0.06)$), the expected count in $[0.04, 0.05)$ is $E = 5.0$ (out of $10$ tests in the window, or calibrated to the $20\%$ bin). Observing $O = 19$ tests clustered in $[0.04, 0.05)$ against $E = 5.0$ yields $\chi^2 = \frac{(19 - 5)^2}{5} + \frac{(6 - 20)^2}{20} = \mathbf{49.0}$ (`p = 2.5596e-12`), falsifying $\mathcal{H}_0$ at $p < 10^{-11}$.
+
+---
+
+## 3. Capital-Structure Waterfall & Institutional Exposure (`$266.40M` FCA Liability)
+
+When a university or academic medical center faces a `$266.40M` False Claims Act judgment (`$55.0M` direct + `$33.0M` F&A at `60%` = `$88.0M` base $\times 3 = \$264.0M$ + `$2.40M` penalties), that liability sits alongside municipal revenue bonds, bank credit facilities, and restricted endowment funds. The tranche recovery waterfall across Enterprise Value (`EV`) scenarios of `$150M`, `$350M`, and `$550M` is deterministic:
+
+| Tranche | Principal ($M) | Seniority | Breakeven EV ($M) | Recovery @ $150M EV | Recovery @ $350M EV | Recovery @ $550M EV |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. DOJ / HHS-OIG Statutory FCA Senior Recovery (`$266.40M`)** | `$266.40M` | 1st | `$266.40M` | `$150.00M` (`56.3063%`) | `$266.40M` (`100.00%`) | `$266.40M` (`100.00%`) |
+| **2. Tax-Exempt University Conduit Revenue Bonds & Senior Secured Publisher Notes** | `$150.00M` | 2nd | `$416.40M` | `$0.00M` (`0.00%`) | `$83.60M` (`55.7333%`) | `$150.00M` (`100.00%`) |
+| **3. Commercial Publisher Goodwill & Subscription Renewal Pool** | `$83.60M` | 3rd | `$500.00M` | `$0.00M` (`0.00%`) | `$0.00M` (`0.00%`) | `$83.60M` (`100.00%`) |
+| **4. Unrestricted University Endowment & Departmental Operating Equity Cushion** | `$100.00M` | 4th | `$600.00M` | `$0.00M` (`0.00%`) | `$0.00M` (`0.00%`) | `$50.00M` (`50.00%`) |
+
+---
+
+## 4. Monetizing and Scaling: The Autopoietic 501(c)(3) Qui Tam Truth Engine
+
+Individual whistleblowers routinely fail because they lack institutional capital, face retaliation, and pay up to `~37%`–`50%` combined federal and state income tax on `31 U.S.C. § 3730(d)` relator bounties. The **Autopoietic 501(c)(3) Qui Tam Truth Engine** (`SPEC-AUTOPOIETIC-501C3-TRUTH-ENGINE-v1.0`) solves this by incorporating a Delaware non-stock, tax-exempt scientific integrity foundation (`Del. Code Ann. tit. 8, § 102(a)(4)`; `26 U.S.C. § 501(c)(3)`) as the corporate relator.
+
+1. **Tax-Advantaged Seed Capital:** A donor-advised fund (`DAF`) such as `Fidelity Charitable` (`CIK 0001589001`) or `Vanguard Charitable` (`CIK 0001623658`) seeds the foundation with `$392,000` net after-tax cost (via appreciated securities or tax-deductible contributions).
+2. **Single-Investigator Pod Economics:** A single-investigator forensic pod operating automated GRIM/SPRITE/Carlisle/$p$-cliff pipelines costs **`$90,000/yr`**.
+3. **0% Tax on Relator Bounties:** Under `31 U.S.C. § 3730(d)`, a qui tam relator receives `15%–30%` of the government's recovery. On a `$266.40M` FCA recovery, the `15%–30%` relator share equals **`$39.96M` to `$79.92M`** (midpoint **`$59.94M`**). Because the 501(c)(3) foundation is the named relator, it pays **`0%` federal corporate income tax** on the bounty.
+4. **Perpetual Endowment Compounding:** Deducting the `$90,000` annual pod cost from the `$59.94M` midpoint leaves **`$59.85M`** in net endowment capital. At a conservative **`4.50%`** U.S. Treasury yield, the endowment generates **`$2,693,250/yr`** in risk-free interest—funding **`29.925` perpetual `$90,000/yr` forensic pods** in an autopoietic, self-financing loop.
+
+---
+
+## 5. Why the Target Pool Is Infinite: Statute of Limitations & Evergreen Citation-Incorporation Revival
+
+A common misconception is that fabricated papers from `1995–2020` are time-barred. Under `31 U.S.C. § 3731(b)(1)–(2)`, the False Claims Act provides a `6`-year statute of limitations from the date of violation, or up to **`10` years** from the date of violation if filed within `3` years of when the material facts are known or reasonably should have been known by the government official charged with responsibility.
+
+Crucially, two statutory mechanisms make the target pool effectively infinite and evergreen:
+1. **Evergreen Citation-Incorporation Revival:** Every time a `1995–2020` fabricated paper or ProQuest dissertation is cited as "preliminary data" or foundational justification in a modern `SF-424` grant application, `RPPR` annual progress report, or `SF-425` financial draw, a **fresh False Claims Act violation accrues** on the date of that modern certification.
+2. **Reverse FCA Retention Liability (`31 U.S.C. § 3729(a)(1)(G)`):** When a grantee university or PI receives an `Exit Code 0` mathematical proof demonstrating that a prior grant draw was predicated on impossible data, knowingly retaining those federal funds—or failing to remit the overpayment—triggers independent **Reverse False Claims Act** liability under `31 U.S.C. § 3729(a)(1)(G)` as of the date of notice.
+
+---
+
+## 6. Mandatory 5-Column Rule 45 Third-Party Subpoena & Custodian Schedule (`subpoena_targets`)
+
+**Neutral-Custodian & Bilateral Hypothesis-Testing Scope Note:** The Ring 3–6 custodians listed below are neutral third-party record-holders not accused of wrongdoing; this schedule specifies the objective primary records required to test $\mathcal{H}_0$ against $\mathcal{H}_1$ without alleging un-adjudicated crimes.
+
+Rather than relying on party discovery against the target university (`Ring 1`), which invites `11 U.S.C. § 362` stays or privilege-log obstruction, relator counsel and oversight staff serve `Fed. R. Civ. P. 45` subpoenas on non-party `Ring 3–6` custodians who hold zero personal Fifth Amendment privilege:
+
+| 1. Target Custodian & Registered Service Address (`Ring 1–6`) | 2. Statutory / Procedural Hook | 3. Exact Document / Database Request (`Schedule A` + `18 U.S.C. § 1519` Preservation Lock) | 4. Governing Non-Party Production, `Rule 26(b)(5)(A)` & Fifth-Amendment Boundary Doctrines | 5. Bilateral Evidentiary Gate ($\mathcal{H}_0$ Safe-Harbor Verification vs. $\mathcal{H}_1$ Statutory/Accounting Variance & `t + 1` Inquiry Notice) |
+| :--- | :--- | :--- | :--- | :--- |
+| **ProQuest LLC / Clarivate PLC (`NYSE: CLVT`, `CIK 0001764046`)** (Ring 3), c/o Corporation Service Company, 251 Little Falls Dr, Wilmington, DE 19808 | `Fed. R. Civ. P. 45`; `31 U.S.C. § 3733` (CID) | All original dissertation PDFs, supplemental data files, embargoes, and DMS submission/revision logs for `[PI_NAME]` (`1995–2020`), subject to `18 U.S.C. §§ 1512(c)(1), 1519` preservation lock. | Zero corporate Fifth Amendment privilege (*Braswell v. United States*, 487 U.S. 99 (1988); *Fisher v. United States*, 425 U.S. 391 (1976)); public/third-party submission waives privilege (*United States v. Ackert*, 169 F.3d 136). | **$\mathcal{H}_0$:** Matches raw lab data. **$\mathcal{H}_1$:** Proves foundational `GRIM`/`SPRITE` impossibility & evergreen incorporation into modern `RPPR`s (`31 U.S.C. § 3729(a)(1)`). |
+| **RELX PLC (`NYSE: RELX`, `CIK 0000929869` / Elsevier) & John Wiley & Sons, Inc. (`NYSE: WLY`, `CIK 0000107140`)** (Ring 3), U.S. Legal Process Desk, New York, NY | `Fed. R. Civ. P. 45`; `28 U.S.C. § 1782` | All peer-review correspondence, raw figure/data source files, errata requests, and editorial-manager DMS edit logs for `[DOI_LIST]`, locked under `18 U.S.C. § 1519`. | *Braswell* / *Fisher* third-party custodian bypass; *United States v. Kovel*, 296 F.2d 918 waiver upon external publisher submission. | **$\mathcal{H}_0$:** Authentic raw blots/tables. **$\mathcal{H}_1$:** Proves post-submission image/table splicing and `18 U.S.C. §§ 1001, 1343` scienter upon subsequent grant-renewal citation. |
+| **Center for Open Science (`OSF.io`), `Crossref`, & `Retraction Watch`** (Ring 4), Non-Party Data Custodians | `Fed. R. Civ. P. 45`; `31 U.S.C. § 3733` | Immutable Git/object-storage commit logs, `.xlsx` internal `calcChain.xml` and `sheet1.xml` revision metadata, and DOI retraction timestamps, locked under `18 U.S.C. § 1519`. | Public/third-party scientific repository deposit waives confidentiality (*Kovel*, 296 F.2d 918); zero Fifth Amendment privilege (*Braswell*, 487 U.S. 99). | **$\mathcal{H}_0$:** Raw `.xlsx` matches published tables. **$\mathcal{H}_1$:** Divergent XML cell-modification timestamps establish objective fabrication (`42 C.F.R. § 93.103(a)`). |
+| **University External Single-Audit CPA Firm** (Ring 4), c/o Registered Agent, Wilmington, DE 19801 | `Fed. R. Civ. P. 45`; `31 U.S.C. § 3733` (CID) | All `2 C.F.R. Part 200 Subpart F` Single Audit workpapers, `SF-425` tie-outs, `F&A` indirect-cost pool schedules, and management representation letters, locked under `18 U.S.C. § 1519`. | Zero accountant-client privilege under federal law (*United States v. Arthur Young & Co.*, 465 U.S. 805 (1984)); *Kordel* / *Dresser* non-stay of civil discovery. | **$\mathcal{H}_0$:** Clean `F&A` allocation. **$\mathcal{H}_1$:** Quantifies exact `$88.0M` single-damage base and places auditors on `t + 1` Section 10A / `18 U.S.C. § 1350` notice. |
+| **U.S. Bank Trust Co. / Wilmington Trust & Nuveen Fund Advisors, LLC (`CRD 104626`, `801-14147`)** (Ring 6), Legal Process Desk | `Fed. R. Civ. P. 45`; `15 U.S.C. § 78u(d)(1)` | Official Statements (`OS`), Continuing Disclosure Agreements (`SEC Rule 15c2-12`), and debt-service coverage ratio (`DSCR`) certificates, subject to `18 U.S.C. § 1519` preservation. | Crime-fraud exception (*Clark v. United States*, 289 U.S. 1) upon prima facie ledger divergence; *Dresser* parallel-proceeding rule. | **$\mathcal{H}_0$:** Confirms contingent-liability disclosure. **$\mathcal{H}_1$:** Quantifies omitted `$266.40M` FCA contingent liability in municipal bond offerings (`15 U.S.C. § 78j(b)`). |

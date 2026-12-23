@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:tarkov_dma_counterintelligence.json",
+  "title": "SPEC-TARKOV-DMA-COUNTERINTELLIGENCE-FUNNEL-v1.0",
+  "description": "Forensic schema for the Battlestate Games / OOO AbsolutSoft off-Steam telemetry funnel, un-culled client-RAM radar ratchet, PCIe DMA hardware implantation, and 3-silo DCSA counterintelligence blind seam.",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "jurisdiction_context",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "const": "SPEC-TARKOV-DMA-COUNTERINTELLIGENCE-FUNNEL-v1.0"
+    },
+    "jurisdiction_context": {
+      "type": "string",
+      "const": "US/UK/EU/RU"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_target_and_operating_shells",
+        "ring_2_payment_clearing_and_merchant_of_record",
+        "ring_3_cloud_cdn_and_endpoint_anti_cheat_infrastructure",
+        "ring_4_corporate_accounting_and_audit_agents",
+        "ring_5_dma_silicon_fpga_and_firmware_supply_chain",
+        "ring_6_us_national_security_clearance_and_sanctions_gatekeepers"
+      ],
+      "properties": {
+        "ring_1_primary_target_and_operating_shells": {
+          "type": "array",
+          "items": { "type": "object" },
+          "minItems": 3
+        },
+        "ring_2_payment_clearing_and_merchant_of_record": {
+          "type": "array",
+          "items": { "type": "object" },
+          "minItems": 1
+        },
+        "ring_3_cloud_cdn_and_endpoint_anti_cheat_infrastructure": {
+          "type": "array",
+          "items": { "type": "object" },
+          "minItems": 3
+        },
+        "ring_4_corporate_accounting_and_audit_agents": {
+          "type": "array",
+          "items": { "type": "object" },
+          "minItems": 1
+        },
+        "ring_5_dma_silicon_fpga_and_firmware_supply_chain": {
+          "type": "array",
+          "items": { "type": "object" },
+          "minItems": 2
+        },
+        "ring_6_us_national_security_clearance_and_sanctions_gatekeepers": {
+          "type": "array",
+          "items": { "type": "object" },
+          "minItems": 1
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "capital_waterfall_constants",
+        "radar_ratchet_game_theory_constants",
+        "pcie_dma_hardware_constants",
+        "three_silo_ci_blind_seam_constants",
+        "eq6_defector_filter_constants"
+      ],
+      "properties": {
+        "capital_waterfall_constants": {
+          "type": "object",
+          "properties": {
+            "cumulative_gross_player_receipts_usd": { "type": "number", "const": 420000000.0 },
+            "xsolla_mor_and_payment_rail_fee_rate": { "type": "number", "const": 0.085 },
+            "xsolla_mor_fee_capture_usd": { "type": "number", "const": 35700000.0 },
+            "uk_shell_net_booked_turnover_usd": { "type": "number", "const": 384300000.0 },
+            "uk_operating_and_cdn_retention_rate": { "type": "number", "const": 0.18 },
+            "uk_operating_and_cdn_retention_usd": { "type": "number", "const": 69174000.0 },
+            "st_petersburg_rd_and_licensing_sweep_rate": { "type": "number", "const": 0.82 },
+            "st_petersburg_rd_and_licensing_sweep_usd": { "type": "number", "const": 315126000.0 },
+            "dma_hardware_and_firmware_shadow_market_usd": { "type": "number", "const": 68500000.0 },
+            "total_ecosystem_capital_volume_usd": { "type": "number", "const": 488500000.0 },
+            "cleared_personnel_lifetime_cleanup_liability_usd": { "type": "number", "const": 312000000.0 }
+          }
+        },
+        "radar_ratchet_game_theory_constants": {
+          "type": "object",
+          "properties": {
+            "standard_account_price_usd": { "type": "number", "const": 50.0 },
+            "unheard_edition_price_usd": { "type": "number", "const": 250.0 },
+            "weighted_rebuy_account_price_usd": { "type": "number", "const": 82.0 },
+            "dma_hardware_bundle_cost_usd": { "type": "number", "const": 280.0 },
+            "custom_1to1_firmware_cost_usd": { "type": "number", "const": 120.0 },
+            "monthly_radar_subscription_usd": { "type": "number", "const": 65.0 },
+            "total_upfront_dma_entry_cost_usd": { "type": "number", "const": 400.0 },
+            "honest_expected_utility_per_raid": { "type": "number", "const": -90.4 },
+            "dma_expected_utility_per_raid_gross": { "type": "number", "const": 23.2 },
+            "utility_inversion_spread_per_raid": { "type": "number", "const": 113.6 },
+            "optimal_publisher_ban_wave_interval_days": { "type": "number", "const": 75.0 },
+            "publisher_annualized_rebuy_revenue_musd": { "type": "number", "const": 29.52 }
+          }
+        },
+        "pcie_dma_hardware_constants": {
+          "type": "object",
+          "properties": {
+            "pcie_gen2_x1_raw_line_rate_mbps": { "type": "number", "const": 500.0 },
+            "ft601_usb3_fifo_practical_throughput_mbps": { "type": "number", "const": 340.0 },
+            "tlp_max_payload_bytes": { "type": "integer", "const": 128 },
+            "tlp_header_overhead_bytes": { "type": "integer", "const": 24 },
+            "effective_physical_ram_read_mbps": { "type": "number", "const": 286.32 },
+            "unity_lobby_state_footprint_mb": { "type": "number", "const": 48.0 },
+            "lobby_state_sweep_latency_ms": { "type": "number", "const": 167.65 },
+            "radar_frame_refresh_hz": { "type": "number", "const": 5.96 },
+            "full_32gb_host_ram_credential_sweep_sec": { "type": "number", "const": 114.45 }
+          }
+        },
+        "three_silo_ci_blind_seam_constants": {
+          "type": "object",
+          "properties": {
+            "p_detect_silo_1_dcsa_financial_sf86": { "type": "number", "const": 0.02 },
+            "p_detect_silo_2_dod_cndsp_gfe_sensors": { "type": "number", "const": 0.0 },
+            "p_detect_silo_3_ci_polygraph_self_report": { "type": "number", "const": 0.03 },
+            "combined_3_silo_detection_probability": { "type": "number", "const": 0.0494 },
+            "undetected_implant_survival_probability": { "type": "number", "const": 0.9506 },
+            "home_lan_adjacent_pivot_probability": { "type": "number", "const": 0.78 },
+            "composite_ci_compromise_yield": { "type": "number", "const": 0.7415 }
+          }
+        },
+        "eq6_defector_filter_constants": {
+          "type": "object",
+          "properties": {
+            "base_rate_rule_breaker_p0": { "type": "number", "const": 0.04 },
+            "p_dma_adopt_given_rule_breaker": { "type": "number", "const": 0.65 },
+            "p_dma_adopt_given_compliant": { "type": "number", "const": 0.015 },
+            "bayesian_likelihood_ratio_defector": { "type": "number", "const": 43.33 },
+            "posterior_defector_probability_given_dma": { "type": "number", "const": 0.6436 },
+            "sf86_1001_felony_max_years": { "type": "integer", "const": 5 },
+            "spoliation_1519_1512c1_felony_max_years": { "type": "integer", "const": 20 },
+            "combined_statutory_kompromat_ceiling_years": { "type": "integer", "const": 25 }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "custodian_and_join_keys",
+          "statutory_procedural_hook",
+          "schedule_a_substrate_request",
+          "governing_non_party_doctrines",
+          "bilateral_evidentiary_gate"
+        ],
+        "properties": {
+          "custodian_and_join_keys": { "type": "string" },
+          "statutory_procedural_hook": { "type": "string" },
+          "schedule_a_substrate_request": { "type": "string" },
+          "governing_non_party_doctrines": { "type": "string" },
+          "bilateral_evidentiary_gate": { "type": "string" }
+        }
+      }
+    }
+  }
+}

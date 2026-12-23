@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:philosopher_chs_nispom_sead4_trilemma_schema_v1.0.json",
+  "title": "Philosopher CHS / NISPOM / SEAD-4 Clearance Trilemma (SPEC-PHILOSOPHER-CHS-NISPOM-SEAD4-CLEARANCE-TRILEMMA-v1.0)",
+  "type": "object",
+  "required": ["canonical_specification", "boolean_trilemma", "temporal_events", "quantitative_constants", "tranche_stack", "subpoena_targets"],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-PHILOSOPHER-CHS-NISPOM-SEAD4-CLEARANCE-TRILEMMA-v1.0"
+    },
+    "boolean_trilemma": {
+      "type": "object",
+      "required": ["states_evaluated", "valid_states", "v_class_f", "s_chs", "pillars_p1_to_p7"],
+      "properties": {
+        "states_evaluated": { "type": "integer", "const": 8 },
+        "valid_states": { "type": "integer", "const": 0 },
+        "v_class_f": { "type": "number", "const": 0.49999999 },
+        "s_chs": { "type": "integer", "const": 1 },
+        "pillars_p1_to_p7": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": { "type": "integer", "enum": [0, 1] }
+        }
+      }
+    },
+    "temporal_events": {
+      "type": "object",
+      "required": ["chs_window_open", "chs_window_close", "events"],
+      "properties": {
+        "chs_window_open": { "type": "string", "format": "date", "const": "2021-05-01" },
+        "chs_window_close": { "type": "string", "format": "date", "const": "2022-11-30" },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["event_id", "iso_date"],
+            "properties": {
+              "event_id": { "type": "string" },
+              "iso_date": { "type": "string", "format": "date" }
+            }
+          }
+        },
+        "meta_exit_deltas_days": {
+          "type": "object",
+          "properties": {
+            "notice": { "type": "integer", "const": 4 },
+            "press": { "type": "integer", "const": 6 },
+            "form_8k": { "type": "integer", "const": 9 },
+            "nso_entity_list_to_kurz_hire": { "type": "integer", "const": 57 }
+          }
+        }
+      }
+    },
+    "quantitative_constants": {
+      "type": "object",
+      "required": ["nz_presence_discount_pct", "bridgetown_combined_usd_m", "epstein_valar_moic", "irs_7623b_mid_award_usd_m", "fca_relator_mid_award_usd_m", "total_statutory_exposure_usd_m"],
+      "properties": {
+        "nz_presence_discount_pct": { "type": "number", "const": 99.1111 },
+        "bridgetown_combined_usd_m": { "type": "number", "const": 894.0 },
+        "epstein_valar_moic": { "type": "number", "const": 4.25 },
+        "irs_7623b_mid_award_usd_m": { "type": "number", "const": 1406.25 },
+        "fca_relator_mid_award_usd_m": { "type": "number", "const": 1687.5 },
+        "total_statutory_exposure_usd_m": { "type": "number", "const": 13750.0 }
+      }
+    },
+    "tranche_stack": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche", "principal_usd_m", "seniority", "breakeven_ev_usd_m"],
+        "properties": {
+          "tranche": { "type": "string" },
+          "principal_usd_m": { "type": "number", "minimum": 0 },
+          "coupon_or_rate": { "type": "string" },
+          "seniority": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "breakeven_ev_usd_m": { "type": "number" }
+        }
+      }
+    },
+    "tranche_recovery_test_vectors": {
+      "type": "object",
+      "properties": {
+        "ev_1500m": { "$ref": "#/$defs/recoveryVector" },
+        "ev_5500m": { "$ref": "#/$defs/recoveryVector" },
+        "ev_14250m": { "$ref": "#/$defs/recoveryVector" }
+      }
+    },
+    "p7a_enhanced_games_preemption": {
+      "type": "object",
+      "required": ["substates_evaluated", "valid_h0_escapes", "p7a_active", "cik", "prospectus_accession", "annual_stipends_usd_m", "prize_pool_usd_m", "despac_valuation_usd_m", "fda_ind_disease_auth"],
+      "properties": {
+        "substates_evaluated": { "type": "integer", "const": 4 },
+        "valid_h0_escapes": { "type": "integer", "const": 0 },
+        "p7a_active": { "type": "integer", "const": 1 },
+        "cik": { "type": "string", "const": "0001956439" },
+        "prospectus_accession": { "type": "string", "const": "0001193125-26-383613" },
+        "form_425_accession": { "type": "string", "const": "0001628280-26-029011" },
+        "form_425_filing_rule": { "type": "string", "const": "Securities Act Rule 425 (17 C.F.R. 230.425) / Exchange Act Rule 14a-12 (17 C.F.R. 240.14a-12); Vanity Fair profile reposted by Enhanced's directors/officers and filed by A Paradise Acquisition Corp." },
+        "rational_vaccines_seed_usd_m": { "type": "number", "const": 7.0 },
+        "offshore_irb_recidivism_years": { "type": "integer", "const": 10 },
+        "mitigation_isolated_foreclosed": { "type": "integer", "const": 1 },
+        "guideline_b_host_state_leverage": { "type": "integer", "const": 1 },
+        "uae_arrests_disclosed": { "type": "integer", "const": 100 },
+        "annual_stipends_usd_m": { "type": "number", "const": 7.5 },
+        "prize_pool_usd_m": { "type": "number", "const": 16.0 },
+        "despac_valuation_usd_m": { "type": "number", "const": 1200.0 },
+        "fda_ind_disease_auth": { "type": "integer", "const": 0 }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["custodian_id", "ring_and_entity", "statutory_hook", "schedule_a_substrate", "privilege_and_fifth_amendment_doctrine", "bilateral_evidentiary_gate"],
+        "properties": {
+          "custodian_id": { "type": "string" },
+          "ring_and_entity": { "type": "string" },
+          "statutory_hook": { "type": "string" },
+          "schedule_a_substrate": { "type": "string" },
+          "privilege_and_fifth_amendment_doctrine": { "type": "string" },
+          "bilateral_evidentiary_gate": { "type": "string" }
+        }
+      },
+      "default": [
+        {
+          "custodian_id": "CUST-1-DCSA-WILMINGTON-TRUST",
+          "ring_and_entity": "Wilmington Trust NA (FDIC Cert #10495) / CSC (251 Little Falls Dr, Wilmington, DE 19808) for Palantir CIK 0001321655 CAGE 479F7; parallel DCSA FOIA/CID",
+          "statutory_hook": "Fed. R. Civ. P. 45 & 34(b)(2)(E); 31 U.S.C. 3733; 5 U.S.C. 552; 15 U.S.C. 78u(d)(1)",
+          "schedule_a_substrate": "Window [2018-01-01..2026-02-28]: DD Form 441, SF-328, 117.7(c)(2) Table 1 KMP lists/Exclusion Resolutions; SEAD-4 Appendix B / 50 U.S.C. 3343(c)(2) waivers in DISS; SEAD-3 Bisslinger/Putin contact reports; Class F Voting Trust exercise logs; Purview UnifiedAuditLog; FRE 902(13)-(14) SHA-256 manifests under 18 U.S.C. 1519",
+          "privilege_and_fifth_amendment_doctrine": "Braswell 487 U.S. 99; Fisher 425 U.S. 391; Kovel 296 F.2d 918; Ackert 169 F.3d 136; Rule 26(b)(5)(A) metadata privilege log; Kordel 397 U.S. 1",
+          "bilateral_evidentiary_gate": "H0: Appendix B waiver + timely 2018 SEAD-3 report exists (Delta = 0). H1: no waiver/SEAD-3 report, or Table 1 Exclusion Resolution contradicts Form 10-K 49.999999% Class F control (Delta > 0) -> 18 U.S.C. 1001, 1350; 31 U.S.C. 3729; 15 U.S.C. 78j(b); Section 10A t+1 notice for E&Y PCAOB #42"
+        },
+        {
+          "custodian_id": "CUST-2-META-WHATSAPP-BOLDEND-NSO",
+          "ring_and_entity": "Meta Platforms, Inc. (CIK 0001326801) via CSC; The Founders Fund, LLC (CRD #155462) / Thiel Capital LLC",
+          "statutory_hook": "8 Del. C. 220; Fed. R. Civ. P. 45 & 34(b)(2)(E) (cross-ref. 4:19-cv-07123-PJH N.D. Cal.); 15 U.S.C. 78u(d)(1)",
+          "schedule_a_substrate": "Window [2019-10-01..2022-06-30]: Meta D&O questionnaires, Audit/Governance Committee minutes, GC correspondence 2022-02-01..2022-02-10 (8-K 0001326801-22-000030); WhatsApp/NSO board briefings; Founders Fund Boldend IC memos, Raytheon deck, ISO 20022/Fedwire wire logs; Thiel Capital Kurz/Dream Security logs",
+          "privilege_and_fifth_amendment_doctrine": "Garner 430 F.2d 1093; 8 Del. C. 102(b)(7)/220 fiduciary exception; Kovel/Ackert waiver (Raytheon pitch materials); Braswell/Fisher; Rule 26(b)(5)(A) metadata log",
+          "bilateral_evidentiary_gate": "H0: pre-2022-02-01 Board disclosure of Boldend seed and Kurz/Hulio venture with information wall (Delta = 0). H1: zero pre-exposure disclosure + 4-day resignation delta 2022-02-01->2022-02-05 (Delta > 0) -> 8 Del. C. 102(b)(7) duty of loyalty (Guth v. Loft; Brophy); SEAD-4 Guidelines E & M"
+        },
+        {
+          "custodian_id": "CUST-3-CITCO-SSNC-VALAR-BRIDGETOWN",
+          "ring_and_entity": "Citco Fund Services / SS&C Technologies (CIK 0001402436) for Valar Ventures Management LLC (CRD #162251) and Bridgetown Holdings Ltd (CIK 0001815086) / Bridgetown 2 Holdings Ltd (CIK 0001831236)",
+          "statutory_hook": "Fed. R. Civ. P. 45 & 34(b)(2)(E); 31 U.S.C. 5318(g); 15 U.S.C. 78u(d)(1)",
+          "schedule_a_substrate": "Window [2014-09-01..2026-02-28]: Advent Geneva/Citco LP capital ledgers, AML/KYC files, SWIFT MT103/Fedwire IMAD/OMAD traces for Southern Trust/Estate of Jeffrey E. Epstein ($40.0M-> $170.0M); Bridgetown 1 & 2 co-sponsor ledgers and SF-328 foreign-interest schedules; native .xlsx/.sql exports with SHA-256 certification",
+          "privilege_and_fifth_amendment_doctrine": "Kovel 296 F.2d 918; Ackert 169 F.3d 136; Braswell 487 U.S. 99; Fisher 425 U.S. 391 (third-party administrator ledgers)",
+          "bilateral_evidentiary_gate": "H0: Epstein Valar LP interest and $894.0M Bridgetown co-sponsorships timely disclosed on SF-86/SF-328/SEAD-3 (Delta = 0). H1: Citco/SS&C ledger vs. DCSA filing divergence (Delta > 0) -> SEAD-4 Guideline B 7(a),(f); Guideline E 16(a); 32 C.F.R. 117.11 FOCI; 18 U.S.C. 1001"
+        },
+        {
+          "custodian_id": "CUST-4-PACIFIC-PREMIER-TRUST-PENSCO-FOUNDATION",
+          "ring_and_entity": "Pacific Premier Bancorp / Pacific Premier Trust f/k/a Pensco Trust Company (CIK 0001028918); external administrators of The Thiel Foundation (EIN 20-3846597)",
+          "statutory_hook": "Fed. R. Civ. P. 45 & 34(b)(2)(E); 26 U.S.C. 7602, 7623(b); 31 U.S.C. 3733",
+          "schedule_a_substrate": "Window [1999-01-01..2026-02-28]: Form 5498/1099-R, 96 Pensco sub-account ledgers ($1,664 1999 basis at $0.001/share), FMV appraisal workpapers (calcChain.xml intact); Thiel Foundation Form 990-PF Schedule I grant files and Breakout Labs conversion entries (GL_JE_LINES, POSTING_AUDIT_LOG); Enhanced Games seed wires and 21 U.S.C. 812/333(e) compliance files",
+          "privilege_and_fifth_amendment_doctrine": "26 U.S.C. 7525(b); Textron 577 F.3d 21 (1st Cir. 2009); Braswell; Fisher; conditional crime-fraud threshold (Clark 289 U.S. 1; In re Grand Jury Subpoena 745 F.3d 681)",
+          "bilateral_evidentiary_gate": "H0: arm's-length valuations, zero 4975(c)(1)(D)-(E) self-dealing, zero 4941 conversions, active FDA IND for Enhanced Games (Delta = 0). H1: below-FMV founder-share purchases, 4941 equity conversions, or missing FDA IND (Delta > 0) -> 26 U.S.C. 408(e)(2), 4941, 4975, 6501(c)(1) ($6,250.0M pool); 21 U.S.C. 333(e); SEAD-4 Guideline H 25(c) & Appendix B (50 U.S.C. 3343(b))"
+        },
+        {
+          "custodian_id": "CUST-5-ENHANCED-GROUP-APEIRON-LIVE-ENHANCED",
+          "ring_and_entity": "Ring 1 / Ring 4: Enhanced Group Inc. (NASDAQ: ENHA, f/k/a A Paradise Acquisition Corp., CIK 0001956439, File No. 001-42769), Enhanced Holdings LP (CIK 0002132854), Enhanced US LLC (SDNY Case No. 1:25-cv-07096-JMF), & Apeiron Investment Group Ltd. (CIK 0001845711 / Christian Angermayer CIK 0001845872) + third-party Live Enhanced telehealth & compounding pharmacy administrators",
+          "statutory_hook": "Fed. R. Civ. P. 45 & 34(b)(2)(E); 15 U.S.C. 78u(d)(1); 21 U.S.C. 333(e), 841, 846, 2401-2404; 31 U.S.C. 3733",
+          "schedule_a_substrate": "Window [2023-06-01..2026-09-30]: Rule 424(b)(3) Prospectus (333-298547, 0001193125-26-383613) IMP procurement invoices, IRB protocols, and clinician orders for hGH/Schedule III steroids; $625,000/mo stipend & $16.0M prize/record bonus wire logs (ISO 20022/SWIFT MT103); Abu Dhabi 12-week camp records; Live Enhanced telehealth & compounding-pharmacy partner SLAs; FDA 21 C.F.R. Part 312 IND filings; FRE 902(13)-(14) SHA-256 manifests under 18 U.S.C. 1519 preservation lock",
+          "privilege_and_fifth_amendment_doctrine": "Braswell 487 U.S. 99; Fisher 425 U.S. 391; Kovel 296 F.2d 918; Ackert 169 F.3d 136; Rule 26(b)(5)(A) metadata privilege log; Kordel 397 U.S. 1; conditional crime-fraud threshold (Clark 289 U.S. 1; In re Grand Jury Subpoena 745 F.3d 681)",
+          "bilateral_evidentiary_gate": "H0: valid FDA 21 U.S.C. 355 / Part 312 IND authorization for hGH & Schedule III dosing, zero cross-border promotion of SUA, and zero 21 U.S.C. 2401-2404 testing-pool inducement (Delta = 0). H1: missing FDA IND / 355 authorization with active IMP procurement or offshore Abu Dhabi dosing tied to U.S. stipends (Delta > 0) -> 21 U.S.C. 333(e)(1)&(3), 829(e), 841(a)(1), 846, 853, 2401-2404; 21 C.F.R. 1306.04(a); 18 U.S.C. 2, 371, 1001, 1350, 1519, 1956(a)(2)(A); SEAD-4 Guideline H & 50 U.S.C. 3343(b)"
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "recoveryVector": {
+      "type": "object",
+      "required": ["tier1_recovery_usd_m", "tier1_cents", "tier2_recovery_usd_m", "tier2_cents", "tier3_recovery_usd_m", "tier3_cents", "tier4_recovery_usd_m", "tier4_cents"],
+      "properties": {
+        "tier1_recovery_usd_m": { "type": "number" },
+        "tier1_cents": { "type": "number" },
+        "tier2_recovery_usd_m": { "type": "number" },
+        "tier2_cents": { "type": "number" },
+        "tier3_recovery_usd_m": { "type": "number" },
+        "tier3_cents": { "type": "number" },
+        "tier4_recovery_usd_m": { "type": "number" },
+        "tier4_cents": { "type": "number" }
+      }
+    }
+  }
+}

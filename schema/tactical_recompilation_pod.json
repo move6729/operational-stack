@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:tactical_recompilation_pod.json",
+  "title": "Tactical Point-of-Need Recompilation (TPoNR) Pods & OTA Monoculture Inversion Schema v1.0",
+  "description": "JSON Schema Draft 2020-12 encoding closed-form Nyquist-Shannon EW phase-lag survival, bulk-modulus logistics compression, Shannon genotype entropy, 4-paradigm throughput, environmental physics-moat allocation, $250.0M OTA razor-blade inversion, $4,850.0M waterfall tranches, catalyst calendar, and 5-column Rule 45 subpoena targets.",
+  "type": "object",
+  "required": [
+    "jurisdiction_context",
+    "cfaa_compliance_attestation",
+    "itar_ear_public_domain_attestation",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "governing_equations",
+    "waterfall_tranches",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "jurisdiction_context": {
+      "type": "string",
+      "const": "US"
+    },
+    "cfaa_compliance_attestation": {
+      "type": "string",
+      "description": "18 U.S.C. § 1030 compliance confirmation: public-record OSINT and statutory analysis only."
+    },
+    "itar_ear_public_domain_attestation": {
+      "type": "string",
+      "description": "22 C.F.R. § 120.34(a)(8) ITAR and 15 C.F.R. §§ 734.3(b)(3), 734.7, 734.8 EAR public-domain fundamental research attestation."
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_targets",
+        "ring_2_public_bdc_and_credit",
+        "ring_3_insurance_and_custodians",
+        "ring_4_auditors_and_admins",
+        "ring_5_foia_pensions_and_agencies",
+        "ring_6_trustees_and_dockets"
+      ],
+      "properties": {
+        "ring_1_primary_targets": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "ring_2_public_bdc_and_credit": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "ring_3_insurance_and_custodians": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "ring_4_auditors_and_admins": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "ring_5_foia_pensions_and_agencies": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "ring_6_trustees_and_dockets": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "tau_ew_days",
+        "survival_multiplier_t2_vs_conus",
+        "bulk_modulus_compression_x",
+        "shannon_entropy_m250_bits",
+        "monoculture_loss_cap_pct",
+        "tponr_loss_cap_pct",
+        "fr4_vs_fdm_speedup_ratio",
+        "tponr_daily_units_per_pod",
+        "tponr_yield_pct",
+        "ota_budget_usd_m",
+        "monoculture_units",
+        "tponr_units",
+        "output_multiplier",
+        "total_waterfall_stack_usd_m",
+        "tranche_1_principal_usd_m",
+        "tranche_2_principal_usd_m",
+        "tranche_3_principal_usd_m",
+        "tranche_4_principal_usd_m",
+        "stressed_ev_usd_m",
+        "stressed_ev_recoveries_usd_m",
+        "tranche_2_stressed_cents_on_dollar"
+      ],
+      "properties": {
+        "tau_ew_days": { "type": "number", "const": 7.0 },
+        "survival_multiplier_t2_vs_conus": { "type": "number", "const": 356315.42 },
+        "bulk_modulus_compression_x": { "type": "number", "const": 22.5 },
+        "shannon_entropy_m250_bits": { "type": "number", "const": 7.965784 },
+        "monoculture_loss_cap_pct": { "type": "number", "const": 100.0 },
+        "tponr_loss_cap_pct": { "type": "number", "const": 0.4 },
+        "fr4_vs_fdm_speedup_ratio": { "type": "number", "const": 428.57 },
+        "tponr_daily_units_per_pod": { "type": "number", "const": 240.0 },
+        "tponr_yield_pct": { "type": "number", "const": 99.5 },
+        "ota_budget_usd_m": { "type": "number", "const": 250.0 },
+        "monoculture_units": { "type": "integer", "const": 1000 },
+        "tponr_units": { "type": "integer", "const": 416666 },
+        "output_multiplier": { "type": "number", "const": 416.67 },
+        "total_waterfall_stack_usd_m": { "type": "number", "const": 4850.0 },
+        "tranche_1_principal_usd_m": { "type": "number", "const": 1500.0 },
+        "tranche_2_principal_usd_m": { "type": "number", "const": 1850.0 },
+        "tranche_3_principal_usd_m": { "type": "number", "const": 650.0 },
+        "tranche_4_principal_usd_m": { "type": "number", "const": 850.0 },
+        "stressed_ev_usd_m": { "type": "number", "const": 1940.0 },
+        "stressed_ev_recoveries_usd_m": {
+          "type": "array",
+          "prefixItems": [
+            { "type": "number", "const": 1500.0 },
+            { "type": "number", "const": 440.0 },
+            { "type": "number", "const": 0.0 },
+            { "type": "number", "const": 0.0 }
+          ],
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "tranche_2_stressed_cents_on_dollar": { "type": "number", "const": 23.78 }
+      }
+    },
+    "governing_equations": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["equation_id", "latex", "summary"],
+        "properties": {
+          "equation_id": { "type": "string" },
+          "latex": { "type": "string" },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "waterfall_tranches": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche", "seniority", "principal_usd_m", "collateral_or_box", "breakeven_ev_usd_m"],
+        "properties": {
+          "tranche": { "type": "string" },
+          "seniority": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "principal_usd_m": { "type": "number", "minimum": 0 },
+          "collateral_or_box": { "type": "string" },
+          "breakeven_ev_usd_m": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "statutory_hook",
+          "document_request",
+          "privilege_piercing_predicate",
+          "what_record_proves"
+        ],
+        "properties": {
+          "target_custodian": { "type": "string" },
+          "statutory_hook": { "type": "string" },
+          "document_request": { "type": "string" },
+          "privilege_piercing_predicate": { "type": "string" },
+          "what_record_proves": { "type": "string" }
+        }
+      }
+    }
+  }
+}

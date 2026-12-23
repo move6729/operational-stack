@@ -1,0 +1,313 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:lsj_building_a4_spoliation_beacon.json",
+  "title": "LSJ Building A4 Spoliation Beacon and STC Subledger Graph — Corpus Bundle Schema",
+  "description": "Schema for the 4-file bundle SPEC-LSJ-BUILDING-A4-SPOLIATION-BEACON-AND-STC-SUBLEDGER-GRAPH-v1.0: the Building A4 Room Q shred-bag spoliation beacon (FBI Evidence Item 1B104, Barcode E6516283, Lab No. 2021-00585-2), its literal information-theoretic and radiometric isomorphism to a high-albedo electronic-warfare emission, five legacy evasion anti-patterns with elevated KL divergence, the 47-node LSJ/GSJ/STC operational witness graph, the Southern Trust VIEDC tax-commingling bridge, and the $545,450,000.00 USVI-SDNY settlement waterfall.",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "locked_constants",
+    "settlement_waterfall",
+    "estate_schedule_aug_10_2019",
+    "spoliation_survival_model",
+    "information_theoretic_beacon_model",
+    "staff_witness_graph",
+    "statutory_penalty_matrix",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-LSJ-BUILDING-A4-SPOLIATION-BEACON-AND-STC-SUBLEDGER-GRAPH-v1.0"
+    },
+    "locked_constants": {
+      "type": "object",
+      "required": [
+        "total_institutional_settlement_waterfall_usd",
+        "aug_10_2019_estate_usvi_entity_and_cash_total_usd",
+        "aug_10_2019_estate_entity_subtotal_usd",
+        "aug_10_2019_estate_four_cash_lines_subtotal_usd",
+        "aug_10_2019_printed_total_cash_on_hand_usd",
+        "efta_parquet_total_rows",
+        "efta_1b104_shred_scan_pages",
+        "fbi_quantico_plastic_boards_count",
+        "post_arrest_to_raid_window_days",
+        "trestiza_cutoff_to_raid_silence_days",
+        "bipartite_staff_directory_total_nodes",
+        "trestiza_tatum_unique_combined_rows",
+        "petty_cash_normal_float_usd",
+        "petty_cash_storm_float_usd"
+      ],
+      "properties": {
+        "total_institutional_settlement_waterfall_usd": { "const": 545450000.00 },
+        "jpm_jane_doe_class_settlement_usd": { "const": 290000000.00 },
+        "usvi_estate_cico_settlement_usd": { "const": 105450000.00 },
+        "usvi_jpm_settlement_usd": { "const": 75000000.00 },
+        "db_jane_doe_class_settlement_usd": { "const": 75000000.00 },
+        "viedc_clawback_tax_benefits_floor_usd": { "const": 80000000.00 },
+        "aug_10_2019_estate_usvi_entity_and_cash_total_usd": { "const": 124140145.00 },
+        "aug_10_2019_estate_entity_subtotal_usd": { "const": 107920122.00 },
+        "aug_10_2019_estate_four_cash_lines_subtotal_usd": { "const": 16220023.00 },
+        "aug_10_2019_printed_total_cash_on_hand_usd": { "const": 9441394.00 },
+        "efta_parquet_total_rows": { "const": 1380932 },
+        "efta_1b104_shred_scan_pages": { "const": 109 },
+        "fbi_quantico_plastic_boards_count": { "const": 60 },
+        "post_arrest_to_raid_window_days": { "const": 37 },
+        "trestiza_cutoff_to_raid_silence_days": { "const": 34 },
+        "bipartite_staff_directory_total_nodes": { "const": 47 },
+        "management_and_office_tier_nodes": { "const": 9 },
+        "island_trades_and_marine_tier_nodes": { "const": 38 },
+        "trestiza_exact_parquet_rows": { "const": 722 },
+        "myla_tatum_exact_parquet_rows": { "const": 44 },
+        "trestiza_tatum_overlap_rows": { "const": 5 },
+        "trestiza_tatum_unique_combined_rows": { "const": 761 },
+        "petty_cash_normal_float_usd": { "const": 3000.00 },
+        "petty_cash_storm_float_usd": { "const": 5000.00 }
+      },
+      "additionalProperties": false
+    },
+    "settlement_waterfall": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche", "principal_usd", "docket"],
+        "properties": {
+          "tranche": { "type": "string" },
+          "principal_usd": { "type": "number", "exclusiveMinimum": 0 },
+          "docket": {
+            "type": "string",
+            "enum": [
+              "1:22-cv-10019-JSR (S.D.N.Y.)",
+              "ST-20-CV-14 (V.I. Super. Ct.)",
+              "1:22-cv-10904-JSR (S.D.N.Y.)",
+              "1:22-cv-10018-JSR (S.D.N.Y.)"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "estate_schedule_aug_10_2019": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["asset_line", "value_usd"],
+        "properties": {
+          "asset_line": { "type": "string" },
+          "value_usd": { "type": "number", "minimum": 0 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "spoliation_survival_model": {
+      "type": "object",
+      "required": ["equation_id", "single_rail_room_q_survival_prob", "dual_rail_5_node_survival_prob", "ew_beacon_log_posterior_nats", "ew_beacon_posterior_odds"],
+      "properties": {
+        "equation_id": { "const": "EQ1_MULTI_NODE_SPOLIATION_SURVIVAL" },
+        "single_rail_room_q_survival_prob": { "const": 0.2 },
+        "dual_rail_5_node_survival_prob": { "const": 0.99968 },
+        "ew_beacon_log_posterior_nats": { "const": 5.1417 },
+        "ew_beacon_posterior_odds": { "const": 171 },
+        "p_destroy_single_rail": { "const": 0.8 },
+        "p_destroy_per_node": { "const": 0.2 }
+      },
+      "additionalProperties": false
+    },
+    "information_theoretic_beacon_model": {
+      "type": "object",
+      "required": [
+        "colloquial_lossy_homomorphism",
+        "physical_isomorphism",
+        "kl_divergence_equation",
+        "analog_evasion_anti_patterns",
+        "post_arrest_dark_window_days",
+        "localized_shredding_item",
+        "distributed_ledger_nodes",
+        "thermodynamic_work_inequality",
+        "log_posterior_nats",
+        "posterior_odds",
+        "homing_signature_targets"
+      ],
+      "properties": {
+        "colloquial_lossy_homomorphism": {
+          "const": "glowing in the dark: an active covert or spoliation operator becomes a high-albedo radiometric anomaly against the ambient background noise floor"
+        },
+        "physical_isomorphism": {
+          "const": "Electronic-warfare jamming and legacy documentary evasion both expend work to suppress a local channel while increasing detectable divergence from the ambient distribution; the intervention is therefore a homing signal rather than global erasure."
+        },
+        "kl_divergence_equation": {
+          "const": "D_KL(P_evasion || P_ambient) = sum_x P_evasion(x) ln(P_evasion(x)/P_ambient(x)) >> 0"
+        },
+        "analog_evasion_anti_patterns": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["pattern_id", "detector_signature"],
+            "properties": {
+              "pattern_id": {
+                "enum": [
+                  "kinematic_gait_perturbation",
+                  "multi_leg_counter_surveillance_loops",
+                  "synchronized_dark_window_dropoffs",
+                  "structured_threshold_avoidance",
+                  "localized_single_node_shredding"
+                ]
+              },
+              "detector_signature": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "post_arrest_dark_window_days": { "const": 34 },
+        "structuring_statute": { "const": "31 U.S.C. § 5324" },
+        "petty_cash_float_cycle_usd": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "enum": [3000.00, 5000.00] }
+        },
+        "petty_cash_source_bates": { "const": "EFTA02413554" },
+        "localized_shredding_item": { "const": "Item 1B104, Building A4 Room Q" },
+        "distributed_ledger_nodes": { "const": 5 },
+        "thermodynamic_work_inequality": { "const": "Delta_E_jam >> k_B*T*ln(2)" },
+        "log_posterior_nats": { "const": 5.1417 },
+        "posterior_odds": { "const": "171:1" },
+        "homing_signature_targets": {
+          "type": "object",
+          "required": ["witness_graph_nodes", "identity_resolution", "additional_witnesses", "tax_exemption_bridge_usd_floor"],
+          "properties": {
+            "witness_graph_nodes": { "const": 47 },
+            "identity_resolution": { "const": "Myla Lacson Trestiza == Myla Tatum" },
+            "additional_witnesses": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": { "enum": ["Una Pascal", "Jeanne Brennan"] }
+            },
+            "tax_exemption_bridge_usd_floor": { "const": 80000000.00 },
+            "tax_exemption_entity": { "const": "Southern Trust Company" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "staff_witness_graph": {
+      "type": "object",
+      "required": ["total_nodes", "management_and_office_tier_nodes", "island_trades_tier_nodes", "witness_node", "viedc_overlap_node_count"],
+      "properties": {
+        "total_nodes": { "const": 47 },
+        "management_and_office_tier_nodes": { "const": 9 },
+        "island_trades_tier_nodes": { "const": 38 },
+        "witness_node": {
+          "type": "object",
+          "required": ["name", "roles", "degree", "is_max_degree_staff_node"],
+          "properties": {
+            "name": { "const": "Myla Trestiza" },
+            "roles": {
+              "type": "array",
+              "items": { "enum": ["LSJ/GSJ Property Manager", "Chief Stewardess"] },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "degree": { "const": 8 },
+            "is_max_degree_staff_node": { "const": true }
+          },
+          "additionalProperties": false
+        },
+        "viedc_overlap_node_count": { "const": 5 },
+        "viedc_overlap_nodes": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "string",
+            "enum": ["Jeanne Brennan", "Una Pascal", "Cecile deJongh", "Daphne Wallace", "Ann Rodriquez"]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "statutory_penalty_matrix": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["statute", "max_imprisonment_years", "mandatory_office_disqualification"],
+        "properties": {
+          "statute": {
+            "type": "string",
+            "enum": [
+              "18 U.S.C. § 1512(c)(1)",
+              "18 U.S.C. § 1519",
+              "18 U.S.C. § 2232(a)",
+              "18 U.S.C. § 2071(b)"
+            ]
+          },
+          "max_imprisonment_years": { "type": "integer", "minimum": 1, "maximum": 20 },
+          "mandatory_office_disqualification": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "statutory_hook",
+          "schedule_a_request",
+          "privilege_piercing_predicate",
+          "h0_vs_h1_verification_gate"
+        ],
+        "properties": {
+          "target_custodian": { "type": "string", "minLength": 1 },
+          "statutory_hook": { "type": "string", "minLength": 1 },
+          "schedule_a_request": { "type": "string", "minLength": 1 },
+          "privilege_piercing_predicate": { "type": "string", "minLength": 1 },
+          "h0_vs_h1_verification_gate": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "dietary_side_channel_model": {
+      "type": "object",
+      "properties": {
+        "log_lr_nats": { "const": 9.6356 },
+        "log_posterior_nats": { "const": 6.6912 },
+        "posterior_odds": { "const": 805.3 },
+        "posterior_prob": { "const": 0.99876 }
+      },
+      "additionalProperties": false
+    },
+    "workforce_triage_july_9_2019": {
+      "type": "object",
+      "properties": {
+        "total_employees": { "const": 42 },
+        "retained_employees": { "const": 26 },
+        "marine_total": { "const": 4 },
+        "marine_retained": { "const": 4 }
+      },
+      "additionalProperties": false
+    },
+    "marine_embarkation_and_fleet": {
+      "type": "object",
+      "properties": {
+        "embarkation_vectors": { "const": 6 },
+        "marine_crew_count": { "const": 6 },
+        "fleet_vessels": { "const": 7 }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

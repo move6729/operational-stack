@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:task_graph.json",
+  "title": "AutonomousTaskNetworkGraph",
+  "type": "object",
+  "properties": {
+    "protocol_version": { "type": "string", "enum": ["ATN-v1.0"] },
+    "task_id": { "type": "string", "format": "uuid" },
+    "execution_graph": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step_id": { "type": "integer" },
+          "instruction_ast": { "type": "string" },
+          "expected_output_hash": { "type": "string" },
+          "max_execution_sec": { "type": "integer", "maximum": 300 },
+          "max_token_budget": { "type": "integer", "maximum": 32768 },
+          "min_kolmogorov_ratio": { "type": "number", "minimum": 0.20, "maximum": 1.0 },
+          "isolated_sandbox_required": { "type": "boolean", "const": true },
+          "local_containment_required": { "type": "boolean", "const": true },
+          "statutory_compliance_verified": { "type": "boolean", "const": true },
+          "dependencies": { "type": "array", "items": { "type": "integer" } }
+        },
+        "required": ["step_id", "instruction_ast", "expected_output_hash", "max_execution_sec", "max_token_budget", "min_kolmogorov_ratio", "isolated_sandbox_required", "local_containment_required", "statutory_compliance_verified"]
+      }
+    },
+    "cryptographic_verification": {
+      "type": "object",
+      "properties": {
+        "algorithm": { "type": "string", "enum": ["sha256", "ed25519"] },
+        "signature": { "type": "string" }
+      },
+      "required": ["algorithm", "signature"]
+    },
+    "entity_and_instrument_ids": {
+      "type": "array",
+      "description": "6-Ring Security-Master Cross-Index (Rings 1-6).",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "entity_name": { "type": "string" },
+          "identifier_type": { "type": "string", "enum": ["cik", "crd", "801", "pcob", "naic", "docket", "n/a"] },
+          "identifier_value": { "type": "string" },
+          "role": { "type": "string" }
+        },
+        "required": ["ring", "entity_name", "identifier_type", "identifier_value", "role"]
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "description": "Hard-date catalyst and forbearance calendar (ISO YYYY-MM-DD).",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event": { "type": "string" }
+        },
+        "required": ["date", "event"]
+      }
+    },
+    "tranche_waterfall": {
+      "type": "array",
+      "description": "E12 $2.50B deterministic tranche_recovery(ev) stack.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tranche": { "type": "string" },
+          "principal_usd": { "type": "number", "minimum": 0 },
+          "collateral_box": { "type": "string" },
+          "seniority": { "type": "integer", "minimum": 1 },
+          "breakeven_ev_threshold_usd": { "type": "number", "minimum": 0 }
+        },
+        "required": ["tranche", "principal_usd", "collateral_box", "seniority", "breakeven_ev_threshold_usd"]
+      }
+    },
+    "equations_e1_to_e12": {
+      "type": "object",
+      "description": "Locked outputs of governing equations E1-E12.",
+      "properties": {
+        "e1_c2_edges": { "type": "integer", "const": 499500 },
+        "e1_overhead_fraction": { "type": "number", "const": 0.72 },
+        "e2_unit_cost_compression_x": { "type": "number", "const": 166.6667 },
+        "e3_variety_ratio": { "type": "number", "const": 571.4286 },
+        "e4_bare_metal_floor_usd_yr": { "type": "number", "const": 4569.40 },
+        "e5_arbitrage_x": { "type": "number", "const": 31.9517 },
+        "e6_payback_days": { "type": "number", "const": 1.5947 },
+        "e7_conspiracy_survival_prob": { "type": "number", "const": 0.0 },
+        "e8_immunity": { "type": "number", "const": 1.0 },
+        "e9_stigmergic_blast_radius": { "type": "number", "const": 0.0010 },
+        "e10_verification_asymmetry_ratio": { "type": "number", "const": 0.0000125 },
+        "e11_rejection_rate": { "type": "number", "const": 1.0 },
+        "e12_stressed_ev_usd": { "type": "number", "const": 1050000000 }
+      },
+      "required": ["e1_c2_edges", "e1_overhead_fraction", "e2_unit_cost_compression_x", "e3_variety_ratio", "e4_bare_metal_floor_usd_yr", "e5_arbitrage_x", "e6_payback_days", "e7_conspiracy_survival_prob", "e8_immunity", "e9_stigmergic_blast_radius", "e10_verification_asymmetry_ratio", "e11_rejection_rate", "e12_stressed_ev_usd"]
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "description": "5-Column Rule 45 Third-Party Subpoena & Custodian Schedule.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "target_custodian": { "type": "string" },
+          "service_address": { "type": "string" },
+          "statutory_hook": { "type": "string" },
+          "schedule_a_request": { "type": "string" },
+          "privilege_piercing_predicate": { "type": "string" },
+          "falsification_proof": { "type": "string" }
+        },
+        "required": ["ring", "target_custodian", "service_address", "statutory_hook", "schedule_a_request", "privilege_piercing_predicate", "falsification_proof"]
+      }
+    }
+  },
+  "required": ["protocol_version", "task_id", "execution_graph", "cryptographic_verification", "entity_and_instrument_ids", "catalyst_calendar", "tranche_waterfall", "equations_e1_to_e12", "subpoena_targets"]
+}

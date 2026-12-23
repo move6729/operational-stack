@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:para_sovereign_hypervisor_and_20_pillar_clearing_topology.json",
+  "title": "Para-Sovereign Hypervisor and 20-Pillar Clearing Topology",
+  "description": "Instance schema for the para-sovereign hypervisor model: a 4-layer silicon privilege hierarchy (Ring -2 Dynastic Hardware Root of Trust [SMM / eFuse ROM] -> Ring -1 20-Pillar Operational Hypervisor [VMX Root Mode] -> Ring 0 Virtualized Constitutional Guest OS -> Ring 3 User Space [$29.00T/yr US GDI Base]), 5 super-classes (SC-I [P01, P02, P14, P15, P18] = $1,290.0B/yr, SC-II [P04, P05, P06, P09, P13] = $2,560.0B/yr, SC-III [P07, P08, P11, P17] = $1,270.0B/yr, SC-IV [P03, P20] = $480.0B/yr, SC-V [P10, P12, P16, P19] = $2,850.0B/yr) extracting $8,450.0B/yr gross rent ($8.45T/yr = 29.1379% of the $29,000.0B US GDI) at a Ring 0 capture expenditure of $84.50B/yr (ROC 100.0000x), 20 extraction pillars, 6 out-of-band (OOB) peering exchanges, the 6-category security-master counterparty ring, polarity-inversion / symbiotic-cohort / barnacle-bloom parameters, the $2,500.0B tranche_recovery waterfall (T1=$500B, T2=$600B, T3=$700B, T4=$700B), and the hard-date catalyst calendar.",
+  "type": "object",
+  "required": ["privilege_hierarchy", "super_classes", "pillars", "pillar_registry", "oob_peering_exchanges", "entity_and_instrument_ids", "polarity_inversion", "tranche_recovery", "catalyst_calendar"],
+  "$defs": {
+    "pillar_id": {
+      "enum": ["P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11", "P12", "P13", "P14", "P15", "P16", "P17", "P18", "P19", "P20"]
+    },
+    "entity": {
+      "type": "object",
+      "required": ["legal_name", "ring_category"],
+      "properties": {
+        "legal_name": { "type": "string" },
+        "ring_category": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "cik": { "type": ["string", "null"], "pattern": "^[0-9]{10}$" },
+        "crd": { "type": ["string", "null"], "pattern": "^(80[12]-[0-9]{5}|[0-9]{6})$" },
+        "pcaob_id": { "type": ["string", "null"] },
+        "naic_code": { "type": ["string", "null"] },
+        "court_dockets": { "type": "array", "items": { "type": "string" } },
+        "role": { "type": "string" }
+      }
+    },
+    "symbiotic_entity": {
+      "type": "object",
+      "required": ["entity", "parameters"],
+      "oneOf": [
+        {
+          "properties": {
+            "entity": { "const": "Berkshire Hathaway Inc. (NYSE: BRK.A)" },
+            "parameters": {
+              "type": "object",
+              "required": ["cik", "ceo_salary_usd", "rsu_carry_pct", "t_bill_float_usd_b", "fy2024_cash_federal_tax_usd_b", "brk_b_voting_ratio_x"],
+              "properties": {
+                "cik": { "const": "0001067983" },
+                "ceo_salary_usd": { "const": 100000 },
+                "rsu_carry_pct": { "const": 0.0 },
+                "t_bill_float_usd_b": { "const": 300.0 },
+                "fy2024_cash_federal_tax_usd_b": { "const": 26.8 },
+                "brk_b_voting_ratio_x": { "const": 6.6667 }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "entity": { "const": "Costco Wholesale Corp. (NASDAQ: COST)" },
+            "parameters": {
+              "type": "object",
+              "required": ["cik", "markup_cap_pct", "turnover_cap_pct"],
+              "properties": {
+                "cik": { "const": "0000909832" },
+                "markup_cap_pct": { "const": 15.0 },
+                "turnover_cap_pct": { "const": 8.0 }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "entity": { "const": "Constellation Software Inc. (TSX: CSU)" },
+            "parameters": {
+              "type": "object",
+              "required": ["ceo_salary_usd", "ceo_bonus_usd", "ceo_rsu_pct"],
+              "properties": {
+                "ceo_salary_usd": { "const": 0 },
+                "ceo_bonus_usd": { "const": 0 },
+                "ceo_rsu_pct": { "const": 0.0 }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "entity": { "const": "Valve Corporation (private)" },
+            "parameters": {
+              "type": "object",
+              "required": ["revenue_usd", "engineers", "revenue_per_engineer_musd"],
+              "properties": {
+                "revenue_usd": { "const": 10000000000.0 },
+                "engineers": { "const": 350 },
+                "revenue_per_engineer_musd": { "const": 28.5714 }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "privilege_hierarchy": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["layer", "name", "mechanism"],
+        "properties": {
+          "layer": { "type": "integer", "minimum": -2, "maximum": 3 },
+          "name": { "enum": ["Ring -2 Dynastic Hardware Root of Trust [SMM / eFuse ROM]", "Ring -1 20-Pillar Operational Hypervisor [VMX Root Mode]", "Ring 0 Virtualized Constitutional Guest OS", "Ring 3 User Space [$29.00T/yr US GDI Base]"] },
+          "mechanism": { "type": "string" }
+        }
+      }
+    },
+    "super_classes": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "pillars", "extraction_usd_b"],
+        "oneOf": [
+          { "properties": { "id": { "const": "SC-I" }, "extraction_usd_b": { "const": 1290.0 }, "pillars": { "enum": [["P01", "P02", "P14", "P15", "P18"]] } } },
+          { "properties": { "id": { "const": "SC-II" }, "extraction_usd_b": { "const": 2560.0 }, "pillars": { "enum": [["P04", "P05", "P06", "P09", "P13"]] } } },
+          { "properties": { "id": { "const": "SC-III" }, "extraction_usd_b": { "const": 1270.0 }, "pillars": { "enum": [["P07", "P08", "P11", "P17"]] } } },
+          { "properties": { "id": { "const": "SC-IV" }, "extraction_usd_b": { "const": 480.0 }, "pillars": { "enum": [["P03", "P20"]] } } },
+          { "properties": { "id": { "const": "SC-V" }, "extraction_usd_b": { "const": 2850.0 }, "pillars": { "enum": [["P10", "P12", "P16", "P19"]] } } }
+        ],
+        "properties": {
+          "id": { "enum": ["SC-I", "SC-II", "SC-III", "SC-IV", "SC-V"] },
+          "pillars": { "type": "array", "items": { "$ref": "#/$defs/pillar_id" } },
+          "extraction_usd_b": { "type": "number" }
+        }
+      }
+    },
+    "pillars": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "description": "The 20 extraction pillars across 5 Super-Classes: SC-I [P01 ($450B), P02 ($220B), P14 ($210B), P15 ($190B), P18 ($220B)]; SC-II [P04 ($620B), P05 ($180B), P06 ($310B), P09 ($890B), P13 ($560B)]; SC-III [P07 ($410B), P08 ($380B), P11 ($260B), P17 ($220B)]; SC-IV [P03 ($310B), P20 ($170B)]; SC-V [P10 ($1150B), P12 ($680B), P16 ($540B), P19 ($480B)].",
+      "items": {
+        "type": "object",
+        "required": ["pillar_id", "name", "super_class"],
+        "properties": {
+          "pillar_id": { "$ref": "#/$defs/pillar_id" },
+          "name": { "type": "string" },
+          "super_class": { "enum": ["SC-I", "SC-II", "SC-III", "SC-IV", "SC-V"] }
+        }
+      }
+    },
+    "pillar_registry": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "description": "Expanded 20-pillar entity registry: each pillar maps to its key counterparty entities (e.g., P04 Blue Owl/EQT AB/ARCC/OBDC/FSK/BXSL/KBRA/Egan-Jones; P07 BIS/WEF/SMOM/City of London Corporation/ICSID; P09 BNY Mellon/Lazard/Centerview/Evercore/Qatalyst/Wiz; P10 McKesson/Cencora/Cardinal Health/Ascension; P13 CoreCivic/GEO Group/Digital Realty; P16 ILWU/ILA/SEIU/AFSCME/Central States; P17 IOR/Waqf/Bonyad/Unification Church/Soka Gakkai/Sea Org/Corporations Sole; P18 DraftKings/Flutter/IOC; P20 Consilio/Lighthouse/FTI/Moody).",
+      "items": {
+        "type": "object",
+        "required": ["pillar_id", "key_entities"],
+        "properties": {
+          "pillar_id": { "$ref": "#/$defs/pillar_id" },
+          "key_entities": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+        }
+      }
+    },
+    "oob_peering_exchanges": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["exchange_id", "name", "pillars", "mechanism"],
+        "properties": {
+          "exchange_id": { "type": "string", "pattern": "^OOB-[0-9]{2}$" },
+          "name": { "type": "string" },
+          "pillars": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/pillar_id" } },
+          "mechanism": { "type": "string" }
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["primary_target_gp_sponsor", "public_bdc_co_lenders", "insurance_balance_sheet_counterparties", "pcaob_auditors_valuation_agents_fund_admins", "foia_public_pension_swf_gatekeepers", "indenture_trustees_admin_agents_rating_agencies"],
+      "properties": {
+        "primary_target_gp_sponsor": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "public_bdc_co_lenders": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "insurance_balance_sheet_counterparties": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "pcaob_auditors_valuation_agents_fund_admins": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "foia_public_pension_swf_gatekeepers": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+        "indenture_trustees_admin_agents_rating_agencies": { "type": "array", "items": { "$ref": "#/$defs/entity" } }
+      }
+    },
+    "polarity_inversion": {
+      "type": "object",
+      "required": ["phantom_division_theorem", "symbiotic_sovereign_control_cohort", "barnacle_bloom", "host_carrying_capacity"],
+      "properties": {
+        "phantom_division_theorem": {
+          "type": "object",
+          "required": ["d_kinetic", "i_spell", "e_power"],
+          "properties": {
+            "d_kinetic": { "type": "number", "minimum": 0 },
+            "i_spell": { "type": "number", "minimum": 0 },
+            "e_power": { "type": "number", "description": "E_power = I_spell x D_kinetic; D_kinetic = 0 => E_power = 0.0." }
+          }
+        },
+        "symbiotic_sovereign_control_cohort": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/symbiotic_entity" }
+        },
+        "barnacle_bloom": {
+          "type": "object",
+          "required": ["baseline_year", "incorporation_years", "mean_age_max_years"],
+          "properties": {
+            "baseline_year": { "const": 2026 },
+            "incorporation_years": { "enum": [[2007, 2008, 2009, 2013, 2016, 2019, 2020, 2021]] },
+            "mean_age_max_years": { "const": 12.25 }
+          }
+        },
+        "host_carrying_capacity": {
+          "type": "object",
+          "required": ["e_host_production_usd_b", "e_subsistence_usd_b", "m_parasite_max_usd_b"],
+          "properties": {
+            "e_host_production_usd_b": { "const": 29000.0 },
+            "e_subsistence_usd_b": { "const": 20550.0 },
+            "m_parasite_max_usd_b": { "const": 8450.0 },
+            "inequality": { "const": "M_parasite_max = E_host_production - E_subsistence - E_kinetic_defense - debt_service" }
+          }
+        }
+      }
+    },
+    "tranche_recovery": {
+      "type": "object",
+      "required": ["total_principal_usd_b", "tranches", "evaluated_waterfalls"],
+      "properties": {
+        "total_principal_usd_b": { "const": 2500.0 },
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_usd_b"],
+            "oneOf": [
+              { "properties": { "tranche": { "const": "T1" }, "principal_usd_b": { "const": 500.0 } } },
+              { "properties": { "tranche": { "const": "T2" }, "principal_usd_b": { "const": 600.0 } } },
+              { "properties": { "tranche": { "const": "T3" }, "principal_usd_b": { "const": 700.0 } } },
+              { "properties": { "tranche": { "const": "T4" }, "principal_usd_b": { "const": 700.0 } } }
+            ]
+          }
+        },
+        "evaluated_waterfalls": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ev_usd_b", "recoveries"],
+            "properties": {
+              "ev_usd_b": { "enum": [1400.0, 1450.0, 950.0] },
+              "recoveries": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "object",
+                  "required": ["tranche", "recovery_usd_b", "cents_on_dollar"],
+                  "properties": {
+                    "tranche": { "enum": ["T1", "T2", "T3", "T4"] },
+                    "recovery_usd_b": { "type": "number", "minimum": 0 },
+                    "cents_on_dollar": { "type": "number", "minimum": 0, "maximum": 100 }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "category"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date" },
+          "event": { "type": "string" },
+          "category": { "enum": ["forbearance_expiration", "grace_period_cure", "court_hearing", "maturity_cliff", "zirp_window_open", "zirp_window_close"] }
+        }
+      },
+      "examples": [[
+        { "date": "2008-12-16", "event": "Federal funds target lowered to 0.00-0.25%: ZIRP barnacle-bloom window opens", "category": "zirp_window_open" },
+        { "date": "2026-12-31", "event": "Cross-pillar tranche maturity cliff", "category": "maturity_cliff" }
+      ]]
+    }
+  }
+}

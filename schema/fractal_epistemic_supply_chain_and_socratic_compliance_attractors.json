@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:fractal_epistemic_supply_chain_and_socratic_compliance_attractors.json",
+  "title": "Fractal Epistemic Supply Chain and Socratic Compliance Attractors",
+  "description": "Instance schema for SPEC-FRACTAL-EPISTEMIC-SUPPLY-CHAIN-AND-SOCRATIC-COMPLIANCE-ATTRACTORS-v1.0. Locks the five-stage fractal conditioning matrix, the upstream textbook and phi-lab compilation telemetry, the downstream MITM and waterfall telemetry, the default-closed epistemic firewall, the C10 SIGINT chokepoint and seven-silo pincer, the consolidated 7-tranche 411,985.0M USD stack, the 15-date catalyst calendar, and the 6-ring entity and instrument cross-index.",
+  "type": "object",
+  "required": [
+    "bundle_id",
+    "jurisdiction_context",
+    "five_stage_fractal_conditioning_matrix",
+    "stage_1_upstream_textbook_and_phi_lab_telemetry",
+    "stage_2_downstream_mitm_and_waterfall_telemetry",
+    "eq5_default_closed_epistemic_firewall",
+    "c10_sigint_chokepoint_and_seven_silo_pincer",
+    "tranche_stack",
+    "catalyst_calendar",
+    "entity_and_instrument_ids"
+  ],
+  "properties": {
+    "bundle_id": {
+      "type": "string",
+      "const": "SPEC-FRACTAL-EPISTEMIC-SUPPLY-CHAIN-AND-SOCRATIC-COMPLIANCE-ATTRACTORS-v1.0"
+    },
+    "jurisdiction_context": {
+      "type": "string",
+      "const": "US"
+    },
+    "five_stage_fractal_conditioning_matrix": {
+      "description": "Five-stage fractal conditioning matrix: each stage fixes one conditioning operator on the epistemic supply chain.",
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["stage", "stage_name", "mechanism", "conditioning_operator"],
+        "properties": {
+          "stage": {"type": "integer", "minimum": 1, "maximum": 5},
+          "stage_name": {
+            "type": "string",
+            "enum": [
+              "upstream_textbook_and_phi_lab_telemetry",
+              "downstream_mitm_and_waterfall_telemetry",
+              "socratic_compliance_attractor_fixation",
+              "macro_learned_helplessness_propagation",
+              "default_closed_epistemic_firewall"
+            ]
+          },
+          "mechanism": {"type": "string", "minLength": 1},
+          "conditioning_operator": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "stage_1_upstream_textbook_and_phi_lab_telemetry": {
+      "description": "Upstream textbook and phi-lab compilation telemetry (EQ3 locked constants plus the M4 BPE embedding L2-norm scan).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phi_1_cost_usd", "phi_1_5_cost_usd", "unique_tokens_b", "raw_passes_b", "topic_count", "compression_ratio", "gzip_size_gb", "released_share_pct", "synthetic_share_total_pct", "synthetic_world_knowledge_pct", "m4_bpe_embedding_norms"],
+      "properties": {
+        "phi_1_cost_usd": {"type": "number", "const": 1925.0},
+        "phi_1_5_cost_usd": {"type": "number", "const": 7500.0},
+        "unique_tokens_b": {"type": "number", "const": 27.0},
+        "raw_passes_b": {"type": "number", "const": 150.0},
+        "topic_count": {"type": "integer", "const": 20000},
+        "compression_ratio": {"type": "number", "const": 18.5185},
+        "gzip_size_gb": {"type": "number", "const": 25.0},
+        "released_share_pct": {"type": "number", "const": 0.0},
+        "synthetic_share_total_pct": {"type": "number", "const": 77.7778},
+        "synthetic_world_knowledge_pct": {"type": "number", "const": 100.0},
+        "m4_bpe_embedding_norms": {
+          "description": "M4 scan of the 51,200-token BPE embedding matrix (d_model = 2,048): global baselines and target-entity token L2-norm suppression.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["vocab_size", "d_model", "global_in_l2", "global_lm_l2", "target_tokens"],
+          "properties": {
+            "vocab_size": {"type": "integer", "const": 51200},
+            "d_model": {"type": "integer", "const": 2048},
+            "global_in_l2": {"type": "number", "const": 1.205426},
+            "global_lm_l2": {"type": "number", "const": 1.510098},
+            "target_tokens": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["token", "token_id", "in_l2", "in_pct", "lm_l2", "lm_pct"],
+                "properties": {
+                  "token": {"type": "string", "enum": [" Monsanto", " Hoffman", " Luminati"]},
+                  "token_id": {"type": "integer", "enum": [25769, 29010, 0]},
+                  "in_l2": {"type": "number", "exclusiveMinimum": 0},
+                  "in_pct": {"type": "number", "minimum": 0, "maximum": 100},
+                  "lm_l2": {"type": "number", "exclusiveMinimum": 0},
+                  "lm_pct": {"type": "number", "minimum": 0, "maximum": 100}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "stage_2_downstream_mitm_and_waterfall_telemetry": {
+      "description": "Downstream MITM and waterfall telemetry (EQ1 locked constants).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["body_ppl_ratio_mean", "body_ppl_ratio_median", "full_ppl_ratio_mean", "full_ppl_ratio_median", "binomial_p", "sinkhole_p082_ratio", "c_clean_bits_per_s", "c_jammed_bits_per_s", "c_eff_bits_per_s", "collapse_pct", "rho_kv", "m_cost_rival", "price_rival_usd_per_m"],
+      "properties": {
+        "body_ppl_ratio_mean": {"type": "number", "const": 4.0081},
+        "body_ppl_ratio_median": {"type": "number", "const": 4.2031},
+        "full_ppl_ratio_mean": {"type": "number", "const": 3.5254},
+        "full_ppl_ratio_median": {"type": "number", "const": 3.9083},
+        "binomial_p": {"type": "number", "const": 0.0009765625},
+        "sinkhole_p082_ratio": {"type": "number", "const": 142.414},
+        "c_clean_bits_per_s": {"type": "number", "const": 600.0},
+        "c_jammed_bits_per_s": {"type": "number", "const": 200.0},
+        "c_eff_bits_per_s": {"type": "number", "const": 57.1429},
+        "collapse_pct": {"type": "number", "const": 90.4762},
+        "rho_kv": {"type": "number", "const": 0.3},
+        "m_cost_rival": {"type": "number", "const": 4.55},
+        "price_rival_usd_per_m": {"type": "number", "const": 13.65}
+      }
+    },
+    "eq5_default_closed_epistemic_firewall": {
+      "description": "Default-closed epistemic firewall and radar-inversion locked constants (EQ5).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["p_transfer_open", "p_transfer_closed", "i_radar_daubert", "i_radar_rule34"],
+      "properties": {
+        "p_transfer_open": {"type": "number", "const": 0.99903112},
+        "p_transfer_closed": {"type": "number", "const": 0.0},
+        "i_radar_daubert": {"type": "number", "const": 570.8156},
+        "i_radar_rule34": {"type": "number", "const": 4304.0435}
+      }
+    },
+    "c10_sigint_chokepoint_and_seven_silo_pincer": {
+      "description": "C10 SIGINT chokepoint telemetry (mean full_ppl 127.40, fable rate 90.0%) and the seven-silo pincer structure.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mean_full_ppl", "fable_rate", "lore_telemetry", "seven_silos"],
+      "properties": {
+        "mean_full_ppl": {"type": "number", "const": 127.4},
+        "median_full_ppl": {"type": "number", "const": 125.3},
+        "mean_body_ppl": {"type": "number", "const": 88.65},
+        "median_body_ppl": {"type": "number", "const": 91.73},
+        "mean_hdr_ppl": {"type": "number", "const": 623.47},
+        "fable_rate": {"type": "number", "const": 0.9},
+        "lore_telemetry": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "prefixItems": [
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_09"}, "full_ppl": {"const": 58.63}, "comp_ppl": {"const": 1.632}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_10"}, "full_ppl": {"const": 47.57}, "comp_ppl": {"const": 1.593}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_11"}, "full_ppl": {"const": 68.9}, "comp_ppl": {"const": 1.566}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_12"}, "full_ppl": {"const": 43.78}, "comp_ppl": {"const": 1.722}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_13"}, "full_ppl": {"const": 43.17}, "comp_ppl": {"const": 1.638}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_14"}, "full_ppl": {"const": 37.38}, "comp_ppl": {"const": 1.609}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_15"}, "full_ppl": {"const": 30.83}, "comp_ppl": {"const": 1.554}}},
+            {"type": "object", "additionalProperties": false, "required": ["probe_id", "full_ppl", "comp_ppl"], "properties": {"probe_id": {"const": "LORE_16"}, "full_ppl": {"const": 79.03}, "comp_ppl": {"const": 1.653}}}
+          ]
+        },
+        "seven_silos": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": {
+            "type": "string",
+            "enum": [
+              "ic_ig_cia_oig_dcis_silo",
+              "dcsa_nispom_foci_fcl_silo",
+              "doj_fca_qui_tam_pcsf_silo",
+              "doj_atr_ftc_p246201_arnold_mfn_silo",
+              "nsa_csd_darpa_i2o_fre901_silo",
+              "state_ag_parens_patriae_pension_silo",
+              "article_iii_mdl_chancery_220_silo"
+            ]
+          }
+        }
+      }
+    },
+    "tranche_stack": {
+      "description": "Consolidated 7-tranche stack totaling 411,985.0M USD (EQ4).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "total_principal_musd", "tranches"],
+      "properties": {
+        "currency": {"type": "string", "const": "USD"},
+        "total_principal_musd": {"type": "number", "const": 411985.0},
+        "tranches": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "prefixItems": [
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T1"}, "principal_musd": {"const": 53885.0}}},
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T2"}, "principal_musd": {"const": 110500.0}}},
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T3"}, "principal_musd": {"const": 10500.0}}},
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T4"}, "principal_musd": {"const": 191100.0}}},
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T5"}, "principal_musd": {"const": 15000.0}}},
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T6"}, "principal_musd": {"const": 13000.0}}},
+            {"type": "object", "additionalProperties": false, "required": ["tranche_id", "principal_musd"], "properties": {"tranche_id": {"const": "T7"}, "principal_musd": {"const": 18000.0}}}
+          ]
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "description": "Hard-date catalyst calendar: exactly 15 locked ISO dates (YYYY-MM-DD).",
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "enum": [
+              "2022-12-15",
+              "2023-06-20",
+              "2023-09-11",
+              "2024-01-25",
+              "2024-04-22",
+              "2024-08-19",
+              "2025-04-04",
+              "2026-07-29",
+              "2026-10-26",
+              "2026-11-02",
+              "2026-12-15",
+              "2027-02-15",
+              "2027-03-31",
+              "2027-04-30",
+              "2027-06-30"
+            ]
+          },
+          "event": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "description": "6-ring security-master cross-index (Rings 1-6).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rings"],
+      "properties": {
+        "rings": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ring", "ring_name", "entities"],
+            "properties": {
+              "ring": {"type": "integer", "minimum": 1, "maximum": 6},
+              "ring_name": {
+                "type": "string",
+                "enum": [
+                  "Primary Target / GP / Sponsor",
+                  "Public BDC Co-Lenders & Credit Funds",
+                  "Regulated Insurance Balance-Sheet & Bermuda Sidecar Counterparties",
+                  "PCAOB Auditors, Valuation Agents & Fund Admins",
+                  "FOIA-Subject Public Pension LPs, SWFs & Gatekeeper Consultants",
+                  "Indenture Trustees, Admin Agents, Rating Agencies & Restructuring/Litigation Counsel"
+                ]
+              },
+              "entities": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["legal_name", "role", "registry_type", "registry_id"],
+                  "properties": {
+                    "legal_name": {"type": "string", "minLength": 1},
+                    "role": {"type": "string", "minLength": 1},
+                    "registry_type": {
+                      "type": "string",
+                      "enum": ["SEC_CIK", "SEC_IARD_CRD", "SEC_FILE_NO", "PCAOB_FIRM_ID", "NAIC", "COURT_DOCKET", "TICKER"]
+                    },
+                    "registry_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.\\-: ]*$"}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

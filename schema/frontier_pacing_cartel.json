@@ -1,0 +1,345 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:frontier_pacing_cartel.json",
+  "title": "SPEC-FRONTIER-PACING-CARTEL-v1.0 Schema",
+  "description": "JSON Schema Draft 2020-12 contract validating the Frontier Pacing Cartel forensic specification, Spence-Stigler regulatory moat metrics, Arrow-Jensen incumbent search paralysis model, $28.5B capital-structure waterfall, Open-Weight Distillation Preemption Paradox, Shannon Sybil KL-divergence bound, Romer endogenous growth welfare loss, combinatorial Zugzwang payoff matrix (Restatement (Third) of Torts: Products Liability §§ 2(b), 5; F.R.E. 801(d)(2); Boyle 487 U.S. 500; 8 Del. C. §§ 362, 365; Japan TBA Art. 4), and 6-Ring Security-Master registry.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bundle_metadata",
+    "primary_exhibit_admissions",
+    "statutory_and_constitutional_vectors",
+    "arrow_jensen_incumbent_paralysis_model",
+    "comparative_jurisdictional_and_tiebout_exit_model",
+    "spence_stigler_cartel_metrics",
+    "capital_structure_waterfall",
+    "distillation_preemption_paradox",
+    "shannon_sybil_and_romer_welfare_metrics",
+    "zugzwang_payoff_matrix",
+    "security_master_6_ring",
+    "catalyst_calendar"
+  ],
+  "properties": {
+    "bundle_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_specification", "version", "license", "author_standing_disclosure"],
+      "properties": {
+        "canonical_specification": { "type": "string", "const": "SPEC-FRONTIER-PACING-CARTEL-v1.0" },
+        "version": { "type": "string", "const": "v1.0" },
+        "license": { "type": "string", "const": "Unlicense" },
+        "author_standing_disclosure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["beneficial_long_tickers", "adverse_target_position_count"],
+          "properties": {
+            "beneficial_long_tickers": { "type": "array", "items": { "type": "string", "enum": ["NASDAQ: GOOGL", "NASDAQ: GOOG", "NYSE: BRK.A", "NYSE: BRK.B"] }, "minItems": 2 },
+            "adverse_target_position_count": { "type": "integer", "const": 0 }
+          }
+        }
+      }
+    },
+    "primary_exhibit_admissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reassigned_engineers_count",
+        "direct_engineer_tax_usd_m",
+        "pretraining_delay_weeks",
+        "voluntary_rsi_freeze_days",
+        "security_issues_flagged_count",
+        "prc_distillation_revenue_share_min_pct",
+        "prc_distillation_revenue_share_max_pct"
+      ],
+      "properties": {
+        "reassigned_engineers_count": { "type": "integer", "const": 130 },
+        "direct_engineer_tax_usd_m": { "type": "number", "const": 325.0 },
+        "pretraining_delay_weeks": { "type": "number", "const": 6.0 },
+        "voluntary_rsi_freeze_days": { "type": "integer", "const": 14 },
+        "security_issues_flagged_count": { "type": "integer", "const": 18000 },
+        "prc_distillation_revenue_share_min_pct": { "type": "number", "const": 8.0 },
+        "prc_distillation_revenue_share_max_pct": { "type": "number", "const": 10.0 }
+      }
+    },
+    "statutory_and_constitutional_vectors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statutory_freeze_min_days",
+        "statutory_freeze_max_days",
+        "statutory_freeze_midpoint_days",
+        "cited_statutes_and_precedents"
+      ],
+      "properties": {
+        "statutory_freeze_min_days": { "type": "integer", "const": 60 },
+        "statutory_freeze_max_days": { "type": "integer", "const": 90 },
+        "statutory_freeze_midpoint_days": { "type": "number", "const": 75.0 },
+        "cited_statutes_and_precedents": { "type": "array", "minItems": 5, "items": { "type": "string" } }
+      }
+    },
+    "arrow_jensen_incumbent_paralysis_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "incumbent_entity",
+        "legacy_search_revenue_usd_m",
+        "legacy_search_margin_pct",
+        "legacy_search_operating_income_usd_m",
+        "caretaker_vp_annual_comp_usd_m",
+        "foundational_papers_originated"
+      ],
+      "properties": {
+        "incumbent_entity": { "type": "string", "const": "Alphabet Inc. (CIK 0001652044)" },
+        "legacy_search_revenue_usd_m": { "type": "number", "const": 200000.0 },
+        "legacy_search_margin_pct": { "type": "number", "const": 60.0 },
+        "legacy_search_operating_income_usd_m": { "type": "number", "const": 120000.0 },
+        "caretaker_vp_annual_comp_usd_m": { "type": "number", "const": 3.0 },
+        "foundational_papers_originated": { "type": "array", "minItems": 3, "items": { "type": "string" } }
+      }
+    },
+    "comparative_jurisdictional_and_tiebout_exit_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prc_industrial_subsidy_vectors",
+        "sovereign_arbitrage_jurisdictions",
+        "hirschman_tiebout_exit_mechanisms"
+      ],
+      "properties": {
+        "prc_industrial_subsidy_vectors": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+        "sovereign_arbitrage_jurisdictions": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+        "hirschman_tiebout_exit_mechanisms": { "type": "array", "minItems": 2, "items": { "type": "string" } }
+      }
+    },
+    "spence_stigler_cartel_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mandatory_compliance_fixed_cost_usd_m",
+        "incumbent_arr_usd_m",
+        "challenger_arr_usd_m",
+        "incumbent_unit_burden_pct",
+        "challenger_unit_burden_pct",
+        "compliance_asymmetry_ratio_x"
+      ],
+      "properties": {
+        "mandatory_compliance_fixed_cost_usd_m": { "type": "number", "const": 450.0 },
+        "incumbent_arr_usd_m": { "type": "number", "const": 9000.0 },
+        "challenger_arr_usd_m": { "type": "number", "const": 450.0 },
+        "incumbent_unit_burden_pct": { "type": "number", "const": 5.0 },
+        "challenger_unit_burden_pct": { "type": "number", "const": 100.0 },
+        "compliance_asymmetry_ratio_x": { "type": "number", "const": 20.0 }
+      }
+    },
+    "capital_structure_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total_stack_usd_m",
+        "tranches",
+        "recovery_scenarios"
+      ],
+      "properties": {
+        "total_stack_usd_m": { "type": "number", "const": 28500.0 },
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["tranche_id", "principal_usd_m", "seniority", "breakeven_ev_usd_m"],
+            "properties": {
+              "tranche_id": { "type": "string", "enum": ["T1", "T2", "T3", "T4"] },
+              "principal_usd_m": { "type": "number", "minimum": 0 },
+              "seniority": { "type": "integer", "minimum": 1, "maximum": 4 },
+              "breakeven_ev_usd_m": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "recovery_scenarios": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ev_11000_distressed", "ev_18500_commoditization", "ev_32000_moat"],
+          "properties": {
+            "ev_11000_distressed": { "$ref": "#/$defs/scenario_recovery" },
+            "ev_18500_commoditization": { "$ref": "#/$defs/scenario_recovery" },
+            "ev_32000_moat": { "$ref": "#/$defs/scenario_recovery" }
+          }
+        }
+      }
+    },
+    "distillation_preemption_paradox": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prc_distillation_arr_midpoint_usd_m",
+        "core_enterprise_arr_usd_m",
+        "open_weight_capex_fraction_pct",
+        "enterprise_pricing_haircut_pct",
+        "enterprise_arr_destroyed_usd_m",
+        "net_expected_loss_usd_m",
+        "destruction_payoff_ratio"
+      ],
+      "properties": {
+        "prc_distillation_arr_midpoint_usd_m": { "type": "number", "const": 810.0 },
+        "core_enterprise_arr_usd_m": { "type": "number", "const": 8190.0 },
+        "open_weight_capex_fraction_pct": { "type": "number", "const": 4.0 },
+        "enterprise_pricing_haircut_pct": { "type": "number", "const": 75.0 },
+        "enterprise_arr_destroyed_usd_m": { "type": "number", "const": 6142.5 },
+        "net_expected_loss_usd_m": { "type": "number", "const": -5332.5 },
+        "destruction_payoff_ratio": { "type": "number", "const": 7.5833 }
+      }
+    },
+    "shannon_sybil_and_romer_welfare_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total_distillation_tokens_m",
+        "sybil_nodes_k",
+        "per_node_quota_q_k_m",
+        "kl_divergence_nats",
+        "annual_frozen_days",
+        "annual_frozen_duty_cycle_pct",
+        "romer_w0_baseline",
+        "romer_w_cartel",
+        "romer_delta_w_loss"
+      ],
+      "properties": {
+        "total_distillation_tokens_m": { "type": "number", "const": 10000.0 },
+        "sybil_nodes_k": { "type": "integer", "const": 2500 },
+        "per_node_quota_q_k_m": { "type": "number", "const": 4.0 },
+        "kl_divergence_nats": { "type": "number", "const": 0.0 },
+        "annual_frozen_days": { "type": "number", "const": 300.0 },
+        "annual_frozen_duty_cycle_pct": { "type": "number", "const": 82.1918 },
+        "romer_w0_baseline": { "type": "number", "const": 6361.8456 },
+        "romer_w_cartel": { "type": "number", "const": 1933.4308 },
+        "romer_delta_w_loss": { "type": "number", "const": 4428.4149 }
+      }
+    },
+    "zugzwang_payoff_matrix": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "incumbent_player", "compelled_to_move", "moves", "adversary_responses", "payoff_matrix_usd_m",
+        "move_payoffs_usd_m", "max_payoff_usd_m", "is_zugzwang", "least_bad_move",
+        "move_b_unshielded_liability_usd_m", "move_b_gross_revenue_usd_m", "punitive_damages_ratio",
+        "sybil_interception_rate_pct", "cartel_breakeven_interception_rate_pct",
+        "incumbent_estoppel_weight", "incumbent_estoppel_exposure_usd_m", "boyle_shield_weight",
+        "pbc_charter_bind_weight", "restraint_validity_weight", "neutral_carrier_estoppel_weight",
+        "neutral_carrier_estoppel_exposure_usd_m", "governing_authorities"
+      ],
+      "properties": {
+        "incumbent_player": { "type": "string", "const": "Anthropic PBC (CIK 0002130357)" },
+        "compelled_to_move": { "type": "boolean", "const": true },
+        "moves": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": { "type": "string", "enum": ["A_unilateral_safety_throttle", "B_unthrottled_commercial_or_sovereign_deployment", "C_horizontal_cartel_solicitation"] }
+        },
+        "adversary_responses": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": { "type": "string", "enum": ["sigma_market_open_weight_rival_release", "sigma_tort_801d2_party_opponent_claim", "sigma_state_sherman_1_and_first_amendment_review"] }
+        },
+        "payoff_matrix_usd_m": {
+          "type": "object", "additionalProperties": false,
+          "required": ["A_unilateral_safety_throttle", "B_unthrottled_commercial_or_sovereign_deployment", "C_horizontal_cartel_solicitation"],
+          "properties": {
+            "A_unilateral_safety_throttle": { "$ref": "#/$defs/zugzwang_payoff_row" },
+            "B_unthrottled_commercial_or_sovereign_deployment": { "$ref": "#/$defs/zugzwang_payoff_row" },
+            "C_horizontal_cartel_solicitation": { "$ref": "#/$defs/zugzwang_payoff_row" }
+          }
+        },
+        "move_payoffs_usd_m": {
+          "type": "object", "additionalProperties": false,
+          "required": ["A_unilateral_safety_throttle", "B_unthrottled_commercial_or_sovereign_deployment", "C_horizontal_cartel_solicitation"],
+          "properties": {
+            "A_unilateral_safety_throttle": { "type": "number", "const": -5332.5 },
+            "B_unthrottled_commercial_or_sovereign_deployment": { "type": "number", "const": -16380.0 },
+            "C_horizontal_cartel_solicitation": { "type": "number", "const": -810.0 }
+          }
+        },
+        "max_payoff_usd_m": { "type": "number", "const": -810.0 },
+        "is_zugzwang": { "type": "boolean", "const": true },
+        "least_bad_move": { "type": "string", "const": "C_horizontal_cartel_solicitation" },
+        "move_b_unshielded_liability_usd_m": { "type": "number", "const": 16380.0, "exclusiveMinimum": 8190.0 },
+        "move_b_gross_revenue_usd_m": { "type": "number", "const": 0.0 },
+        "punitive_damages_ratio": { "type": "number", "const": 1.0, "minimum": 0, "maximum": 9 },
+        "sybil_interception_rate_pct": { "type": "number", "const": 0.0, "minimum": 0, "maximum": 100 },
+        "cartel_breakeven_interception_rate_pct": { "type": "number", "const": 13.1868 },
+        "incumbent_estoppel_weight": { "type": "number", "const": 1.0 },
+        "incumbent_estoppel_exposure_usd_m": { "type": "number", "const": 8190.0 },
+        "boyle_shield_weight": { "type": "number", "const": 0.0 },
+        "pbc_charter_bind_weight": { "type": "number", "const": 1.0 },
+        "restraint_validity_weight": { "type": "number", "const": 0.0 },
+        "neutral_carrier_estoppel_weight": { "type": "number", "const": 0.0 },
+        "neutral_carrier_estoppel_exposure_usd_m": { "type": "number", "const": 0.0 },
+        "governing_authorities": { "type": "array", "minItems": 5, "items": { "type": "string" } }
+      }
+    },
+    "security_master_6_ring": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_primary_targets_and_sponsors",
+        "ring_2_public_bdc_co_lenders",
+        "ring_3_insurance_and_bermuda_sidecars",
+        "ring_4_pcaob_auditors_and_valuation_agents",
+        "ring_5_foia_public_pension_lps_and_consultants",
+        "ring_6_indenture_trustees_rating_agencies_and_counsel"
+      ],
+      "properties": {
+        "ring_1_primary_targets_and_sponsors": { "type": "array", "minItems": 4, "items": { "type": "string" } },
+        "ring_2_public_bdc_co_lenders": { "type": "array", "minItems": 4, "items": { "type": "string" } },
+        "ring_3_insurance_and_bermuda_sidecars": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+        "ring_4_pcaob_auditors_and_valuation_agents": { "type": "array", "minItems": 4, "items": { "type": "string" } },
+        "ring_5_foia_public_pension_lps_and_consultants": { "type": "array", "minItems": 4, "items": { "type": "string" } },
+        "ring_6_indenture_trustees_rating_agencies_and_counsel": { "type": "array", "minItems": 4, "items": { "type": "string" } }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event", "capital_structure_impact"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event": { "type": "string" },
+          "capital_structure_impact": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "scenario_recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ev_usd_m", "t1_cents", "t2_cents", "t3_cents", "t4_cents", "common_residual_usd_m"],
+      "properties": {
+        "ev_usd_m": { "type": "number" },
+        "t1_cents": { "type": "number", "minimum": 0, "maximum": 100 },
+        "t2_cents": { "type": "number", "minimum": 0, "maximum": 100 },
+        "t3_cents": { "type": "number", "minimum": 0, "maximum": 100 },
+        "t4_cents": { "type": "number", "minimum": 0, "maximum": 100 },
+        "common_residual_usd_m": { "type": "number", "minimum": 0 }
+      }
+    },
+    "zugzwang_payoff_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sigma_market_open_weight_rival_release",
+        "sigma_tort_801d2_party_opponent_claim",
+        "sigma_state_sherman_1_and_first_amendment_review",
+        "worst_case_usd_m"
+      ],
+      "properties": {
+        "sigma_market_open_weight_rival_release": { "type": "number", "maximum": 0 },
+        "sigma_tort_801d2_party_opponent_claim": { "type": "number", "maximum": 0 },
+        "sigma_state_sherman_1_and_first_amendment_review": { "type": "number", "maximum": 0 },
+        "worst_case_usd_m": { "type": "number", "exclusiveMaximum": 0 }
+      }
+    }
+  }
+}

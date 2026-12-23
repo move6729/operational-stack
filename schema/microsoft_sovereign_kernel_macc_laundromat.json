@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:microsoft_sovereign_kernel_macc_laundromat.json",
+  "title": "OPSTACK bundle schema: SPEC-MICROSOFT-SOVEREIGN-KERNEL-MACC-KICKBACK-LAUNDROMAT-AND-DUAL-COMPULSION-v1.0",
+  "description": "Validates the 4-file bundle instance for the Microsoft sovereign kernel / Azure MACC CISO asymmetric equity-inducement and commitment-retirement forensic corpus: 6-Ring entity and instrument IDs, locked constants and outputs, catalyst calendar, deterministic debt and claim stack table, and the 6-custodian Rule 45 third-party subpoena schedule (neutral third-party record-holders not accused of wrongdoing; objective primary records specified to test H_0 safe-harbor compliance vs. H_1 accounting or regulatory variances without alleging un-adjudicated crimes).",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "deterministic_debt_and_claim_stack_table",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-MICROSOFT-SOVEREIGN-KERNEL-MACC-KICKBACK-LAUNDROMAT-AND-DUAL-COMPULSION-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_primary_targets_and_foreign_rd_hubs",
+        "ring_2_wave2_vc_syndicates_and_sidecar_spvs",
+        "ring_3_enterprise_cloud_and_acquirer_counterparties",
+        "ring_4_pcaob_auditors_cap_table_and_fund_admin_custodians",
+        "ring_5_sovereign_contracting_and_compliance_saas_custodians",
+        "ring_6_edge_network_and_enforcement_dockets"
+      ],
+      "properties": {
+        "ring_1_primary_targets_and_foreign_rd_hubs": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_2_wave2_vc_syndicates_and_sidecar_spvs": {
+          "type": "array",
+          "minItems": 5,
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_3_enterprise_cloud_and_acquirer_counterparties": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_4_pcaob_auditors_cap_table_and_fund_admin_custodians": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_5_sovereign_contracting_and_compliance_saas_custodians": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_6_edge_network_and_enforcement_dockets": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/entity" }
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "$ref": "#/$defs/locked_constants_and_outputs"
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 7,
+      "items": { "$ref": "#/$defs/catalyst" }
+    },
+    "deterministic_debt_and_claim_stack_table": {
+      "type": "array",
+      "minItems": 5,
+      "items": { "$ref": "#/$defs/tranche" }
+    },
+    "subpoena_targets": {
+      "description": "Neutral-Custodian & Bilateral Hypothesis-Testing Scope Note: Named Ring 3-6 custodians (Carta, Shareworks, Citco, SS&C, Standish, Workday, ServiceNow, NAVEX, Deloitte & Touche LLP, Cloudflare, Akamai, CISA, DISA) are neutral third-party record-holders not accused of wrongdoing; this schedule specifies the objective primary records required to test H_0 safe-harbor compliance against H_1 accounting or regulatory variances without alleging un-adjudicated crimes.",
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": { "$ref": "#/$defs/subpoena_target" }
+    }
+  },
+  "$defs": {
+    "cik": {
+      "type": "string",
+      "pattern": "^\\d{10}$"
+    },
+    "crd": {
+      "type": "string",
+      "pattern": "^\\d{6}$"
+    },
+    "entity": {
+      "type": "object",
+      "required": ["name", "role"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "ticker": { "type": "string" },
+        "cik": { "$ref": "#/$defs/cik" },
+        "crd": { "$ref": "#/$defs/crd" },
+        "pcaob_id": { "type": "string" },
+        "identifiers": { "type": "string" },
+        "role": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": true
+    },
+    "catalyst": {
+      "type": "object",
+      "required": ["date", "event"],
+      "additionalProperties": false,
+      "properties": {
+        "date": { "type": "string", "format": "date" },
+        "event": { "type": "string", "minLength": 1 }
+      }
+    },
+    "tranche": {
+      "type": "object",
+      "required": [
+        "tranche",
+        "principal_or_claim_usd",
+        "seniority",
+        "breakeven_threshold_usd"
+      ],
+      "properties": {
+        "tranche": { "type": "string", "minLength": 1 },
+        "principal_or_claim_usd": { "type": "number", "exclusiveMinimum": 0 },
+        "coupon_or_multiplier": { "type": "string" },
+        "collateral_or_statutory_box": { "type": "string" },
+        "seniority": { "type": "string", "minLength": 1 },
+        "breakeven_threshold_usd": { "type": "number", "exclusiveMinimum": 0 }
+      },
+      "additionalProperties": true
+    },
+    "subpoena_target": {
+      "type": "object",
+      "required": [
+        "target_id",
+        "custodian_and_service_address",
+        "statutory_hook",
+        "schedule_a_request",
+        "privilege_and_5a_bypass",
+        "h0_exoneration_vs_h1_evidentiary_variance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "target_id": {
+          "enum": [
+            "US-CUSTODIAN-1",
+            "US-CUSTODIAN-2",
+            "US-CUSTODIAN-3",
+            "US-CUSTODIAN-4",
+            "US-CUSTODIAN-5",
+            "US-CUSTODIAN-6"
+          ]
+        },
+        "custodian_and_service_address": { "type": "string", "minLength": 1 },
+        "statutory_hook": { "type": "string", "minLength": 1 },
+        "schedule_a_request": { "type": "string", "minLength": 1 },
+        "privilege_and_5a_bypass": { "type": "string", "minLength": 1 },
+        "h0_exoneration_vs_h1_evidentiary_variance": { "type": "string", "minLength": 1 }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "effective_sovereign_custody_score",
+        "sox_404_audit_verification_capacity",
+        "senseir_opacity_index_omega",
+        "senseir_chunk_size_bytes",
+        "senseir_chunks_per_gib",
+        "senseir_1gib_egress_seconds_at_10mbps",
+        "steady_state_active_telemetry_pi",
+        "diagtrack_seville_sample_rate_pct",
+        "sec_total_payment_usd",
+        "combined_2019_sanction_usd",
+        "wave1_herzliya_ma_total_usd",
+        "ciso_total_kickback_payoff_usd",
+        "ciso_kickback_to_salary_ratio",
+        "total_statutory_sanction_and_contract_exposure_usd"
+      ],
+      "properties": {
+        "effective_sovereign_custody_score": { "const": 0.0 },
+        "sox_404_audit_verification_capacity": { "const": 0.0 },
+        "senseir_opacity_index_omega": { "const": 1.0 },
+        "senseir_chunk_size_bytes": { "const": 2400000 },
+        "senseir_chunks_per_gib": { "const": 448 },
+        "senseir_1gib_egress_seconds_at_10mbps": { "const": 860.16 },
+        "steady_state_active_telemetry_pi": { "const": 0.75 },
+        "diagtrack_seville_sample_rate_pct": { "const": 100.0 },
+        "sec_total_payment_usd": { "const": 16565150.92 },
+        "combined_2019_sanction_usd": { "const": 25316945.92 },
+        "wave1_herzliya_ma_total_usd": { "const": 935000000.0 },
+        "ciso_total_kickback_payoff_usd": { "const": 4050000.0 },
+        "ciso_kickback_to_salary_ratio": { "const": 9.0 },
+        "total_statutory_sanction_and_contract_exposure_usd": { "const": 33300000000.0 }
+      },
+      "additionalProperties": true
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:anthropic_concord_libgen_scienter_and_dno_waterfall_audit.json",
+  "title": "Anthropic Concord / LibGen Scienter and D&O Waterfall Audit Bundle",
+  "description": "Validates the locked constants (including the $33,242.0M commercial API revenue baseline and 2-prong CCS Recitation Paradox & Synthetic Distillation gate), three-docket discovery collisions, actor attribution, unified 6-ring security-master index, 12-date ISO catalyst calendar (including 2020-07-01), 12 verbatim primary-record quotes (QUOTE-01..QUOTE-12, zero elisions), and 5 non-deposition statutory predicates (PREDICATE-1..PREDICATE-5). RFA No. 13 is Amodei and Mann's Nov. 2, 2026 admission that in June 2021 at Anthropic, Amodei discussed with Mann and approved obtaining LibGen by torrenting (Concord II TAC ¶ 92 & n.33-34).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_specification",
+    "locked_constants_and_outputs",
+    "ccs_recitation_paradox_and_distillation_trap",
+    "three_docket_discovery_collisions",
+    "actor_attribution_matrix",
+    "entity_and_instrument_ids",
+    "tranche_waterfall",
+    "catalyst_calendar",
+    "verbatim_quotes",
+    "statutory_predicates",
+    "rfa_no_13_attribution",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-ANTHROPIC-CONCORD-LIBGEN-SCIENTER-AND-DNO-WATERFALL-AUDIT-v1.0"
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "libgen_books",
+        "pilimi_books",
+        "books3_books",
+        "total_shadow_library_books",
+        "commercial_api_revenue_musd",
+        "ccs_libgen_hash_corpus_books",
+        "ccs_recitation_paradox_two_prong_gate",
+        "concord_ii_torrent_works",
+        "concord_ii_scrape_works",
+        "concord_ii_total_works",
+        "concord_ii_torrent_exposure_musd",
+        "concord_ii_scrape_exposure_musd",
+        "concord_ii_total_exposure_musd",
+        "concord_i_works",
+        "concord_i_exposure_musd",
+        "elvis_works",
+        "elvis_exposure_musd",
+        "bartz_settlement_musd",
+        "bartz_eligible_works",
+        "bartz_claimed_works",
+        "bartz_fee_usd",
+        "bartz_first_distribution_usd",
+        "bartz_final_ipo_tranche_musd",
+        "total_direct_exposure_musd",
+        "evaded_acquisition_cost_musd",
+        "piracy_multiplier",
+        "bartz_concord_ii_torrent_multiplier",
+        "bartz_rule_60b3_gross_ceiling_musd",
+        "bartz_rule_60b3_net_incremental_musd",
+        "bayes_prior",
+        "bayes_combined_lr",
+        "bayes_posterior_odds",
+        "bayes_posterior_scienter",
+        "dno_uninsured_personal_deficit_musd"
+      ],
+      "properties": {
+        "libgen_books": {"const": 5000000},
+        "pilimi_books": {"const": 2000000},
+        "books3_books": {"const": 196640},
+        "total_shadow_library_books": {"const": 7196640},
+        "commercial_api_revenue_musd": {"const": 33242.00},
+        "ccs_libgen_hash_corpus_books": {"const": 5000000},
+        "ccs_recitation_paradox_two_prong_gate": {"const": true},
+        "concord_ii_torrent_works": {"const": 714},
+        "concord_ii_scrape_works": {"const": 20517},
+        "concord_ii_total_works": {"const": 21231},
+        "concord_ii_torrent_exposure_musd": {"const": 107.10},
+        "concord_ii_scrape_exposure_musd": {"const": 3077.55},
+        "concord_ii_total_exposure_musd": {"const": 3184.65},
+        "concord_i_works": {"const": 499},
+        "concord_i_exposure_musd": {"const": 74.85},
+        "elvis_works": {"const": 274},
+        "elvis_exposure_musd": {"const": 41.10},
+        "bartz_settlement_musd": {"const": 1500.00},
+        "bartz_eligible_works": {"const": 482460},
+        "bartz_claimed_works": {"const": 449731},
+        "bartz_fee_usd": {"const": 101561111},
+        "bartz_first_distribution_usd": {"const": 2203.56},
+        "bartz_final_ipo_tranche_musd": {"const": 450.00},
+        "total_direct_exposure_musd": {"const": 4800.60},
+        "evaded_acquisition_cost_musd": {"const": 100.00},
+        "piracy_multiplier": {"const": 48.006},
+        "bartz_concord_ii_torrent_multiplier": {"const": 16.071},
+        "bartz_rule_60b3_gross_ceiling_musd": {"const": 67459.65},
+        "bartz_rule_60b3_net_incremental_musd": {"const": 65959.65},
+        "bayes_prior": {"const": 0.15},
+        "bayes_combined_lr": {"const": 108000.0},
+        "bayes_posterior_odds": {"const": 19058.823529},
+        "bayes_posterior_scienter": {"const": 0.99994753},
+        "dno_uninsured_personal_deficit_musd": {"const": -107.10}
+      }
+    },
+    "ccs_recitation_paradox_and_distillation_trap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commercial_api_revenue_musd",
+        "ccs_libgen_hash_corpus_books",
+        "prong_a_synthetic_distillation_or_weight_encoding",
+        "prong_b_commercial_guardrail_exploitation",
+        "ccs_recitation_paradox_two_prong_gate",
+        "triggered_rule_60b3_gross_vacatur_musd",
+        "triggered_rule_60b3_net_vacatur_musd"
+      ],
+      "properties": {
+        "commercial_api_revenue_musd": {"const": 33242.00},
+        "ccs_libgen_hash_corpus_books": {"const": 5000000},
+        "prong_a_synthetic_distillation_or_weight_encoding": {"const": true},
+        "prong_b_commercial_guardrail_exploitation": {"const": true},
+        "ccs_recitation_paradox_two_prong_gate": {"const": true},
+        "triggered_rule_60b3_gross_vacatur_musd": {"const": 67459.65},
+        "triggered_rule_60b3_net_vacatur_musd": {"const": 65959.65}
+      }
+    },
+    "three_docket_discovery_collisions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "concord_i_discovery_concealment",
+        "mann_bartz_deposition_seal",
+        "post_ipo_unsealing_lag",
+        "rfa13_to_s1a_amendment_lag",
+        "rfa13_to_mtd_hearing_lag"
+      ],
+      "properties": {
+        "concord_i_discovery_concealment": {"allOf": [{"$ref": "#/$defs/interval"},
+          {"properties": {"start_date": {"const": "2023-10-18"}, "end_date": {"const": "2025-07-17"}, "days": {"const": 638}, "months": {"const": 21}}, "required": ["months"]}]},
+        "mann_bartz_deposition_seal": {"allOf": [{"$ref": "#/$defs/interval"},
+          {"properties": {"start_date": {"const": "2025-08-18"}, "end_date": {"const": "2026-11-30"}, "days": {"const": 469}}}]},
+        "post_ipo_unsealing_lag": {"allOf": [{"$ref": "#/$defs/interval"},
+          {"properties": {"start_date": {"const": "2026-11-19"}, "end_date": {"const": "2026-11-30"}, "days": {"const": 11}}}]},
+        "rfa13_to_s1a_amendment_lag": {"allOf": [{"$ref": "#/$defs/interval"},
+          {"properties": {"start_date": {"const": "2026-11-02"}, "end_date": {"const": "2026-11-02"}, "days": {"const": 0}}}]},
+        "rfa13_to_mtd_hearing_lag": {"allOf": [{"$ref": "#/$defs/interval"},
+          {"properties": {"start_date": {"const": "2026-11-02"}, "end_date": {"const": "2026-11-04"}, "days": {"const": 2}, "hours": {"const": 48}}, "required": ["hours"]}]}
+      }
+    },
+    "actor_attribution_matrix": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["actor", "role", "docket", "documentary_vector", "h0_baseline", "h1_falsifier"],
+        "properties": {
+          "actor": {"type": "string", "minLength": 1},
+          "role": {"type": "string", "minLength": 1},
+          "docket": {"type": "string", "minLength": 1},
+          "documentary_vector": {"type": "string", "minLength": 1},
+          "h0_baseline": {"type": "string", "minLength": 1},
+          "h1_falsifier": {"type": "string", "minLength": 1},
+          "likelihood_ratio": {"type": "number", "exclusiveMinimum": 0}
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "description": "Unified 6-ring security master. Ring 1 primary target Anthropic PBC: RFA No. 13 is Amodei and Mann's Nov. 2, 2026 admission that in June 2021 at Anthropic, Amodei discussed with Mann and approved obtaining LibGen by torrenting (TAC ¶ 92 & n.33-34).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_primary_target_gp_sponsor",
+        "ring_2_bdc_co_lenders_credit_funds",
+        "ring_3_insurance_and_bermuda_sidecars",
+        "ring_4_auditors_valuation_agents_admins",
+        "ring_5_pension_lps_swfs_gatekeepers",
+        "ring_6_trustees_agents_raters_counsel"
+      ],
+      "properties": {
+        "ring_1_primary_target_gp_sponsor": {"$ref": "#/$defs/ring"},
+        "ring_2_bdc_co_lenders_credit_funds": {"$ref": "#/$defs/ring"},
+        "ring_3_insurance_and_bermuda_sidecars": {"$ref": "#/$defs/ring"},
+        "ring_4_auditors_valuation_agents_admins": {"$ref": "#/$defs/ring"},
+        "ring_5_pension_lps_swfs_gatekeepers": {"$ref": "#/$defs/ring"},
+        "ring_6_trustees_agents_raters_counsel": {"$ref": "#/$defs/ring"}
+      }
+    },
+    "tranche_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_stack_musd", "tranches", "test_vectors"],
+      "properties": {
+        "total_stack_musd": {"const": 420966.60},
+        "tranches": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "prefixItems": [
+            {"$ref": "#/$defs/tranche_t1"},
+            {"$ref": "#/$defs/tranche_t2"},
+            {"$ref": "#/$defs/tranche_t3"},
+            {"$ref": "#/$defs/tranche_t4"},
+            {"$ref": "#/$defs/tranche_t5"}
+          ],
+          "items": false
+        },
+        "test_vectors": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ev_musd", "recoveries"],
+            "properties": {
+              "ev_musd": {"type": "number", "minimum": 0},
+              "recoveries": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["T1", "T2", "T3", "T4", "T5"],
+                "properties": {
+                  "T1": {"$ref": "#/$defs/recovery"},
+                  "T2": {"$ref": "#/$defs/recovery"},
+                  "T3": {"$ref": "#/$defs/recovery"},
+                  "T4": {"$ref": "#/$defs/recovery"},
+                  "T5": {"$ref": "#/$defs/recovery"}
+                }
+              },
+              "residual_musd": {"type": "number", "minimum": 0}
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "description": "Unified 12-date ISO catalyst calendar matching Spec § 6.7; includes 2020-07-01 (Amodei Books1/Books2 LibGen renaming cover-up inquiry).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "event", "docket_or_filing"],
+        "properties": {
+          "date": {"$ref": "#/$defs/iso_date"},
+          "event": {"type": "string", "minLength": 1},
+          "docket_or_filing": {"type": "string", "minLength": 1},
+          "category": {
+            "enum": ["hearing", "deposition", "filing", "ipo", "settlement", "discovery", "maturity", "cure"]
+          }
+        }
+      }
+    },
+    "verbatim_quotes": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "description": "QUOTE-01..QUOTE-12 verbatim primary-record quotes with zero '...' elisions.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["speaker_or_source", "pin_cite", "text"],
+        "properties": {
+          "speaker_or_source": {"type": "string", "minLength": 1},
+          "pin_cite": {"type": "string", "minLength": 1},
+          "text": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "statutory_predicates": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "description": "Five non-deposition statutory predicates PREDICATE-1..PREDICATE-5.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["predicate_id", "statute", "mechanism_descriptor", "pin_cite"],
+        "properties": {
+          "predicate_id": {"enum": ["PREDICATE-1", "PREDICATE-2", "PREDICATE-3", "PREDICATE-4", "PREDICATE-5"]},
+          "statute": {"type": "string", "minLength": 1},
+          "mechanism_descriptor": {"type": "string", "minLength": 1},
+          "pin_cite": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "rfa_no_13_attribution": {"const": "RFA No. 13: Dario Amodei and Benjamin Mann's November 2, 2026 admission that in June 2021 at Anthropic, Amodei discussed with Mann and approved obtaining LibGen by torrenting (Concord II TAC ECF No. 147 ¶ 92 & nn.33-34)."},
+    "subpoena_targets": {"type":"array","minItems":4,"maxItems":5,"items":{"type":"object","additionalProperties":false,"required":["custodian_and_join_keys","statutory_hook","schedule_a_native_esi","privilege_and_fifth_amendment","h0_h1_falsification"],"properties":{"custodian_and_join_keys":{"type":"string","minLength":1},"statutory_hook":{"type":"string","minLength":1},"schedule_a_native_esi":{"type":"string","minLength":1},"privilege_and_fifth_amendment":{"type":"string","minLength":1},"h0_h1_falsification":{"type":"string","minLength":1}}}}
+  },
+  "$defs": {
+    "iso_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "interval": {
+      "type": "object",
+      "required": ["start_date", "end_date", "days"],
+      "properties": {
+        "start_date": {"$ref": "#/$defs/iso_date"}, "end_date": {"$ref": "#/$defs/iso_date"},
+        "days": {"type": "integer", "minimum": 0}, "months": {"type": "integer", "minimum": 0},
+        "hours": {"type": "integer", "minimum": 0}, "docket_or_filing": {"type": "string"}
+      }
+    },
+    "identifier_record": {
+      "type": "object",
+      "required": ["legal_name", "role"],
+      "properties": {
+        "legal_name": {"type": "string", "minLength": 1},
+        "role": {"type": "string", "minLength": 1},
+        "ticker": {"type": "string", "pattern": "^[A-Z]{1,5}([.-][A-Z])?$"},
+        "cik": {"type": "string", "pattern": "^[0-9]{10}$"},
+        "crd": {"type": "string", "pattern": "^[0-9]{3,7}$"},
+        "sec_file_number": {"type": "string", "pattern": "^(801|802|333|001)-[0-9]{5,6}$"},
+        "pcaob_firm_id": {"type": "string", "pattern": "^[0-9]{1,4}$"},
+        "naic_code": {"type": "string", "pattern": "^[0-9]{5}$"},
+        "court_dockets": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "registry_verified": {"type": "boolean"}
+      }
+    },
+    "ring": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/identifier_record"}
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paid_musd", "cents_on_dollar"],
+      "properties": {
+        "paid_musd": {"type": "number", "minimum": 0},
+        "cents_on_dollar": {"type": "number", "minimum": 0, "maximum": 100}
+      }
+    },
+    "tranche_base": {
+      "type": "object",
+      "required": ["code", "name", "principal_musd", "seniority", "collateral_or_guarantor_box", "breakeven_ev_musd"],
+      "properties": {
+        "code": {"type": "string"}, "name": {"type": "string"},
+        "principal_musd": {"type": "number", "exclusiveMinimum": 0}, "coupon_or_pik": {"type": "string"},
+        "collateral_or_guarantor_box": {"type": "string", "minLength": 1},
+        "seniority": {"type": "integer", "minimum": 1, "maximum": 5},
+        "breakeven_ev_musd": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "tranche_t1": {"allOf": [{"$ref": "#/$defs/tranche_base"}, {"properties": {"code": {"const": "T1"}, "principal_musd": {"const": 69800.00}, "seniority": {"const": 1}, "breakeven_ev_musd": {"const": 69800.00}}}]},
+    "tranche_t2": {"allOf": [{"$ref": "#/$defs/tranche_base"}, {"properties": {"code": {"const": "T2"}, "principal_musd": {"const": 450.00}, "seniority": {"const": 2}, "breakeven_ev_musd": {"const": 70250.00}}}]},
+    "tranche_t3": {"allOf": [{"$ref": "#/$defs/tranche_base"}, {"properties": {"code": {"const": "T3"}, "principal_musd": {"const": 3300.60}, "seniority": {"const": 3}, "breakeven_ev_musd": {"const": 73550.60}}}]},
+    "tranche_t4": {"allOf": [{"$ref": "#/$defs/tranche_base"}, {"properties": {"code": {"const": "T4"}, "principal_musd": {"const": 266076.00}, "seniority": {"const": 4}, "breakeven_ev_musd": {"const": 339626.60}}}]},
+    "tranche_t5": {"allOf": [{"$ref": "#/$defs/tranche_base"}, {"properties": {"code": {"const": "T5"}, "principal_musd": {"const": 81340.00}, "seniority": {"const": 5}, "breakeven_ev_musd": {"const": 420966.60}}}]}
+  }
+}

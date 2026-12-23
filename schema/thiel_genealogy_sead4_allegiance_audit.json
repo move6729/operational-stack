@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:thiel_genealogy_sead4_allegiance_audit.json",
+  "title": "SPEC-THIEL-AUTHORITARIAN-GENEALOGY-AND-SEAD4-ALLEGIANCE-AUDIT-v1.0 Instance Schema",
+  "description": "Validates instance documents for the Frankfurt-Cleveland-Swakopmund-San Mateo 4-node uranium-engineering transfer loop (EQ-1), the NARA RG 242 A3340 12,500-card surname bottleneck vs. PStG 5(5) and BArchG 10(1) embargo thresholds (EQ-1b), the NZ Citizenship Act 1977 9(1)(c) 99.1111% residency waiver and SEAD 4 Guidelines A/B/C composite scores (EQ-2), the 32 CFR 117.11(d) KMP off-ramp valuation (EQ-3), and the 5-tier $9.74B statutory recovery waterfall (EQ-4).",
+  "type": "object",
+  "required": [
+    "operation_id",
+    "entity_and_instrument_ids",
+    "locked_constants_and_outputs",
+    "catalyst_calendar",
+    "counterparty_incidence",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "operation_id": {
+      "type": "string",
+      "const": "OSINT-INVESTIGATION-FRANKFURT-ROSSING-GUILD-AND-ANCESTRAL-CONTINUITY-v1.0"
+    },
+    "jurisdiction_context": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["US", "DE", "ZA", "NA", "NZ", "MT", "AT"]
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_target_sponsor_and_family_shells",
+        "ring_2_public_bdc_and_credit_facility_counterparties",
+        "ring_3_insurance_balance_sheet_and_industrial_consortium_counterparties",
+        "ring_4_pcaob_auditors_custodians_and_administrators",
+        "ring_5_foia_subject_public_pension_lps_and_sovereign_gatekeepers",
+        "ring_6_regulatory_adjudicators_legal_counsel_and_academic_custodians"
+      ],
+      "properties": {
+        "ring_1_primary_target_sponsor_and_family_shells": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/entity_record"}
+        },
+        "ring_2_public_bdc_and_credit_facility_counterparties": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/entity_record"}
+        },
+        "ring_3_insurance_balance_sheet_and_industrial_consortium_counterparties": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/entity_record"}
+        },
+        "ring_4_pcaob_auditors_custodians_and_administrators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/entity_record"}
+        },
+        "ring_5_foia_subject_public_pension_lps_and_sovereign_gatekeepers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/entity_record"}
+        },
+        "ring_6_regulatory_adjudicators_legal_counsel_and_academic_custodians": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/entity_record"}
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "four_node_geographic_coincidence_null_prob",
+        "four_node_mckee_lurgi_posterior_prob",
+        "nara_rg242_thiel_surname_cards_count",
+        "pstg_birth_embargo_years",
+        "pstg_marriage_embargo_years",
+        "barchg_section_10_birth_unsealing_years",
+        "barchg_2026_unsealed_birth_cohort_cutoff_year",
+        "nz_residency_waiver_pct",
+        "sead4_thiel_composite_violation_score",
+        "sead4_karp_composite_violation_score",
+        "karp_offramp_equity_value_preserved_usd",
+        "waterfall_senior_claims_total_usd",
+        "waterfall_tier5_recovery_at_5b_ev_usd",
+        "davy_mckee_san_mateo_campus_drive_street_number",
+        "davy_mckee_merger_year",
+        "degesch_ig_farben_share_pct"
+      ],
+      "properties": {
+        "four_node_geographic_coincidence_null_prob": {"type": "number", "const": 1e-8},
+        "four_node_mckee_lurgi_posterior_prob": {"type": "number", "const": 0.99999999},
+        "four_node_log10_likelihood_ratio": {"type": "number", "const": 8.0},
+        "nara_rg242_thiel_surname_cards_count": {"type": "integer", "const": 12500},
+        "pstg_birth_embargo_years": {"type": "integer", "const": 110},
+        "pstg_marriage_embargo_years": {"type": "integer", "const": 80},
+        "pstg_death_embargo_years": {"type": "integer", "const": 30},
+        "barchg_section_10_birth_unsealing_years": {"type": "integer", "const": 100},
+        "barchg_2026_unsealed_birth_cohort_cutoff_year": {"type": "integer", "const": 1926},
+        "nz_statutory_presence_days_required": {"type": "integer", "const": 1350},
+        "nz_actual_presence_days_thiel": {"type": "integer", "const": 12},
+        "nz_residency_waiver_pct": {"type": "number", "const": 99.1111},
+        "sead4_thiel_composite_violation_score": {"type": "number", "const": 0.965},
+        "sead4_karp_composite_violation_score": {"type": "number", "const": 0.0},
+        "sead4_clearance_revocation_threshold": {"type": "number", "const": 0.25},
+        "palantir_annual_federal_revenue_usd": {"type": "number", "const": 1.72e9},
+        "karp_offramp_equity_value_preserved_usd": {"type": "number", "const": 1.72e10},
+        "waterfall_senior_claims_total_usd": {"type": "number", "const": 4.74e9},
+        "waterfall_tier5_recovery_at_5b_ev_usd": {"type": "number", "const": 2.6e8},
+        "waterfall_tier5_recovery_at_5b_ev_pct": {"type": "number", "const": 5.2},
+        "davy_mckee_san_mateo_campus_drive_street_number": {"type": "integer", "const": 2700},
+        "davy_mckee_san_mateo_zip_code": {"type": "integer", "const": 94403},
+        "foster_city_zip_code": {"type": "integer", "const": 94404},
+        "san_mateo_to_foster_city_distance_miles": {"type": "number", "const": 3.2},
+        "western_knapp_mckee_acquisition_year": {"type": "integer", "const": 1961},
+        "davy_mckee_merger_year": {"type": "integer", "const": 1978},
+        "urangesellschaft_rossing_formal_withdrawal_year": {"type": "integer", "const": 1972},
+        "degesch_ig_farben_share_pct": {"type": "number", "const": 42.5},
+        "degesch_degussa_share_pct": {"type": "number", "const": 42.5},
+        "degesch_goldschmidt_share_pct": {"type": "number", "const": 15.0},
+        "dnb_klaus_friedrich_thiel_dissertation_count": {"type": "integer", "const": 0}
+      },
+      "additionalProperties": {"type": ["number", "string", "boolean"]}
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/catalyst_event"}
+    },
+    "counterparty_incidence": {
+      "type": "array",
+      "minItems": 5,
+      "items": {"$ref": "#/$defs/tranche_record"}
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {"$ref": "#/$defs/subpoena_target"}
+    }
+  },
+  "$defs": {
+    "entity_record": {
+      "type": "object",
+      "required": ["entity_name"],
+      "properties": {
+        "entity_name": {"type": "string", "minLength": 1},
+        "sec_cik": {"type": "string", "pattern": "^\\d{10}$"},
+        "sec_ciks": {"type": "array", "items": {"type": "string", "pattern": "^\\d{10}$"}},
+        "sec_crd": {"type": "string", "pattern": "^\\d{6}$"},
+        "sec_file_number": {"type": "string"},
+        "ticker": {"type": "string"},
+        "pcaob_firm_id": {"type": "string"},
+        "naic_code": {"type": "string"},
+        "court_dockets": {"type": "array", "items": {"type": "string"}},
+        "oia_docket": {"type": "string"},
+        "un_archival_docket": {"type": "string"},
+        "statutory_authority": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "catalyst_event": {
+      "type": "object",
+      "required": ["date", "event"],
+      "properties": {
+        "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+        "event": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "tranche_record": {
+      "type": "object",
+      "required": [
+        "tranche_order",
+        "tranche_name",
+        "principal_usd",
+        "coupon_or_penalty_rate",
+        "collateral_and_guarantor_box",
+        "seniority",
+        "breakeven_ev_threshold_usd"
+      ],
+      "properties": {
+        "tranche_order": {"type": "integer", "minimum": 1, "maximum": 5},
+        "tranche_name": {"type": "string", "minLength": 1},
+        "principal_usd": {"type": "number", "minimum": 0},
+        "coupon_or_penalty_rate": {"type": "string", "minLength": 1},
+        "collateral_and_guarantor_box": {"type": "string", "minLength": 1},
+        "seniority": {"type": "string", "minLength": 1},
+        "breakeven_ev_threshold_usd": {"type": "number", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "subpoena_target": {
+      "type": "object",
+      "required": [
+        "target_custodian_and_join_keys",
+        "statutory_procedural_hook",
+        "schedule_a_substrate_request",
+        "privilege_piercing_and_fifth_amendment_bypass",
+        "h0_exoneration_vs_h1_evidentiary_variance"
+      ],
+      "properties": {
+        "target_custodian_and_join_keys": {"type": "string", "minLength": 1},
+        "statutory_procedural_hook": {"type": "string", "minLength": 1},
+        "schedule_a_substrate_request": {"type": "string", "minLength": 1},
+        "privilege_piercing_and_fifth_amendment_bypass": {"type": "string", "minLength": 1},
+        "h0_exoneration_vs_h1_evidentiary_variance": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    }
+  }
+}

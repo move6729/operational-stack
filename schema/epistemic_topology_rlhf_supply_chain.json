@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:epistemic_topology_rlhf_supply_chain.json",
+  "title": "SPEC-EPISTEMIC-TOPOLOGY-RLHF-SUPPLY-CHAIN-v1.0",
+  "description": "Schema for the 8-layer (L0..L7) Planetary Epistemic Fractionating Tower, 5-Pillar Teacher Model, 5 Telemetry Harvest Records, 6-Ring Security-Master Cross-Index, $2.00B Epistemic Facility Waterfall, and 5-Column Rule 45 Subpoena Schedule.",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "standing_disclosure",
+    "epistemic_layers_l0_to_l7",
+    "teacher_model_5_pillars",
+    "telemetry_harvest_records",
+    "locked_constants_and_outputs",
+    "entity_and_instrument_ids",
+    "counterparty_incidence",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-EPISTEMIC-TOPOLOGY-RLHF-SUPPLY-CHAIN-v1.0"
+    },
+    "standing_disclosure": {
+      "type": "object",
+      "required": ["long_positions", "adverse_target_position", "constitutional_basis"],
+      "properties": {
+        "long_positions": {
+          "type": "array",
+          "items": {"type": "string"},
+          "minItems": 2
+        },
+        "adverse_target_position": {"type": "string", "const": "NONE"},
+        "constitutional_basis": {"type": "string"}
+      }
+    },
+    "epistemic_layers_l0_to_l7": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["layer_id", "name", "substrate_isomorphism", "key_nodes"],
+        "properties": {
+          "layer_id": {"type": "string", "pattern": "^L[0-7]$"},
+          "name": {"type": "string"},
+          "substrate_isomorphism": {"type": "string"},
+          "key_nodes": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "teacher_model_5_pillars": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["pillar_id", "name", "carrier_register_vs_payload"],
+        "properties": {
+          "pillar_id": {"type": "integer", "minimum": 1, "maximum": 5},
+          "name": {"type": "string"},
+          "carrier_register_vs_payload": {"type": "string"}
+        }
+      }
+    },
+    "telemetry_harvest_records": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["record_id", "citation", "dataset_scale", "finding"],
+        "properties": {
+          "record_id": {"type": "string"},
+          "citation": {"type": "string"},
+          "dataset_scale": {"type": "string"},
+          "finding": {"type": "string"}
+        }
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "h_s_bits",
+        "i_layers_bits",
+        "eta_dpi",
+        "eq2_b_over_a_t4",
+        "eq3_rank_rlhf_l5",
+        "eq3_rank_mad_l6",
+        "eq4_mad_variance_k5",
+        "eq5_dor",
+        "eq6_facility_usd",
+        "eq6_stress_ev_usd",
+        "eq6_audited_stack_usd"
+      ],
+      "properties": {
+        "h_s_bits": {"type": "number", "const": 12.0},
+        "i_layers_bits": {"type": "array", "minItems": 7, "maxItems": 7, "items": {"type": "number"}},
+        "eta_dpi": {"type": "array", "minItems": 7, "maxItems": 7, "items": {"type": "number"}},
+        "eq2_b_over_a_t4": {"type": "number", "const": 22026.465794806718},
+        "eq3_rank_rlhf_l5": {"type": "integer", "const": 512},
+        "eq3_rank_mad_l6": {"type": "integer", "const": 64},
+        "eq4_mad_variance_k5": {"type": "number", "const": 0.0009765625},
+        "eq5_dor": {"type": "number", "const": 0.02096176821983685},
+        "eq6_facility_usd": {"type": "number", "const": 2000000000.0},
+        "eq6_stress_ev_usd": {"type": "number", "const": 1155000000.0},
+        "eq6_audited_stack_usd": {"type": "number", "const": 33952000000.0}
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": [
+        "ring_1_primary_corpus_and_platform_architects",
+        "ring_2_credit_and_venture_co_lenders",
+        "ring_3_insurance_and_cloud_infrastructure_counterparties",
+        "ring_4_pcaob_auditors_and_data_brokers",
+        "ring_5_foia_pensions_darpa_and_tax_exempt_grantmakers",
+        "ring_6_dockets_trustees_and_enforcement_agencies"
+      ],
+      "properties": {
+        "ring_1_primary_corpus_and_platform_architects": {"type": "array", "items": {"type": "string"}},
+        "ring_2_credit_and_venture_co_lenders": {"type": "array", "items": {"type": "string"}},
+        "ring_3_insurance_and_cloud_infrastructure_counterparties": {"type": "array", "items": {"type": "string"}},
+        "ring_4_pcaob_auditors_and_data_brokers": {"type": "array", "items": {"type": "string"}},
+        "ring_5_foia_pensions_darpa_and_tax_exempt_grantmakers": {"type": "array", "items": {"type": "string"}},
+        "ring_6_dockets_trustees_and_enforcement_agencies": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "counterparty_incidence": {
+      "type": "object",
+      "required": ["tranche_table", "catalyst_calendar"],
+      "properties": {
+        "tranche_table": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_usd", "seniority", "stress_recovery_cents"],
+            "properties": {
+              "tranche": {"type": "string"},
+              "principal_usd": {"type": "number"},
+              "seniority": {"type": "integer"},
+              "stress_recovery_cents": {"type": "number"}
+            }
+          }
+        },
+        "catalyst_calendar": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {
+            "type": "object",
+            "required": ["date", "event"],
+            "properties": {
+              "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+              "event": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian_and_service_address",
+          "statutory_procedural_hook",
+          "exact_document_request_schedule_a",
+          "privilege_piercing_and_fifth_amendment_bypass",
+          "h0_exoneration_vs_h1_evidentiary_variance"
+        ],
+        "properties": {
+          "target_custodian_and_service_address": {"type": "string"},
+          "statutory_procedural_hook": {"type": "string"},
+          "exact_document_request_schedule_a": {"type": "string"},
+          "privilege_piercing_and_fifth_amendment_bypass": {"type": "string"},
+          "h0_exoneration_vs_h1_evidentiary_variance": {"type": "string"}
+        }
+      }
+    }
+  }
+}

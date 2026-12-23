@@ -1,0 +1,327 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:safe_ai_act_constitutional_nullity_and_cartel_capture.json",
+  "title": "SAFE AI Act Constitutional Nullity and Cartel Capture — Locked Constants",
+  "description": "Machine-readable locked constants for SPEC-SAFE-AI-ACT-CONSTITUTIONAL-NULLITY-AND-CARTEL-CAPTURE-v1.0. Validates the Turn 1 architecture-AST constants document: statutory thresholds, LDA quarterly lobbying series, EA nonprofit ring FY2024 revenue, Anthropic S1 encumbrance metrics, the compliance-burden / Title VIII NPV model, the hyperscaler agency-wedge model, and the 4-tranche $67.0B frontier AI capital stack waterfall.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "canonical_specification",
+    "safe_ai_draft_release_date",
+    "safe_ai_draft_page_count",
+    "statutory_thresholds",
+    "lda_quarterly_series",
+    "ea_nonprofit_ring_fy2024",
+    "anthropic_s1_metrics",
+    "compliance_and_npv_model",
+    "hyperscaler_wedge_model",
+    "capital_stack_waterfall"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-SAFE-AI-ACT-CONSTITUTIONAL-NULLITY-AND-CARTEL-CAPTURE-v1.0"
+    },
+    "safe_ai_draft_release_date": {
+      "type": "string",
+      "const": "2026-12-02"
+    },
+    "safe_ai_draft_page_count": {
+      "type": "integer",
+      "const": 108
+    },
+    "statutory_thresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "compute_threshold_flops",
+        "primary_developer_spend_threshold_usd",
+        "derived_model_spend_threshold_usd",
+        "title_viii_derived_developer_flop_share_threshold",
+        "title_viii_derived_developer_flop_threshold",
+        "caisi_special_hiring_cap_fte",
+        "caisi_authorized_annual_funding_usd",
+        "caisi_mandatory_unappropriated_annual_floor_usd",
+        "caisi_10yr_mandatory_funding_total_usd",
+        "regulatory_sunset_years_titles_ii_to_vii",
+        "verifier_qualification_gross_negligence_shield_years",
+        "pre_deployment_notice_default_days",
+        "pre_deployment_notice_open_weight_max_days",
+        "adequacy_notice_administrative_halt_max_days",
+        "civil_penalty_tier_1_procedural_daily_usd",
+        "civil_penalty_tier_2_substantive_daily_usd",
+        "civil_penalty_tier_3_willful_daily_usd",
+        "civil_penalty_tier_3_annualized_usd"
+      ],
+      "properties": {
+        "compute_threshold_flops": {"type": "number", "const": 1e26},
+        "primary_developer_spend_threshold_usd": {"type": "number", "const": 100000000.0},
+        "derived_model_spend_threshold_usd": {"type": "number", "const": 10000000.0},
+        "title_viii_derived_developer_flop_share_threshold": {"type": "number", "const": 0.3},
+        "title_viii_derived_developer_flop_threshold": {"type": "number", "const": 3e25},
+        "caisi_special_hiring_cap_fte": {"type": "integer", "const": 500},
+        "caisi_authorized_annual_funding_usd": {"type": "number", "const": 300000000.0},
+        "caisi_mandatory_unappropriated_annual_floor_usd": {"type": "number", "const": 200000000.0},
+        "caisi_10yr_mandatory_funding_total_usd": {"type": "number", "const": 2000000000.0},
+        "regulatory_sunset_years_titles_ii_to_vii": {"type": "integer", "const": 10},
+        "verifier_qualification_gross_negligence_shield_years": {"type": "integer", "const": 5},
+        "pre_deployment_notice_default_days": {"type": "integer", "const": 30},
+        "pre_deployment_notice_open_weight_max_days": {"type": "integer", "const": 60},
+        "adequacy_notice_administrative_halt_max_days": {"type": "integer", "const": 90},
+        "civil_penalty_tier_1_procedural_daily_usd": {"type": "number", "const": 100000.0},
+        "civil_penalty_tier_2_substantive_daily_usd": {"type": "number", "const": 1000000.0},
+        "civil_penalty_tier_3_willful_daily_usd": {"type": "number", "const": 10000000.0},
+        "civil_penalty_tier_3_annualized_usd": {"type": "number", "const": 3650000000.0}
+      }
+    },
+    "lda_quarterly_series": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["anthropic", "openai", "ari", "combined_cumulative_usd", "anthropic_growth_multiple"],
+      "properties": {
+        "anthropic": {
+          "$ref": "#/$defs/lda_series",
+          "properties": {
+            "y2024": {"const": 720000.0},
+            "y2025": {"const": 3120000.0},
+            "y2026_q1_q3": {"const": 5640000.0},
+            "cumulative": {"const": 9480000.0}
+          }
+        },
+        "openai": {
+          "$ref": "#/$defs/lda_series",
+          "properties": {
+            "y2024": {"const": 1760000.0},
+            "y2025": {"const": 3330000.0},
+            "y2026_q1_q3": {"const": 3750000.0},
+            "cumulative": {"const": 8840000.0}
+          }
+        },
+        "ari": {
+          "$ref": "#/$defs/lda_series",
+          "properties": {
+            "y2024": {"const": 700000.0},
+            "y2025": {"const": 1510000.0},
+            "y2026_q1_q3": {"const": 1710000.0},
+            "cumulative": {"const": 3920000.0}
+          }
+        },
+        "combined_cumulative_usd": {"type": "number", "const": 22240000.0},
+        "anthropic_growth_multiple": {"type": "number", "const": 21.1}
+      }
+    },
+    "ea_nonprofit_ring_fy2024": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["organizations", "total_fy2024_recognized_revenue_usd", "total_fy2024_gross_receipts_and_grants_usd"],
+      "properties": {
+        "organizations": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "ein", "fy2024_revenue_usd", "fy2024_gross_receipts_usd"],
+            "properties": {
+              "name": {"type": "string", "enum": ["ARI", "METR", "CAIS", "LawAI"]},
+              "ein": {"type": "integer", "minimum": 100000000, "maximum": 999999999},
+              "fy2024_revenue_usd": {"type": "number", "minimum": 0},
+              "fy2024_gross_receipts_usd": {"type": "integer", "minimum": 0}
+            }
+          }
+        },
+        "total_fy2024_recognized_revenue_usd": {"type": "number", "const": 36971523.0},
+        "total_fy2024_gross_receipts_and_grants_usd": {"type": "number", "const": 56411172.0}
+      }
+    },
+    "anthropic_s1_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "all_in_compute_encumbrance_floor_usd",
+        "all_in_compute_encumbrance_ceiling_usd",
+        "disclosed_5piece_compute_spend_usd",
+        "uncommenced_asc842_leases_usd",
+        "aws_and_purchase_obligations_table_usd",
+        "google_tpu_cloud_total_commitment_floor_usd",
+        "google_tpu_cloud_total_commitment_ceiling_usd",
+        "spacex_ai_gpu_commitment_usd",
+        "spacex_ai_monthly_burn_usd",
+        "amazon_convertible_note_principal_usd",
+        "amazon_convertible_note_fair_value_usd",
+        "holden_karnofsky_anthropic_2025_cash_comp_usd",
+        "anthropic_insider_tender_offer_price_per_share_usd",
+        "anthropic_insider_tender_offer_aggregate_shares",
+        "anthropic_insider_tender_offer_aggregate_proceeds_usd"
+      ],
+      "properties": {
+        "all_in_compute_encumbrance_floor_usd": {"type": "number", "const": 1050100000000.0},
+        "all_in_compute_encumbrance_ceiling_usd": {"type": "number", "const": 1075100000000.0},
+        "disclosed_5piece_compute_spend_usd": {"type": "number", "const": 895400000000.0},
+        "uncommenced_asc842_leases_usd": {"type": "number", "const": 451200000000.0},
+        "aws_and_purchase_obligations_table_usd": {"type": "number", "const": 313800000000.0},
+        "google_tpu_cloud_total_commitment_floor_usd": {"type": "number", "const": 246300000000.0},
+        "google_tpu_cloud_total_commitment_ceiling_usd": {"type": "number", "const": 271300000000.0},
+        "spacex_ai_gpu_commitment_usd": {"type": "number", "const": 120500000000.0},
+        "spacex_ai_monthly_burn_usd": {"type": "number", "const": 3100000000.0},
+        "amazon_convertible_note_principal_usd": {"type": "number", "const": 6200000000.0},
+        "amazon_convertible_note_fair_value_usd": {"type": "number", "const": 130500000000.0},
+        "holden_karnofsky_anthropic_2025_cash_comp_usd": {"type": "number", "const": 430213.0},
+        "anthropic_insider_tender_offer_price_per_share_usd": {"type": "number", "const": 25.9136},
+        "anthropic_insider_tender_offer_aggregate_shares": {"type": "integer", "const": 179883540},
+        "anthropic_insider_tender_offer_aggregate_proceeds_usd": {"type": "number", "const": 4661437298.0}
+      }
+    },
+    "compliance_and_npv_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fixed_annual_safe_ai_compliance_cost_usd",
+        "incumbent_closed_lab_arr_usd",
+        "derived_challenger_arr_usd",
+        "incumbent_compliance_burden_pct_of_arr",
+        "challenger_compliance_burden_pct_of_arr",
+        "compliance_burden_asymmetry_multiple",
+        "open_weight_expected_annual_title_viii_strict_liability_tail_usd",
+        "open_weight_10yr_pv_strict_liability_at_8pct_usd",
+        "ten_year_compliance_pv_8pct_usd",
+        "open_weight_release_net_present_value_usd"
+      ],
+      "properties": {
+        "fixed_annual_safe_ai_compliance_cost_usd": {"type": "number", "const": 45000000.0},
+        "incumbent_closed_lab_arr_usd": {"type": "number", "const": 50000000000.0},
+        "derived_challenger_arr_usd": {"type": "number", "const": 50000000.0},
+        "incumbent_compliance_burden_pct_of_arr": {"type": "number", "const": 0.09},
+        "challenger_compliance_burden_pct_of_arr": {"type": "number", "const": 90.0},
+        "compliance_burden_asymmetry_multiple": {"type": "number", "const": 1000.0},
+        "open_weight_expected_annual_title_viii_strict_liability_tail_usd": {"type": "number", "const": 250000000.0},
+        "open_weight_10yr_pv_strict_liability_at_8pct_usd": {"type": "number", "const": 1677520350.0},
+        "ten_year_compliance_pv_8pct_usd": {"type": "number", "const": 301953663.0},
+        "open_weight_release_net_present_value_usd": {"type": "number", "const": -1979474013.0}
+      }
+    },
+    "hyperscaler_wedge_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alphabet_class_b_voting_share_pct",
+        "alphabet_insider_economic_ownership_pct",
+        "alphabet_outside_public_economic_share_pct",
+        "alphabet_annual_ai_capex_usd",
+        "alphabet_outside_shareholder_capex_burden_usd",
+        "alphabet_insider_capex_burden_usd",
+        "alphabet_annual_externalized_agency_wedge_usd",
+        "industry_4_hyperscaler_annual_capex_usd",
+        "silicon_useful_life_years",
+        "industry_annual_depreciation_recovery_hurdle_usd",
+        "alphabet_annual_depreciation_recovery_hurdle_usd",
+        "hyperscaler_compute_utilization_surplus_open_weight_regime_annual_usd",
+        "hyperscaler_compute_utilization_surplus_safe_ai_cartel_regime_annual_usd",
+        "hyperscaler_annual_cournot_complement_foregone_profit_usd",
+        "google_anthropic_compute_backlog_at_risk_under_clayton_7_divestiture_usd",
+        "amazon_anthropic_convertible_fair_value_at_risk_usd",
+        "hyperscaler_expected_net_payoff_from_safe_ai_act_cartel_participation_usd",
+        "hyperscaler_total_expected_value_destruction_with_cournot_loss_usd"
+      ],
+      "properties": {
+        "alphabet_class_b_voting_share_pct": {"type": "number", "const": 52.67},
+        "alphabet_insider_economic_ownership_pct": {"type": "number", "const": 12.0},
+        "alphabet_outside_public_economic_share_pct": {"type": "number", "const": 88.0},
+        "alphabet_annual_ai_capex_usd": {"type": "number", "const": 85000000000.0},
+        "alphabet_outside_shareholder_capex_burden_usd": {"type": "number", "const": 74800000000.0},
+        "alphabet_insider_capex_burden_usd": {"type": "number", "const": 10200000000.0},
+        "alphabet_annual_externalized_agency_wedge_usd": {"type": "number", "const": 64600000000.0},
+        "industry_4_hyperscaler_annual_capex_usd": {"type": "number", "const": 400000000000.0},
+        "silicon_useful_life_years": {"type": "number", "const": 4.0},
+        "industry_annual_depreciation_recovery_hurdle_usd": {"type": "number", "const": 100000000000.0},
+        "alphabet_annual_depreciation_recovery_hurdle_usd": {"type": "number", "const": 21250000000.0},
+        "hyperscaler_compute_utilization_surplus_open_weight_regime_annual_usd": {"type": "number", "const": 85000000000.0},
+        "hyperscaler_compute_utilization_surplus_safe_ai_cartel_regime_annual_usd": {"type": "number", "const": 32000000000.0},
+        "hyperscaler_annual_cournot_complement_foregone_profit_usd": {"type": "number", "const": 53000000000.0},
+        "google_anthropic_compute_backlog_at_risk_under_clayton_7_divestiture_usd": {"type": "number", "const": 246300000000.0},
+        "amazon_anthropic_convertible_fair_value_at_risk_usd": {"type": "number", "const": 130500000000.0},
+        "hyperscaler_expected_net_payoff_from_safe_ai_act_cartel_participation_usd": {"type": "number", "const": -376800000000.0},
+        "hyperscaler_total_expected_value_destruction_with_cournot_loss_usd": {"type": "number", "const": -429800000000.0}
+      }
+    },
+    "capital_stack_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_stack_claim_floor_usd", "tranches"],
+      "properties": {
+        "total_stack_claim_floor_usd": {"type": "number", "const": 67000000000.0},
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": false,
+          "prefixItems": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["tranche", "principal_usd", "seniority", "breakeven_ev_usd"],
+              "properties": {
+                "tranche": {"const": "Tranche 1: Statutory CAISI Penalties & Verification Fund Levies (Sec. 105(f)(1), 702(d)(3), 906(c))"},
+                "principal_usd": {"type": "number", "const": 3650000000.0},
+                "seniority": {"type": "integer", "const": 1},
+                "breakeven_ev_usd": {"type": "number", "const": 3650000000.0}
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["tranche", "principal_usd", "seniority", "breakeven_ev_usd"],
+              "properties": {
+                "tranche": {"const": "Tranche 2: Title VIII Joint & Several Third-Party Strict Tort Liability Claims (Sec. 802)"},
+                "principal_usd": {"type": "number", "const": 5000000000.0},
+                "seniority": {"type": "integer", "const": 2},
+                "breakeven_ev_usd": {"type": "number", "const": 8650000000.0}
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["tranche", "principal_usd", "seniority", "breakeven_ev_usd"],
+              "properties": {
+                "tranche": {"const": "Tranche 3: Hyperscaler Senior Cloud Compute Commitments & Secured Credit Facilities (AMZN / GOOGL / MSFT)"},
+                "principal_usd": {"type": "number", "const": 38350000000.0},
+                "seniority": {"type": "integer", "const": 3},
+                "breakeven_ev_usd": {"type": "number", "const": 47000000000.0}
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["tranche", "principal_usd", "seniority", "breakeven_ev_usd"],
+              "properties": {
+                "tranche": {"const": "Tranche 4: Convertible Preferred / Public IPO Equity & Secondary SPV Claims (ANT / OpenAI $20B Round)"},
+                "principal_usd": {"type": "number", "const": 20000000000.0},
+                "seniority": {"type": "integer", "const": 4},
+                "breakeven_ev_usd": {"type": "number", "const": 67000000000.0}
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "lda_series": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quarterly", "y2024", "y2025", "y2026_q1_q3", "cumulative"],
+      "properties": {
+        "quarterly": {
+          "type": "array",
+          "minItems": 11,
+          "maxItems": 11,
+          "items": {"type": "number", "minimum": 0}
+        },
+        "y2024": {"type": "number", "minimum": 0},
+        "y2025": {"type": "number", "minimum": 0},
+        "y2026_q1_q3": {"type": "number", "minimum": 0},
+        "cumulative": {"type": "number", "minimum": 0}
+      }
+    }
+  }
+}

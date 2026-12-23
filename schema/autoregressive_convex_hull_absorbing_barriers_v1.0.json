@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:autoregressive_convex_hull_absorbing_barriers_v1.0.json",
+  "title": "Autoregressive Convex Hull & Absorbing Barriers Bundle",
+  "description": "Schema for the autoregressive convex-hull / absorbing-barriers corpus bundle: two-wing anti-constitutional isomorphism, hysteresis crossover, quorum-vs-silicon fragility, physical macro scoreboards, population-wide Ashby variety collapse, battlefield EW/CV fragility, tranche recovery waterfall, and 1890/1933 statutory clawback precedent.",
+  "type": "object",
+  "required": [
+    "canonical_specification", "jurisdiction_context", "two_wing_anti_constitutional_isomorphism",
+    "convex_hull_and_hysteresis_model", "quorum_vs_silicon_clearinghouse_fragility",
+    "physical_macro_scoreboards_and_piper_dpi_decay", "lifelog_population_variety_collapse_and_exfiltration",
+    "battlefield_ew_cv_fragility_and_multipolar_shock", "tranche_recovery_waterfall",
+    "statutory_clawback_waterfall_1890_1933_precedent", "catalyst_calendar", "entity_and_instrument_ids"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "object",
+      "required": ["spec_id", "version", "license"],
+      "properties": {
+        "spec_id": { "const": "SPEC-AUTOREGRESSIVE-CONVEX-HULL-BLINDNESS-AND-ABSORBING-BARRIERS-v1.0" },
+        "version": { "const": "v1.0" },
+        "license": { "const": "Unlicense" },
+        "author_group": { "type": "string" }
+      }
+    },
+    "jurisdiction_context": {
+      "type": "object",
+      "required": ["iso_3166_1", "governing_statutes"],
+      "properties": {
+        "iso_3166_1": { "enum": ["US"] },
+        "governing_statutes": {
+          "type": "array", "items": { "type": "string" },
+          "description": "e.g. Sherman Act 1890, Securities Act 1933, 18 U.S.C. 1030."
+        }
+      }
+    },
+    "two_wing_anti_constitutional_isomorphism": {
+      "type": "object",
+      "required": ["wing_a_govcorp_ceo_monarch", "wing_b_technocratic_national_champion_commission_state"],
+      "properties": {
+        "wing_a_govcorp_ceo_monarch": {
+          "type": "object", "required": ["mechanism", "absorbing_barrier"],
+          "properties": {
+            "mechanism": { "type": "string" },
+            "absorbing_barrier": { "type": "string" }
+          }
+        },
+        "wing_b_technocratic_national_champion_commission_state": {
+          "type": "object", "required": ["mechanism", "absorbing_barrier"],
+          "properties": {
+            "mechanism": { "type": "string" },
+            "absorbing_barrier": { "type": "string" }
+          }
+        },
+        "isomorphism_proof": { "type": "string" }
+      }
+    },
+    "convex_hull_and_hysteresis_model": {
+      "type": "object",
+      "required": ["C_0", "S_surplus", "lambda", "t_star", "c_reverse_samples"],
+      "properties": {
+        "C_0": { "const": 250.0 },
+        "S_surplus": { "const": 2250.0 },
+        "lambda": { "const": 0.10986122886681098 },
+        "t_star": { "const": 20.0 },
+        "c_reverse_samples": {
+          "type": "array", "items": { "type": "number" },
+          "description": "C_Reverse(t) = C_0 * exp(lambda*t); e.g. 750.0, 2250.0, 3897.114317029974."
+        },
+        "epistemic_partition_rule": {
+          "properties": {
+            "human_metabolic_stationarity_ratio": { "const": 1.0 },
+            "coupling_amplification_ratio": { "const": 12.25 },
+            "structural_state_space_divergence_ratio": { "const": 612500.0 } }
+        },
+        "three_archetype_2026_2056_forecast": {
+          "properties": {
+            "archetype_2_generational_retention_ratio": { "const": 0.404762 },
+            "archetype_3_exocortex_gain": { "const": 1000.0 },
+            "archetype_3_vs_panopticon_agency_ratio": { "const": 26666.666667 } } },
+        "fourteen_scenario_taxonomy_and_blind_spots": {
+          "properties": {
+            "failure_scenario_count": { "const": 14 },
+            "structural_blind_spot_count": { "const": 4 },
+            "rd_agency_blind_spot_count": { "const": 3 },
+            "cme_dst_threshold_nt": { "const": -850.0 },
+            "arable_monoculture_fraction": { "const": 0.95 },
+            "synthetic_noise_ratio": { "const": 100.0 },
+            "manual_redundancy_floor": { "const": 0.30 },
+            "hysteresis_to_rd_tour_ratio": { "const": 5.0 } } }
+      }
+    },
+    "quorum_vs_silicon_clearinghouse_fragility": {
+      "type": "object",
+      "required": ["p_bio_w", "n_quorum", "quorum_power_w", "p_silicon_w", "power_ratio"],
+      "properties": {
+        "p_bio_w": { "const": 20.0 },
+        "n_quorum": { "const": 100 },
+        "quorum_power_w": { "const": 2000.0 },
+        "p_silicon_w": { "const": 100000000.0 },
+        "power_ratio": { "const": 50000.0 },
+        "autonomy_1177_bce": { "const": 0.92 },
+        "autonomy_modern": { "const": 0.014 },
+        "coupling_1177_bce": { "const": 0.08 },
+        "coupling_modern": { "const": 0.98 },
+        "pension_duration_yr": { "const": 20.0 },
+        "gpu_rot_duration_yr": { "const": 4.0 },
+        "duration_ratio": { "const": 5.0 }
+      }
+    },
+    "physical_macro_scoreboards_and_piper_dpi_decay": {
+      "type": "object",
+      "required": ["electricity_twh", "steel_mt", "oni_shipbuilding_multiple", "r_eff_parameters"],
+      "properties": {
+        "electricity_twh": {
+          "type": "object", "properties": {
+            "china": { "const": 10000.0 },
+            "united_states": { "const": 4300.0 },
+            "ratio": { "const": 2.325581 }
+          }
+        },
+        "steel_mt": {
+          "type": "object", "properties": {
+            "china": { "const": 1000.0 },
+            "united_states": { "const": 80.0 },
+            "ratio": { "const": 12.5 },
+            "us_1944_mt": { "const": 81.0 },
+            "us_1944_to_2026_ratio": { "const": 1.0125 },
+            "alcoa_aluminum_expansion_ratio": { "const": 6.0 },
+            "liberty_ships_built": { "const": 2710 },
+            "peary_assembly_hours": { "const": 111.5 }
+          }
+        },
+        "oni_shipbuilding_multiple": { "const": 232.0 },
+        "r_eff_parameters": {
+          "type": "object", "properties": {
+            "R_0": { "const": 1.0 },
+            "alpha_synth": { "const": 0.40 },
+            "delta_drift": { "const": 0.25 },
+            "k": { "const": 15 },
+            "R_eff_15": { "const": 0.20589113209464907 },
+            "dpi_decay_loss_pct": { "const": 79.410887 }
+          }
+        },
+        "rogue_excursion_rate": {
+          "type": "object", "properties": {
+            "numerator": { "const": 9 },
+            "denominator": { "const": 43 },
+            "rate_pct": { "const": 20.930233 }
+          }
+        }
+      }
+    },
+    "lifelog_population_variety_collapse_and_exfiltration": {
+      "type": "object",
+      "required": ["us_adult_population", "bits_unconditioned", "bits_conditioned", "variety_compression_pct", "exfiltrated_records_m"],
+      "properties": {
+        "us_adult_population": { "const": 260000000 },
+        "bits_unconditioned": { "const": 12.0 },
+        "bits_conditioned": { "const": 0.45 },
+        "variety_compression_pct": { "const": 96.25 },
+        "ttam_bid": {
+          "type": "object", "properties": {
+            "usd": { "const": 305000000.0 },
+            "per_genotype": { "const": 20.333333333333332 }
+          }
+        },
+        "regeneron_bid": {
+          "type": "object", "properties": {
+            "usd": { "const": 256000000.0 },
+            "per_genotype": { "const": 17.066666666666666 }
+          }
+        },
+        "genotypes_m": { "const": 15.0 },
+        "exfiltrated_records_m": {
+          "type": "object", "properties": {
+            "equifax": { "const": 147.0 },
+            "opm_sf86": { "const": 21.5 },
+            "anthem": { "const": 78.8 },
+            "marriott": { "const": 383.0 },
+            "total_m": { "const": 630.3 }
+          }
+        },
+        "meta_fte_fy2025": { "const": 78865 },
+        "p_nobus_survival_pct": { "const": 0.0376 },
+        "p_ingress_compromise_pct": { "const": 99.9624 },
+        "graph_amplification_23andme": { "const": 492.8571 },
+        "expanded_exfiltrated_records_m": { "const": 1170.2 }
+      }
+    },
+    "battlefield_ew_cv_fragility_and_multipolar_shock": {
+      "type": "object",
+      "required": ["carrington_cme_poisson", "shannon_hartley_link", "cv_cost_asymmetry"],
+      "properties": {
+        "carrington_cme_poisson": {
+          "type": "object", "properties": {
+            "hazard_per_yr": { "const": 0.01 },
+            "horizon_yr": { "const": 100.0 },
+            "probability": { "const": 0.6321205588 }
+          }
+        },
+        "shannon_hartley_link": {
+          "type": "object", "properties": {
+            "bandwidth_hz": { "const": 20000000.0 },
+            "snr_clean": { "const": 100.0 },
+            "sinr_jammed": { "const": 0.0001 },
+            "clean_capacity_mbps": { "type": "number" },
+            "jammed_capacity_kbps": { "type": "number" },
+            "collapse_pct": { "const": 99.997833 }
+          }
+        },
+        "cv_cost_asymmetry": {
+          "type": "object", "properties": {
+            "defender_usd": { "const": 100000.0 },
+            "attacker_usd": { "const": 50.0 },
+            "ratio": { "const": 2000.0 }
+          }
+        }
+      }
+    },
+    "tranche_recovery_waterfall": {
+      "type": "object",
+      "required": ["total_debt_b", "tranches", "ev_225_recovery"],
+      "properties": {
+        "total_debt_b": { "const": 750.0 },
+        "tranches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_b"],
+            "properties": {
+              "tranche": { "enum": ["T1", "T2", "T3", "T4"] },
+              "principal_b": { "type": "number" },
+              "collateral_guarantor_box": { "type": "string" },
+              "seniority": { "type": "integer" }
+            }
+          }
+        },
+        "ev_225_recovery": {
+          "type": "object", "properties": {
+            "T1_b": { "const": 180.0 },
+            "T2_b": { "const": 45.0 },
+            "T3_b": { "const": 0.0 },
+            "T4_b": { "const": 0.0 },
+            "writeoff_b": { "const": 525.0 }
+          }
+        },
+        "jpm_felony_dpas_musd": {
+          "type": "object", "properties": {
+            "components": { "type": "array", "items": { "type": "number" } },
+            "total_musd": { "const": 4435.0 }
+          }
+        }
+      }
+    },
+    "statutory_clawback_waterfall_1890_1933_precedent": {
+      "type": "object",
+      "required": ["low_band_b", "high_band_b"],
+      "properties": {
+        "low_band_b": {
+          "type": "object", "properties": {
+            "components": { "type": "array", "items": { "type": "number" } },
+            "total_b": { "const": 2250.0 }
+          }
+        },
+        "high_band_b": {
+          "type": "object", "properties": {
+            "components": { "type": "array", "items": { "type": "number" } },
+            "total_b": { "const": 4050.0 }
+          }
+        },
+        "precedents": {
+          "type": "array", "items": { "type": "string" },
+          "description": "Sherman Act 1890 and Securities Act 1933 clawback precedent citations."
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event": { "type": "string" },
+          "instrument": { "type": "string" }
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_target_gp_sponsor", "ring_2_public_bdc_co_lenders", "ring_3_insurer_balance_sheet_counterparties", "ring_4_pcaob_auditors_valuation_agents", "ring_5_foia_public_pension_lp_gatekeepers", "ring_6_indenture_trustees_agents_ratings_counsel"],
+      "properties": {
+        "ring_1_primary_target_gp_sponsor": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "legal_name": { "type": "string" },
+              "cik": { "type": "string", "pattern": "^\\d{10}$" },
+              "crd": { "type": "string", "pattern": "^(80[12]-\\d+|\\d+)$" },
+              "court_dockets": { "type": "array", "items": { "type": "string" } } } } },
+        "ring_2_public_bdc_co_lenders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "ticker": { "type": "string" },
+              "cik": { "type": "string", "pattern": "^\\d{10}$" },
+              "soi_fair_value_mark": { "type": "number" } } } },
+        "ring_3_insurer_balance_sheet_counterparties": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "ticker": { "type": "string" },
+              "naic_code": { "type": "string" },
+              "schedule_ba_exposure": { "type": "number" } } } },
+        "ring_4_pcaob_auditors_valuation_agents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "firm_name": { "type": "string" },
+              "pcaob_id": { "type": "string" } } } },
+        "ring_5_foia_public_pension_lp_gatekeepers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "entity_name": { "type": "string" },
+              "dpi": { "type": "number" },
+              "tvpi": { "type": "number" } } } },
+        "ring_6_indenture_trustees_agents_ratings_counsel": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "entity_name": { "type": "string" },
+              "role": { "type": "string" } } } }
+      }
+    }
+  }
+}

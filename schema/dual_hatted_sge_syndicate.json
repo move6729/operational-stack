@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:dual_hatted_sge_syndicate.json",
+  "title": "Dual-Hatted SGE Syndicate Forensic Bundle",
+  "type": "object",
+  "required": ["entity_and_instrument_ids", "locked_constants_and_outputs", "catalyst_calendar", "subpoena_targets"],
+  "properties": {
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1", "ring_2", "ring_3", "ring_4", "ring_5", "ring_6"],
+      "properties": {
+        "ring_1": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["legal_name", "role"],
+            "properties": {
+              "legal_name": {"type": "string"},
+              "cik": {"type": "string", "pattern": "^[0-9]{10}$"},
+              "crd": {"type": "string", "pattern": "^[0-9]+$"},
+              "court_dockets": {"type": "array", "items": {"type": "string"}},
+              "role": {"type": "string"}
+            }
+          }
+        },
+        "ring_2": {"$ref": "#/$defs/ringEntryArray"},
+        "ring_3": {"$ref": "#/$defs/ringEntryArray"},
+        "ring_4": {"$ref": "#/$defs/ringEntryArray"},
+        "ring_5": {"$ref": "#/$defs/ringEntryArray"},
+        "ring_6": {"$ref": "#/$defs/ringEntryArray"}
+      }
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": ["n_delegation_nodes", "n_immunity_grants", "n_indictments", "blinded_post_cutoff_days", "emails_destroyed", "emails_produced", "emails_claimed", "emails_returned_personal", "emails_net_produced", "retainer_total_usd", "abedin_sge_paychecks", "sge_130_day_cap", "podesta_joule_shares", "rusnano_usd", "blumenthal_annual_usd", "total_claims_usd", "tranches"],
+      "properties": {
+        "n_delegation_nodes": {"const": 6},
+        "n_immunity_grants": {"const": 5},
+        "n_indictments": {"const": 0},
+        "blinded_post_cutoff_days": {"const": 59},
+        "emails_destroyed": {"const": 31830},
+        "emails_produced": {"const": 30322},
+        "emails_claimed": {"const": 30490},
+        "emails_returned_personal": {"const": 1240},
+        "emails_net_produced": {"const": 29250},
+        "retainer_total_usd": {"const": 61600000.0},
+        "abedin_sge_paychecks": {"const": 4},
+        "sge_130_day_cap": {"const": 130},
+        "podesta_joule_shares": {"const": 75000},
+        "rusnano_usd": {"const": 35000000.0},
+        "blumenthal_annual_usd": {"const": 120000.0},
+        "total_claims_usd": {"const": 362850000.0},
+        "tranches": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["name", "principal_usd", "seniority"],
+            "properties": {
+              "name": {"type": "string"},
+              "principal_usd": {"type": "number", "minimum": 0},
+              "seniority": {"type": "integer", "minimum": 1, "maximum": 4}
+            }
+          }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {"type": "string", "format": "date"},
+          "event": {"type": "string"},
+          "emailid": {"type": "integer"}
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["subpoena_id", "target_custodian", "statutory_hook", "schedule_a_request", "privilege_piercing_predicate", "hypothesis_gate"],
+        "properties": {
+          "subpoena_id": {"enum": ["SUBPOENA_1", "SUBPOENA_2", "SUBPOENA_3", "SUBPOENA_4", "SUBPOENA_5", "SUBPOENA_6"]},
+          "target_custodian": {"type": "string"},
+          "statutory_hook": {"type": "string"},
+          "schedule_a_request": {"type": "string"},
+          "privilege_piercing_predicate": {"type": "string"},
+          "hypothesis_gate": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ringEntryArray": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["legal_name", "role"],
+        "properties": {
+          "legal_name": {"type": "string"},
+          "cik": {"type": "string", "pattern": "^[0-9]{10}$"},
+          "crd": {"type": "string", "pattern": "^[0-9]+$"},
+          "naic_code": {"type": "string"},
+          "pcacb_id": {"type": "string"},
+          "court_dockets": {"type": "array", "items": {"type": "string"}},
+          "role": {"type": "string"}
+        }
+      }
+    }
+  }
+}

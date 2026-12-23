@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:section_230_icp_forfeiture_and_api_tying_subpoena_rubric.json",
+  "title": "Section 230 ICP Forfeiture and API Tying Subpoena Rubric",
+  "description": "Validation schema for the SPEC-SECTION-230-ICP-FORFEITURE-AND-API-TYING-SUBPOENA-RUBRIC-v1.0 bundle: stateless state-machine decomposition theorem, Section 230(c)(1)/(f)(3) safe-harbor self-immolation fork, Alphabet Class B controller wedge and D&O Side-A waterfall, six-silo command chain and four-track subpoena rubric, 6-tranche recovery waterfall, hard-date catalyst calendar, and 6-ring entity/instrument cross-index.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "stateless_state_machine_decomposition_theorem",
+    "safe_harbor_self_immolation_fork",
+    "alphabet_class_b_controller_wedge_and_dno_waterfall",
+    "six_silo_command_chain_and_four_track_subpoena_rubric",
+    "tranche_waterfall",
+    "catalyst_calendar",
+    "entity_and_instrument_ids"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_spec", "version", "jurisdiction_context"],
+      "properties": {
+        "canonical_spec": {
+          "const": "SPEC-SECTION-230-ICP-FORFEITURE-AND-API-TYING-SUBPOENA-RUBRIC-v1.0"
+        },
+        "version": {"const": "1.0.0"},
+        "jurisdiction_context": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["primary_jurisdiction", "secondary_jurisdictions"],
+          "properties": {
+            "primary_jurisdiction": {"enum": ["US-DE", "US-CA", "US-DC", "US-NY"]},
+            "secondary_jurisdictions": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "^US-[A-Z]{2}$"}
+            }
+          }
+        }
+      }
+    },
+    "stateless_state_machine_decomposition_theorem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "remote_function_type",
+        "decoupled_interception_efficacy_pct",
+        "coupled_enterprise_sabotage_pct",
+        "hidden_reroll_multiplier_x",
+        "hidden_reroll_waste_share_pct",
+        "annual_b2b_api_compute_bn",
+        "annual_ftc_sec5_overcharge_bn"
+      ],
+      "properties": {
+        "remote_function_type": {"const": "stateless_subtask_projection"},
+        "decoupled_interception_efficacy_pct": {"const": 0.0},
+        "coupled_enterprise_sabotage_pct": {"const": 100.0},
+        "hidden_reroll_multiplier_x": {"const": 9.0},
+        "hidden_reroll_waste_share_pct": {"const": 90.0},
+        "annual_b2b_api_compute_bn": {"const": 48.0},
+        "annual_ftc_sec5_overcharge_bn": {"const": 14.4}
+      }
+    },
+    "safe_harbor_self_immolation_fork": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "passive_conduit_230_c_1_liability_bn",
+        "active_icp_230_f_3_tort_dmca_exposure_bn",
+        "sherman_sec2_trebled_tying_exposure_bn",
+        "total_statutory_forfeiture_shock_bn"
+      ],
+      "properties": {
+        "passive_conduit_230_c_1_liability_bn": {"const": 0.0},
+        "active_icp_230_f_3_tort_dmca_exposure_bn": {"const": 185.0},
+        "sherman_sec2_trebled_tying_exposure_bn": {"const": 135.0},
+        "total_statutory_forfeiture_shock_bn": {"const": 334.4}
+      }
+    },
+    "alphabet_class_b_controller_wedge_and_dno_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "class_a_shares",
+        "class_b_shares",
+        "class_c_shares",
+        "total_economic_shares",
+        "total_voting_shares_a_b",
+        "total_votes",
+        "page_class_b_shares",
+        "brin_class_b_shares",
+        "brin_class_a_shares",
+        "founders_combined_voting_power_pct",
+        "founders_total_economic_equity_pct",
+        "founders_voting_stock_equity_pct",
+        "voting_to_economic_wedge_total_x",
+        "voting_to_economic_wedge_voting_stock_x",
+        "public_stockholder_loss_share_pct",
+        "public_stockholder_externalized_loss_bn",
+        "founders_internalized_loss_bn",
+        "dno_side_a_limit_m",
+        "dno_side_a_collectible_m",
+        "delaware_precedents"
+      ],
+      "properties": {
+        "class_a_shares": {"const": 5823665113},
+        "class_b_shares": {"const": 835779041},
+        "class_c_shares": {"const": 5456336540},
+        "total_economic_shares": {"const": 12115780694},
+        "total_voting_shares_a_b": {"const": 6659444154},
+        "total_votes": {"const": 14181455523},
+        "page_class_b_shares": {"const": 389051160},
+        "brin_class_b_shares": {"const": 358939978},
+        "brin_class_a_shares": {"const": 37469},
+        "founders_combined_voting_power_pct": {"const": 52.7446},
+        "founders_total_economic_equity_pct": {"const": 6.1740},
+        "founders_voting_stock_equity_pct": {"const": 11.2326},
+        "voting_to_economic_wedge_total_x": {"const": 8.5430},
+        "voting_to_economic_wedge_voting_stock_x": {"const": 4.6957},
+        "public_stockholder_loss_share_pct": {"const": 93.8260},
+        "public_stockholder_externalized_loss_bn": {"const": 313.7508},
+        "founders_internalized_loss_bn": {"const": 20.6492},
+        "dno_side_a_limit_m": {"const": 500.0},
+        "dno_side_a_collectible_m": {"const": 0.0},
+        "delaware_precedents": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["case", "award_bn"],
+            "additionalProperties": false,
+            "properties": {
+              "case": {"type": "string", "minLength": 4},
+              "award_bn": {"type": "number", "exclusiveMinimum": 0},
+              "fee_award_bn": {"type": "number", "exclusiveMinimum": 0}
+            }
+          }
+        }
+      }
+    },
+    "six_silo_command_chain_and_four_track_subpoena_rubric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["silos", "tracks"],
+      "properties": {
+        "silos": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["silo_id", "name", "custodian_role"],
+            "additionalProperties": false,
+            "properties": {
+              "silo_id": {"enum": ["S1", "S2", "S3", "S4", "S5", "S6"]},
+              "name": {"type": "string", "minLength": 4},
+              "custodian_role": {"type": "string", "minLength": 4}
+            }
+          }
+        },
+        "tracks": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["track_id", "statute", "subpoenaed_records"],
+            "additionalProperties": false,
+            "properties": {
+              "track_id": {"enum": ["A", "B", "C", "D"]},
+              "statute": {"type": "string", "minLength": 4},
+              "subpoenaed_records": {
+                "type": "array",
+                "minItems": 1,
+                "items": {"type": "string", "minLength": 4}
+              }
+            }
+          }
+        }
+      }
+    },
+    "tranche_waterfall": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": ["tranche_id", "principal_face_m", "seniority", "description"],
+          "properties": {
+            "tranche_id": {"const": "T1"},
+            "principal_face_m": {"const": 49085.0},
+            "seniority": {"const": 1},
+            "description": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche_id", "principal_face_m", "seniority", "description"],
+          "properties": {
+            "tranche_id": {"const": "T2"},
+            "principal_face_m": {"const": 14400.0},
+            "seniority": {"const": 2},
+            "description": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche_id", "principal_face_m", "seniority", "description"],
+          "properties": {
+            "tranche_id": {"const": "T3"},
+            "principal_face_m": {"const": 135000.0},
+            "seniority": {"const": 3},
+            "description": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche_id", "principal_face_m", "seniority", "description"],
+          "properties": {
+            "tranche_id": {"const": "T4"},
+            "principal_face_m": {"const": 185000.0},
+            "seniority": {"const": 4},
+            "description": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche_id", "principal_face_m", "seniority", "description"],
+          "properties": {
+            "tranche_id": {"const": "T5"},
+            "principal_face_m": {"const": 500.0},
+            "seniority": {"const": 5},
+            "description": {"type": "string"}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche_id", "principal_face_m", "seniority", "description"],
+          "properties": {
+            "tranche_id": {"const": "T6"},
+            "principal_face_m": {"const": 313750.8},
+            "seniority": {"const": 6},
+            "description": {"type": "string"}
+          }
+        }
+      ],
+      "items": false
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "docket"],
+        "additionalProperties": false,
+        "properties": {
+          "date": {"type": "string", "format": "date"},
+          "event": {"type": "string", "minLength": 4},
+          "docket": {"type": "string", "minLength": 2}
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring_1_primary_target_and_founders",
+        "ring_2_public_bdc_co_lenders",
+        "ring_3_insurers_and_dno_carriers",
+        "ring_4_auditors_and_valuation_agents",
+        "ring_5_public_pensions_and_consultants",
+        "ring_6_trustees_ratings_and_counsel"
+      ],
+      "properties": {
+        "ring_1_primary_target_and_founders": {"$ref": "#/$defs/entity_ring"},
+        "ring_2_public_bdc_co_lenders": {"$ref": "#/$defs/entity_ring"},
+        "ring_3_insurers_and_dno_carriers": {"$ref": "#/$defs/entity_ring"},
+        "ring_4_auditors_and_valuation_agents": {"$ref": "#/$defs/entity_ring"},
+        "ring_5_public_pensions_and_consultants": {"$ref": "#/$defs/entity_ring"},
+        "ring_6_trustees_ratings_and_counsel": {"$ref": "#/$defs/entity_ring"}
+      }
+    }
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": ["legal_name", "role"],
+      "additionalProperties": false,
+      "properties": {
+        "legal_name": {"type": "string", "minLength": 2},
+        "role": {"type": "string", "minLength": 2},
+        "ticker": {"type": "string", "pattern": "^[A-Z]{1,5}(\\.[A-Z]{1,2})?$"},
+        "cik": {"type": "string", "pattern": "^\\d{10}$"},
+        "crd": {"type": "string", "pattern": "^(801|802)-\\d{5}$"},
+        "pcaob_id": {"type": "string", "pattern": "^\\d{3,4}$"},
+        "naic_code": {"type": "string", "pattern": "^\\d{5}$"},
+        "court_docket": {"type": "string"}
+      }
+    },
+    "entity_ring": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/entity"}
+    }
+  }
+}

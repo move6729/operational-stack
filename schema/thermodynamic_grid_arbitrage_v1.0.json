@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:thermodynamic_grid_arbitrage_v1.0.json",
+  "title": "Thermodynamic Grid Arbitrage Analysis Record",
+  "description": "Validation record for SPEC-THERMODYNAMIC-GRID-ARBITRAGE-v1.0: the sovereign compute production function C(t) = eta_Arch(t) * Fab_Silicon(t) * Power_Grid(t), sanctions-crucible algorithmic compression, the PJM capacity-market shock, and the CoreWeave, Inc. FY2025 Form 10-K Note 10 debt waterfall.",
+  "type": "object",
+  "required": ["canonical_specification", "jurisdiction_context", "entity_and_instrument_ids", "grid_physical_scoreboard", "algorithmic_and_compile_time_metrics", "pjm_and_ferc_externality", "coreweave_debt_waterfall"],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-THERMODYNAMIC-GRID-ARBITRAGE-v1.0"
+    },
+    "jurisdiction_context": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 jurisdiction codes (semicolon-separated).",
+      "pattern": "^[A-Z]{2}(;[A-Z]{2})*$"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_target", "ring_2_public_bdc_co_lenders", "ring_3_insurance_balance_sheet_counterparties", "ring_4_auditors_valuation_agents_fund_admins", "ring_5_public_pension_lp_gatekeepers", "ring_6_trustees_agents_rating_agencies_counsel"],
+      "properties": {
+        "ring_1_primary_target": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/entity" },
+          "examples": [[{"legal_name": "CoreWeave, Inc.", "role": "primary obligor", "sec_cik": "0001769628", "crd_or_801_file_number": null, "pcaob_id": null, "naic_code": null, "dockets": []}]]
+        },
+        "ring_2_public_bdc_co_lenders": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_3_insurance_balance_sheet_counterparties": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_4_auditors_valuation_agents_fund_admins": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_5_public_pension_lp_gatekeepers": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "ring_6_trustees_agents_rating_agencies_counsel": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" },
+          "examples": [[{"legal_name": "Federal Energy Regulatory Commission", "role": "regulator", "sec_cik": null, "crd_or_801_file_number": null, "pcaob_id": null, "naic_code": null, "dockets": ["ER24-2172-000", "EL25-49-000"]}]]
+        }
+      },
+      "additionalProperties": false
+    },
+    "grid_physical_scoreboard": {
+      "type": "object",
+      "required": ["china_generation_twh", "us_generation_twh", "china_us_generation_ratio", "china_nuclear_reactors_under_construction", "china_nuclear_capacity_gwe", "china_nuclear_cost_usd_per_kw", "china_nuclear_build_duration_years", "us_large_ap1000_reactors_under_construction", "plant_vogtle", "china_uhv_circuits", "us_hvdc_lines", "us_interconnection_frozen_queue_gw", "us_goes_steel_bottleneck"],
+      "properties": {
+        "china_generation_twh": { "type": "number", "const": 10000.0 },
+        "us_generation_twh": { "type": "number", "const": 4200.0 },
+        "china_us_generation_ratio": { "type": "number", "const": 2.380952380952381 },
+        "china_nuclear_reactors_under_construction": { "type": "integer", "const": 38 },
+        "china_nuclear_capacity_gwe": { "type": "number", "const": 38.0 },
+        "china_nuclear_cost_usd_per_kw": { "type": "number", "const": 2750.0 },
+        "china_nuclear_build_duration_years": { "type": "number", "const": 5.5 },
+        "us_large_ap1000_reactors_under_construction": { "type": "integer", "const": 0 },
+        "plant_vogtle": {
+          "type": "object",
+          "required": ["units", "capacity_gwe", "total_cost_musd", "cost_usd_per_kw", "build_duration_years", "cost_multiple_vs_china", "owner_sec_cik"],
+          "properties": {
+            "units": { "type": "string", "const": "3 & 4" },
+            "capacity_gwe": { "type": "number", "const": 2.234 },
+            "total_cost_musd": { "type": "number", "const": 36800.0 },
+            "cost_usd_per_kw": { "type": "number", "const": 16472.70 },
+            "build_duration_years": { "type": "number", "const": 15.0 },
+            "cost_multiple_vs_china": { "type": "number", "const": 5.99 },
+            "owner_sec_cik": { "type": "string", "const": "0000092122" }
+          },
+          "additionalProperties": false
+        },
+        "china_uhv_circuits": {
+          "type": "object",
+          "required": ["total", "hvdc", "ac"],
+          "properties": {
+            "total": { "type": "integer", "const": 57 },
+            "hvdc": { "type": "integer", "const": 29 },
+            "ac": { "type": "integer", "const": 28 }
+          },
+          "additionalProperties": false
+        },
+        "us_hvdc_lines": { "type": "integer", "const": 5 },
+        "us_interconnection_frozen_queue_gw": { "type": "number", "const": 2600.0 },
+        "us_goes_steel_bottleneck": {
+          "type": "object",
+          "required": ["domestic_producers", "bottleneck_note"],
+          "properties": {
+            "domestic_producers": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string" },
+              "description": "Domestic grain-oriented electrical steel (GOES) producers constraining transformer supply."
+            },
+            "bottleneck_note": {
+              "type": "string",
+              "description": "GOES supply constraint on transformer and grid-expansion lead times."
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "algorithmic_and_compile_time_metrics": {
+      "type": "object",
+      "required": ["mla_kv_cache_reduction", "mla_kv_compression_factor", "moe_active_parameters_b", "moe_total_parameters_b", "moe_active_ratio", "moe_sparsity_factor", "compile_time_ast_energy_wh", "runtime_llm_wrapper_energy_wh", "runtime_llm_wrapper_energy_kwh", "energy_reduction_pct", "efficiency_factor"],
+      "properties": {
+        "mla_kv_cache_reduction": { "type": "number", "const": 0.85 },
+        "mla_kv_compression_factor": { "type": "number", "const": 6.6667 },
+        "moe_active_parameters_b": { "type": "number", "const": 37.0 },
+        "moe_total_parameters_b": { "type": "number", "const": 671.0 },
+        "moe_active_ratio": { "type": "number", "const": 0.05514157973174367 },
+        "moe_sparsity_factor": { "type": "number", "const": 18.1351 },
+        "compile_time_ast_energy_wh": { "type": "number", "const": 6.0 },
+        "runtime_llm_wrapper_energy_wh": { "type": "number", "const": 500000.0 },
+        "runtime_llm_wrapper_energy_kwh": { "type": "number", "const": 500.0 },
+        "energy_reduction_pct": { "type": "number", "const": 99.9988 },
+        "efficiency_factor": { "type": "number", "const": 83333.3333 }
+      },
+      "additionalProperties": false
+    },
+    "pjm_and_ferc_externality": {
+      "type": "object",
+      "required": ["pjm_bra_2024_2025_rto_clearing_usd_per_mw_day", "pjm_bra_2025_2026_rto_clearing_usd_per_mw_day", "rto_clearing_jump_usd_per_mw_day", "rto_clearing_jump_pct", "total_capacity_bill_prior_busd", "total_capacity_bill_new_busd", "total_bill_jump_busd", "dominion_zone_clearing_usd_per_mw_day", "dominion_zone_jump_pct_vs_prior_rto", "talen_susquehanna_colocation_mw", "ferc_dockets", "talen_rejection_order_citation"],
+      "properties": {
+        "pjm_bra_2024_2025_rto_clearing_usd_per_mw_day": { "type": "number", "const": 28.92 },
+        "pjm_bra_2025_2026_rto_clearing_usd_per_mw_day": { "type": "number", "const": 269.92 },
+        "rto_clearing_jump_usd_per_mw_day": { "type": "number", "const": 241.0 },
+        "rto_clearing_jump_pct": { "type": "number", "const": 833.3333 },
+        "total_capacity_bill_prior_busd": { "type": "number", "const": 2.2 },
+        "total_capacity_bill_new_busd": { "type": "number", "const": 14.7 },
+        "total_bill_jump_busd": { "type": "number", "const": 12.5 },
+        "dominion_zone_clearing_usd_per_mw_day": { "type": "number", "const": 444.26 },
+        "dominion_zone_jump_pct_vs_prior_rto": { "type": "number", "const": 1436.1687 },
+        "talen_susquehanna_colocation_mw": { "type": "number", "const": 480.0 },
+        "ferc_dockets": {
+          "type": "array",
+          "const": ["ER24-2172-000", "EL25-49-000"],
+          "items": { "type": "string", "pattern": "^(ER|EL|EC|RM)[0-9]{2}-[0-9]{4,6}-[0-9]{3}$" }
+        },
+        "talen_rejection_order_citation": { "type": "string", "const": "189 FERC 61,078" }
+      },
+      "additionalProperties": false
+    },
+    "coreweave_debt_waterfall": {
+      "type": "object",
+      "required": ["sec_cik", "fy2024_total_debt_musd", "fy2025_total_debt_musd", "debt_growth_pct", "fy2024_net_interest_expense_musd", "fy2025_net_interest_expense_musd", "net_interest_growth_pct", "gpu_decay_lambda", "gpu_decay_horizon_years", "gpu_decay_factor_18mo", "gpu_value_loss_pct", "tranches", "recovery_scenarios"],
+      "properties": {
+        "sec_cik": { "type": "string", "const": "0001769628" },
+        "fy2024_total_debt_musd": { "type": "number", "const": 8033.0 },
+        "fy2025_total_debt_musd": { "type": "number", "const": 21615.0 },
+        "debt_growth_pct": { "type": "number", "const": 169.0776 },
+        "fy2024_net_interest_expense_musd": { "type": "number", "const": 361.0 },
+        "fy2025_net_interest_expense_musd": { "type": "number", "const": 1229.0 },
+        "net_interest_growth_pct": { "type": "number", "const": 240.4432 },
+        "gpu_decay_lambda": { "type": "number", "const": 0.35 },
+        "gpu_decay_horizon_years": { "type": "number", "const": 1.5 },
+        "gpu_decay_factor_18mo": { "type": "number", "const": 0.59155536 },
+        "gpu_value_loss_pct": { "type": "number", "const": 40.8445 },
+        "tranches": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": { "$ref": "#/$defs/tranche" }
+        },
+        "recovery_scenarios": {
+          "type": "array",
+          "minItems": 3,
+          "items": { "$ref": "#/$defs/recoveryScenario" },
+          "examples": [[{"label": "stressed", "ev_musd": 11200.0, "cents_on_dollar": [1.0, 0.7372, 0.0, 0.0, 0.0], "total_recovery_pct": 51.8159, "equity_residual_musd": 0.0}, {"label": "moderate", "ev_musd": 16500.0, "cents_on_dollar": [1.0, 1.0, 1.0, 0.3709, 0.0], "total_recovery_pct": 76.3359, "equity_residual_musd": 0.0}, {"label": "par", "ev_musd": 22000.0, "cents_on_dollar": [1.0, 1.0, 1.0, 1.0, 1.0], "total_recovery_pct": 100.0, "equity_residual_musd": 385.0}]]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": ["legal_name", "role"],
+      "properties": {
+        "legal_name": { "type": "string", "minLength": 2 },
+        "role": {
+          "type": "string",
+          "description": "Counterparty role within the 6-Ring security master."
+        },
+        "sec_cik": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{10}$",
+          "description": "10-digit SEC EDGAR CIK; null when not registry-verified."
+        },
+        "crd_or_801_file_number": {
+          "type": ["string", "null"],
+          "pattern": "^([0-9]{1,8}|801-[0-9]+)$",
+          "description": "SEC IARD CRD number or 801-/802- file number; null when not registry-verified."
+        },
+        "pcaob_id": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{3,4}$",
+          "description": "PCAOB Firm ID; null when not registry-verified."
+        },
+        "naic_code": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{5}$",
+          "description": "NAIC company code; null when not registry-verified."
+        },
+        "dockets": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "FERC or court docket identifiers."
+        }
+      },
+      "additionalProperties": false
+    },
+    "tranche": {
+      "type": "object",
+      "required": ["seniority", "instrument", "principal_musd"],
+      "properties": {
+        "seniority": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "instrument": { "type": "string" },
+        "principal_musd": { "type": "number", "exclusiveMinimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "recoveryScenario": {
+      "type": "object",
+      "required": ["label", "ev_musd", "cents_on_dollar", "total_recovery_pct", "equity_residual_musd"],
+      "properties": {
+        "label": { "type": "string", "enum": ["stressed", "moderate", "par"] },
+        "ev_musd": { "type": "number", "exclusiveMinimum": 0 },
+        "cents_on_dollar": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": { "type": "number", "minimum": 0, "maximum": 1 }
+        },
+        "total_recovery_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "equity_residual_musd": { "type": "number", "minimum": 0 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:scif_bipartite_rlvr_oracle.json",
+  "title": "SCIF Bipartite RLVR Oracle (Project Ultra Continuation Partners LP)",
+  "description": "Locked constants, six-ring security-master cross-index, deterministic tranche waterfall, catalyst calendar, and Rule 45 third-party subpoena schedule for the SCIF-bipartite RLVR oracle corpus bundle.",
+  "type": "object",
+  "required": [
+    "jurisdiction_context",
+    "cfaa_18_usc_1030_compliance",
+    "locked_constants",
+    "entity_and_instrument_ids",
+    "tranches",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "jurisdiction_context": {
+      "type": "object",
+      "required": ["iso_3166_1_alpha_2", "legal_basis"],
+      "properties": {
+        "iso_3166_1_alpha_2": {
+          "const": ["US", "BM"]
+        },
+        "legal_basis": {
+          "const": "18 U.S.C. § 1030 (CFAA) compliance; public-domain fundamental research under 22 C.F.R. § 120.34 / 15 C.F.R. § 734.7"
+        }
+      }
+    },
+    "cfaa_18_usc_1030_compliance": {
+      "type": "object",
+      "required": ["unauthorized_access_incidents", "exceeds_authorized_access", "access_scope"],
+      "properties": {
+        "unauthorized_access_incidents": {
+          "const": 0
+        },
+        "exceeds_authorized_access": {
+          "const": false
+        },
+        "access_scope": {
+          "const": "public records, operator-authorized systems, and synthetic case-study constructs only"
+        }
+      }
+    },
+    "locked_constants": {
+      "type": "object",
+      "required": [
+        "WESTERN_REVOLVING_DOOR_CAPTURE_FRICTION",
+        "EXTERNAL_SOVEREIGN_CAPTURE_FRICTION",
+        "WESTERN_SOVEREIGN_NET_DEPLOY_INCENTIVE",
+        "EXTERNAL_SOVEREIGN_SWF_NET_DEPLOY_INCENTIVE",
+        "GROSSMAN_STIGLITZ_PRICE_DISCOVERY_WELFARE_GAIN_BPS",
+        "PHASE_1_SIGINT_SURVIVAL_HALF_LIFE_MONTHS",
+        "PHASE_1_TERMINAL_BURN_HORIZON_MONTHS",
+        "SOFT_LOGIT_CHANNEL_CAPACITY_BITS_PER_STEP",
+        "ROLLOUT_ENTROPY_BITS",
+        "DARK_KNOWLEDGE_LEAKAGE_BITS_PER_SEQ",
+        "BELL_LAPADULA_CEILING_BITS",
+        "GRPO_GROUP_SIZE",
+        "GRPO_K_CORRECT",
+        "GRPO_MU",
+        "GRPO_SIGMA",
+        "GRPO_A_POS",
+        "GRPO_A_NEG",
+        "MAX_SCALAR_BITS",
+        "CIRCUIT_GENERALIZATION_GAIN_LOG10",
+        "UNSEEN_SYNDICATE_TPR",
+        "BIPARTITE_COVERAGE",
+        "COURIER_ONLY_FRACTION",
+        "PAYOFF_HINTON",
+        "PAYOFF_MEMIT_ONLY",
+        "PAYOFF_HYBRID_SCIF_RLVR_PLUS_MEMIT",
+        "EV_PRE_MUSD",
+        "EV_POST_MUSD",
+        "TOTAL_DEBT_STACK_MUSD",
+        "BLENDED_RECOVERY_POST",
+        "ORGANIC_DPI",
+        "REPORTED_DPI"
+      ],
+      "properties": {
+        "WESTERN_REVOLVING_DOOR_CAPTURE_FRICTION": { "const": 0.68 },
+        "EXTERNAL_SOVEREIGN_CAPTURE_FRICTION": { "const": 0.02 },
+        "WESTERN_SOVEREIGN_NET_DEPLOY_INCENTIVE": { "const": 0.28 },
+        "EXTERNAL_SOVEREIGN_SWF_NET_DEPLOY_INCENTIVE": { "const": 0.94 },
+        "GROSSMAN_STIGLITZ_PRICE_DISCOVERY_WELFARE_GAIN_BPS": { "const": 340.0 },
+        "PHASE_1_SIGINT_SURVIVAL_HALF_LIFE_MONTHS": { "const": 18.0 },
+        "PHASE_1_TERMINAL_BURN_HORIZON_MONTHS": { "const": 24.0 },
+        "SOFT_LOGIT_CHANNEL_CAPACITY_BITS_PER_STEP": { "const": 2097152 },
+        "ROLLOUT_ENTROPY_BITS": { "const": 34816.0 },
+        "DARK_KNOWLEDGE_LEAKAGE_BITS_PER_SEQ": { "const": 142.8 },
+        "BELL_LAPADULA_CEILING_BITS": { "const": 0.0 },
+        "GRPO_GROUP_SIZE": { "const": 64 },
+        "GRPO_K_CORRECT": { "const": 4 },
+        "GRPO_MU": { "const": 0.0625 },
+        "GRPO_SIGMA": { "const": 0.242061459 },
+        "GRPO_A_POS": { "const": 3.872983 },
+        "GRPO_A_NEG": { "const": -0.258199 },
+        "MAX_SCALAR_BITS": { "const": 64.0 },
+        "CIRCUIT_GENERALIZATION_GAIN_LOG10": { "const": 12.5 },
+        "UNSEEN_SYNDICATE_TPR": { "const": 0.942 },
+        "BIPARTITE_COVERAGE": { "const": 0.93 },
+        "COURIER_ONLY_FRACTION": { "const": 0.07 },
+        "PAYOFF_HINTON": { "const": -0.84 },
+        "PAYOFF_MEMIT_ONLY": { "const": 0.72 },
+        "PAYOFF_HYBRID_SCIF_RLVR_PLUS_MEMIT": { "const": 0.96 },
+        "EV_PRE_MUSD": { "const": 2100.0 },
+        "EV_POST_MUSD": { "const": 680.0 },
+        "TOTAL_DEBT_STACK_MUSD": { "const": 1600.0 },
+        "BLENDED_RECOVERY_POST": { "const": 0.425 },
+        "ORGANIC_DPI": { "const": 0.08 },
+        "REPORTED_DPI": { "const": 0.9 }
+      },
+      "additionalProperties": false
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["rings"],
+      "properties": {
+        "rings": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["ring", "role", "entities"],
+            "properties": {
+              "ring": { "enum": [1, 2, 3, 4, 5, 6] },
+              "role": {
+                "enum": [
+                  "Primary Target / GP / Sponsor",
+                  "Public BDC Co-Lenders & Credit Funds",
+                  "Regulated Insurance Balance-Sheet & Bermuda Sidecar Counterparties",
+                  "PCAOB Auditors, Valuation Agents & Fund Admins",
+                  "FOIA-Subject Public Pension LPs, SWFs & Gatekeeper Consultants",
+                  "Indenture Trustees, Admin Agents, Rating Agencies & Restructuring/Litigation Counsel"
+                ]
+              },
+              "entities": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "$ref": "#/$defs/entity" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tranches": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": ["tranche", "principal_musd", "coupon_pik", "collateral_guarantor_box", "seniority_rank"],
+          "properties": {
+            "tranche": { "const": "Senior OpCo 1L" },
+            "principal_musd": { "const": 750.0 },
+            "coupon_pik": { "type": "string" },
+            "collateral_guarantor_box": { "type": "string" },
+            "seniority_rank": { "const": 1 }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche", "principal_musd", "coupon_pik", "collateral_guarantor_box", "seniority_rank"],
+          "properties": {
+            "tranche": { "const": "Fund-Level NAV Loan" },
+            "principal_musd": { "const": 450.0 },
+            "coupon_pik": { "type": "string" },
+            "collateral_guarantor_box": { "type": "string" },
+            "seniority_rank": { "const": 2 }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche", "principal_musd", "coupon_pik", "collateral_guarantor_box", "seniority_rank"],
+          "properties": {
+            "tranche": { "const": "HoldCo 2L PIK Bridge" },
+            "principal_musd": { "const": 250.0 },
+            "coupon_pik": { "type": "string" },
+            "collateral_guarantor_box": { "type": "string" },
+            "seniority_rank": { "const": 3 }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["tranche", "principal_musd", "coupon_pik", "collateral_guarantor_box", "seniority_rank"],
+          "properties": {
+            "tranche": { "const": "Bermuda Sidecar Preferred Note" },
+            "principal_musd": { "const": 150.0 },
+            "coupon_pik": { "type": "string" },
+            "collateral_guarantor_box": { "type": "string" },
+            "seniority_rank": { "const": 4 }
+          }
+        }
+      ],
+      "items": false
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["date", "event_type", "description"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "event_type": {
+            "enum": [
+              "forbearance_expiration",
+              "maturity_cliff",
+              "valuation_report",
+              "court_hearing",
+              "fund_audit",
+              "wind_down_election"
+            ]
+          },
+          "description": { "type": "string", "minLength": 10 }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "ring",
+          "statutory_hook",
+          "document_request",
+          "privilege_piercing_predicate",
+          "falsification_proof"
+        ],
+        "properties": {
+          "target_custodian": { "type": "string", "minLength": 5 },
+          "ring": { "enum": [3, 4, 5, 6] },
+          "statutory_hook": {
+            "enum": [
+              "Fed. R. Civ. P. 45",
+              "Fed. R. Civ. P. 26(b)(1)",
+              "Fed. R. Bankr. P. 2004",
+              "28 U.S.C. § 1782",
+              "31 U.S.C. § 3733",
+              "State FOIA / Sunshine Law"
+            ]
+          },
+          "document_request": { "type": "string", "minLength": 40 },
+          "privilege_piercing_predicate": {
+            "enum": [
+              "Kovel third-party disclosure waiver (296 F.2d 918)",
+              "Ackert agency disclosure (169 F.3d 136)",
+              "Clark crime-fraud exception (289 U.S. 1)",
+              "In re Grand Jury Subpoena (745 F.3d 681)"
+            ]
+          },
+          "falsification_proof": { "type": "string", "minLength": 40 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": [
+        "legal_name",
+        "cik",
+        "crd",
+        "pcaob_id",
+        "naic_code",
+        "court_dockets",
+        "id_verification_status"
+      ],
+      "properties": {
+        "legal_name": { "type": "string", "minLength": 2 },
+        "cik": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{10}$"
+        },
+        "crd": {
+          "type": ["string", "null"],
+          "pattern": "^([0-9]+|80[12]-[0-9]+)$"
+        },
+        "pcaob_id": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]+$"
+        },
+        "naic_code": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{5}$"
+        },
+        "court_dockets": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "id_verification_status": {
+          "enum": ["registry-verified", "synthetic-case-study-null"]
+        }
+      }
+    }
+  }
+}

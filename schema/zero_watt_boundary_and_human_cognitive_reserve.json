@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:zero_watt_boundary_and_human_cognitive_reserve.json",
+  "title": "Zero-Watt Boundary and Human Cognitive Reserve",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "catalyst_calendar",
+    "three_enforcement_mechanisms",
+    "locked_constants_and_outputs",
+    "subpoena_targets"
+  ],
+  "properties": {
+    "canonical_specification": {
+      "type": "string",
+      "const": "SPEC-ZERO-WATT-BOUNDARY-AND-HUMAN-COGNITIVE-RESERVE-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ring", "legal_name", "role", "identifiers"],
+        "properties": {
+          "ring": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "legal_name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "identifiers": {
+            "type": "object",
+            "properties": {
+              "cik": {
+                "type": "string",
+                "pattern": "^[0-9]{10}$"
+              },
+              "crd": {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              },
+              "pcob": {
+                "type": "string"
+              },
+              "naic": {
+                "type": "string"
+              },
+              "court_dockets": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "event": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "three_enforcement_mechanisms": {
+      "type": "object",
+      "required": ["vector_1_existing_statutes", "vector_2_insurance_reinsurance", "vector_3_basel_iii_hcrr"],
+      "properties": {
+        "vector_1_existing_statutes": {
+          "type": "object",
+          "required": ["dtsa", "caremark"],
+          "properties": {
+            "dtsa": {
+              "type": "string",
+              "description": "18 U.S.C. 1836 DTSA misappropriation enforcement vector"
+            },
+            "caremark": {
+              "type": "string",
+              "description": "In re Caremark / Stone v. Ritter oversight-liability vector"
+            }
+          },
+          "additionalProperties": false
+        },
+        "vector_2_insurance_reinsurance": {
+          "type": "object",
+          "required": ["exclusion_pricing_equation", "expected_unhedged_loss_musd_yr", "local_weights_human_reserve_cost_musd_yr", "pricing_asymmetry_ratio"],
+          "properties": {
+            "exclusion_pricing_equation": {
+              "type": "string",
+              "const": "Eq. 8"
+            },
+            "expected_unhedged_loss_musd_yr": {
+              "type": "number",
+              "const": 240.0
+            },
+            "local_weights_human_reserve_cost_musd_yr": {
+              "type": "number",
+              "const": 18.5
+            },
+            "pricing_asymmetry_ratio": {
+              "type": "number",
+              "const": 12.973
+            }
+          },
+          "additionalProperties": false
+        },
+        "vector_3_basel_iii_hcrr": {
+          "type": "object",
+          "required": ["codification_status", "reserve_floor"],
+          "properties": {
+            "codification_status": {
+              "type": "string",
+              "enum": ["prospective", "enacted", "proposed"]
+            },
+            "reserve_floor": {
+              "type": "number",
+              "const": 0.75
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": [
+        "ashby_cost_inversion_peak",
+        "ashby_cost_inversion_offpeak",
+        "kh_zero_intake_5yr",
+        "kh_zero_intake_10yr",
+        "kh_hcrr_5yr",
+        "kh_hcrr_10yr",
+        "kh_hcrr_inf",
+        "compute_hurdle_busd_yr",
+        "revenue_busd_yr",
+        "seats_one_lab",
+        "seats_five_labs",
+        "net_demand_destruction_busd_yr",
+        "outage_ledger_total_musd",
+        "total_debt_stack_musd"
+      ],
+      "properties": {
+        "ashby_cost_inversion_peak": {
+          "type": "number",
+          "const": 21.6216
+        },
+        "ashby_cost_inversion_offpeak": {
+          "type": "number",
+          "const": 43.2277
+        },
+        "kh_zero_intake_5yr": {
+          "type": "number",
+          "const": 0.22313
+        },
+        "kh_zero_intake_10yr": {
+          "type": "number",
+          "const": 0.049787
+        },
+        "kh_hcrr_5yr": {
+          "type": "number",
+          "const": 0.822577
+        },
+        "kh_hcrr_10yr": {
+          "type": "number",
+          "const": 0.782436
+        },
+        "kh_hcrr_inf": {
+          "type": "number",
+          "const": 0.75
+        },
+        "compute_hurdle_busd_yr": {
+          "type": "number",
+          "const": 47.4158
+        },
+        "revenue_busd_yr": {
+          "type": "number",
+          "const": 63.2211
+        },
+        "seats_one_lab": {
+          "type": "integer",
+          "const": 632211
+        },
+        "seats_five_labs": {
+          "type": "integer",
+          "const": 3161053
+        },
+        "net_demand_destruction_busd_yr": {
+          "type": "number",
+          "const": 230.7569
+        },
+        "outage_ledger_total_musd": {
+          "type": "number",
+          "const": 5175.0
+        },
+        "total_debt_stack_musd": {
+          "type": "number",
+          "const": 2250.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "tranche_recovery": {
+      "type": "object",
+      "required": ["tranches", "total_debt_stack_musd"],
+      "properties": {
+        "tranches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["tranche", "principal_musd", "seniority"],
+            "properties": {
+              "tranche": {
+                "type": "string",
+                "enum": ["Super-Priority", "First-Lien Term Loan B", "Second-Lien", "Unsecured"]
+              },
+              "principal_musd": {
+                "type": "number"
+              },
+              "seniority": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "coupon_pik": {
+                "type": "string"
+              },
+              "collateral_guarantor_box": {
+                "type": "string"
+              },
+              "breakeven_ev_threshold_musd": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "total_debt_stack_musd": {
+          "type": "number",
+          "const": 2250.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_custodian",
+          "registered_service_address",
+          "statutory_hook",
+          "schedule_a_request",
+          "privilege_piercing_predicate",
+          "what_record_proves"
+        ],
+        "properties": {
+          "target_custodian": {
+            "type": "string"
+          },
+          "registered_service_address": {
+            "type": "string"
+          },
+          "statutory_hook": {
+            "type": "string",
+            "enum": [
+              "Fed. R. Civ. P. 45",
+              "Fed. R. Civ. P. 26(b)(1)",
+              "Fed. R. Bankr. P. 2004",
+              "28 U.S.C. 1782",
+              "31 U.S.C. 3733",
+              "State FOIA / Sunshine Law"
+            ]
+          },
+          "schedule_a_request": {
+            "type": "string"
+          },
+          "privilege_piercing_predicate": {
+            "type": "string"
+          },
+          "what_record_proves": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

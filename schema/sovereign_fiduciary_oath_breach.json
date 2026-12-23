@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:sovereign_fiduciary_oath_breach.json",
+  "title": "Sovereign Fiduciary Oath Breach and Classification Spoliation Contract",
+  "description": "JSON Schema Draft 2020-12 contract for SPEC-SOVEREIGN-FIDUCIARY-OATH-BREACH-AND-CLASSIFICATION-SPOLIATION-v1.0: the 6-ring entity and instrument cross-index, 33 verified 2015-2025 IRS Form 990/990-T XMLs (latest_carryforward_990_tax_year=2025, CHAI 2020-2025 Line 1e total 557793081 USD), Pillars 1-5, the SWORN_01..SWORN_05 sworn-oath falsification matrix, the SURVIVAL_01..SURVIVAL_05 statutory survival matrix at t=2026, the 518375000 USD four-tranche statutory enforcement waterfall, the 10-date catalyst calendar, and the 5-object Fed. R. Civ. P. 45 third-party subpoena schedule. License: Unlicense (Public Domain).",
+  "type": "object",
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-SOVEREIGN-FIDUCIARY-OATH-BREACH-AND-CLASSIFICATION-SPOLIATION-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "properties": {
+        "ring_1_primary_targets_foundations_and_pass_through_shells": {
+          "type": "array", "minItems": 7, "maxItems": 7,
+          "items": {"type": "string"}
+        },
+        "ring_2_public_issuers_defense_primes_and_skolkovo_corporate_counterparties": {
+          "type": "array", "minItems": 9, "maxItems": 9,
+          "items": {"type": "string"}
+        },
+        "ring_3_foreign_state_enterprises_ofac_sdn_principals_and_sovereign_funders": {
+          "type": "array", "minItems": 7, "maxItems": 7,
+          "items": {"type": "string"}
+        },
+        "ring_4_pcaob_auditors_it_custodians_and_fara_registrants": {
+          "type": "array", "minItems": 5, "maxItems": 8,
+          "items": {"type": "string"}
+        },
+        "ring_5_executive_oversight_cfius_and_inspector_general_gatekeepers": {
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "items": {"type": "string"}
+        },
+        "ring_6_federal_courts_congressional_committees_and_litigation_counsel": {
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "items": {"type": "string"}
+        }
+      },
+      "required": [
+        "ring_1_primary_targets_foundations_and_pass_through_shells",
+        "ring_2_public_issuers_defense_primes_and_skolkovo_corporate_counterparties",
+        "ring_3_foreign_state_enterprises_ofac_sdn_principals_and_sovereign_funders",
+        "ring_4_pcaob_auditors_it_custodians_and_fara_registrants",
+        "ring_5_executive_oversight_cfius_and_inspector_general_gatekeepers",
+        "ring_6_federal_courts_congressional_committees_and_litigation_counsel"
+      ],
+      "additionalProperties": false
+    },
+    "pillars_1_to_5": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": {
+          "pillar_id": {
+            "type": "string",
+            "enum": ["PILLAR_1", "PILLAR_2", "PILLAR_3", "PILLAR_4", "PILLAR_5"]
+          },
+          "pillar_title": {"type": "string", "minLength": 1},
+          "statutory_hooks": {"type": "string", "minLength": 1},
+          "primary_records": {
+            "type": "array", "minItems": 1,
+            "items": {"type": "string"}
+          }
+        },
+        "required": ["pillar_id", "pillar_title", "statutory_hooks", "primary_records"],
+        "additionalProperties": false
+      }
+    },
+    "sworn_oath_falsification_matrix": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": {
+          "sworn_id": {
+            "type": "string",
+            "enum": ["SWORN_01", "SWORN_02", "SWORN_03", "SWORN_04", "SWORN_05"]
+          },
+          "proceeding_and_statutory_hook": {"type": "string", "minLength": 1},
+          "representation_h0": {"type": "string", "minLength": 1},
+          "documentary_falsification_h1": {"type": "string", "minLength": 1}
+        },
+        "required": [
+          "sworn_id",
+          "proceeding_and_statutory_hook",
+          "representation_h0",
+          "documentary_falsification_h1"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "statutory_survival_2026_matrix": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": {
+          "vector_id": {
+            "type": "string",
+            "enum": ["SURVIVAL_01", "SURVIVAL_02", "SURVIVAL_03", "SURVIVAL_04", "SURVIVAL_05"]
+          },
+          "statute": {"type": "string", "minLength": 1},
+          "limitations_window": {"type": "string", "minLength": 1},
+          "operational_status_in_2026": {"type": "string", "minLength": 1},
+          "live_in_2026": {"type": "boolean"}
+        },
+        "required": [
+          "vector_id",
+          "statute",
+          "limitations_window",
+          "operational_status_in_2026",
+          "live_in_2026"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tranche_recovery_waterfall": {
+      "type": "object",
+      "properties": {
+        "tiers": {
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "items": {
+            "type": "object",
+            "properties": {
+              "tier_id": {"type": "string", "minLength": 1},
+              "claim_usd": {
+                "type": "number",
+                "enum": [142625000, 185000000, 175750000, 15000000]
+              }
+            },
+            "required": ["tier_id", "claim_usd"],
+            "additionalProperties": false
+          }
+        },
+        "total_statutory_enforcement_claim_stack_usd": {"const": 518375000},
+        "form_990_revenue_baseline_usd": {"const": 554637378},
+        "full_recovery_residual_usd": {"const": 36262378}
+      },
+      "required": [
+        "tiers",
+        "total_statutory_enforcement_claim_stack_usd",
+        "form_990_revenue_baseline_usd",
+        "full_recovery_residual_usd"
+      ],
+      "additionalProperties": false
+    },
+    "irs_990_efile_verification_2015_2025": {
+      "type": "object",
+      "properties": {
+        "verified_xml_count": {"const": 33},
+        "latest_carryforward_990_tax_year": {"const": 2025},
+        "part_iv_line_25a_25b_all_false": {"const": true},
+        "schedule_l_absent_all_filings": {"const": true},
+        "chai_2020_2025_line_1e_govt_grants_total_usd": {"const": 557793081},
+        "cf_2025_net_assets_eoy_usd": {"const": 376296902},
+        "chai_2025_net_assets_eoy_usd": {"const": 24901753}
+      },
+      "required": [
+        "verified_xml_count",
+        "latest_carryforward_990_tax_year",
+        "part_iv_line_25a_25b_all_false",
+        "schedule_l_absent_all_filings",
+        "chai_2020_2025_line_1e_govt_grants_total_usd",
+        "cf_2025_net_assets_eoy_usd",
+        "chai_2025_net_assets_eoy_usd"
+      ],
+      "additionalProperties": false
+    },
+    "catalyst_calendar": {
+      "type": "array", "minItems": 10, "maxItems": 10,
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "enum": [
+              "2009-01-21",
+              "2010-06-29",
+              "2010-08-29",
+              "2011-05-23",
+              "2011-06-17",
+              "2011-12-26",
+              "2012-01-05",
+              "2012-09-11",
+              "2015-03-31",
+              "2015-08-07"
+            ]
+          },
+          "event": {"type": "string", "minLength": 1}
+        },
+        "required": ["date", "event"],
+        "additionalProperties": false
+      }
+    },
+    "subpoena_targets": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": {
+          "target_custodian_and_service_address": {"type": "string", "minLength": 1},
+          "statutory_procedural_hook": {"type": "string", "minLength": 1},
+          "schedule_a_substrate_and_temporal_window": {"type": "string", "minLength": 1},
+          "privilege_piercing_and_fifth_amendment_bypass": {"type": "string", "minLength": 1},
+          "h0_exoneration_vs_h1_evidentiary_variance": {"type": "string", "minLength": 1}
+        },
+        "required": [
+          "target_custodian_and_service_address",
+          "statutory_procedural_hook",
+          "schedule_a_substrate_and_temporal_window",
+          "privilege_piercing_and_fifth_amendment_bypass",
+          "h0_exoneration_vs_h1_evidentiary_variance"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "pillars_1_to_5",
+    "sworn_oath_falsification_matrix",
+    "statutory_survival_2026_matrix",
+    "tranche_recovery_waterfall",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "additionalProperties": false
+}

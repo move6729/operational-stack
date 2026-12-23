@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:negative_opsec_and_untyped_rce_delegation_cascade_v1.0.json",
+  "title": "Negative OPSEC and Untyped RCE Delegation Cascade (SPEC-NEGATIVE-OPSEC-AND-UNTYPED-RCE-DELEGATION-CASCADE-v1.0)",
+  "description": "Locked data contract for the 4-file bundle: Machiavellian conspiracy law, {0,1}^4 safe-harbor exhaustion, human CWE-843 type confusion, negative OPSEC delegation serialization, Kraakman gatekeeper cliffs, and the EFTA00623724/EFTA01463284 tranche waterfall.",
+  "type": "object",
+  "required": ["canonical_specification", "locked_constants_and_outputs", "entity_and_instrument_ids", "catalyst_calendar", "counterparty_incidence", "subpoena_targets"],
+  "additionalProperties": false,
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-NEGATIVE-OPSEC-AND-UNTYPED-RCE-DELEGATION-CASCADE-v1.0"
+    },
+    "locked_constants_and_outputs": {
+      "type": "object",
+      "required": ["apollo_black_stack_usd", "kraakman_gatekeeper_exposure_cliffs", "boolean_and_tort_cliff_stack"],
+      "additionalProperties": false,
+      "properties": {
+        "apollo_black_stack_usd": {
+          "const": {
+            "gross_assets_efta00623724": 6523939656.0,
+            "cash_on_hand_efta00623724": 113701976.0,
+            "cash_to_gross_assets_ratio": 0.01742842,
+            "bofa_art_loan_principal": 470000000.0,
+            "apo1_promissory_note_efta01087035": 1693610000.0,
+            "ldb_2011_llc_note_efta01108936": 450000000.0,
+            "total_insider_trust_notes": 2143610000.0,
+            "total_debt_and_note_stack": 2613610000.0,
+            "net_free_cash_deficit": -2499908024.0,
+            "db_revolving_facility_efta01463284": 500000000.0,
+            "db_aog_collateral_sublimit": 250000000.0,
+            "db_aog_min_fmv_at_25pct_ltv": 1000000000.0,
+            "db_art_collateral_sublimit": 350000000.0,
+            "db_art_min_fmv_at_50pct_ltv": 700000000.0,
+            "aog_tra_lookthrough_pool_efta00623724": 403815517.0,
+            "aog_tra_2022_corporate_buyout": 570000000.0,
+            "southern_trust_gross_fees_2012_2017": 158000000.0,
+            "combined_marginal_tax_rate": 0.446,
+            "irc_212_3_tax_shield_efta01049054": 70468000.0,
+            "tax_shield_pct_of_gross_assets": 0.01080145,
+            "irs_26_usc_7623b_whistleblower_floor_15pct": 10570200.0,
+            "irs_26_usc_7623b_whistleblower_cap_30pct": 21140400.0,
+            "combined_apo_share_overhang": 72734024,
+            "personal_apo_shares": 40104773,
+            "socrates_trust_apo_shares": 32629251,
+            "post_accrual_debt_satisfaction_shares_2022_2023": 21000000,
+            "socrates_trust_infected_ratio": 0.6435943,
+            "by_llc_unnamed_form4_shares_2025_10_24": 6969127,
+            "margin_pledged_personal_shares": 15000000,
+            "annual_apo_dividend_subject_to_6331_levy": 134557944.4
+          }
+        },
+        "kraakman_gatekeeper_exposure_cliffs": {
+          "const": {
+            "discount_rate_r": 0.08,
+            "career_horizon_years": 20,
+            "annuity_factor_20yr": 9.818147407,
+            "retainer_window_years": 3,
+            "annuity_factor_3yr": 2.577096987,
+            "law_partner_p_star_regime_1": 0.019175,
+            "physician_p_star_regime_1": 0.015488,
+            "physician_p_star_5pct_regime_2": 0.009674,
+            "physician_p_star_100pct_regime_2": 0.001189,
+            "wet_lab_helper_p_star_regime_1": 0.0023,
+            "wet_lab_helper_p_star_5pct_regime_2": 0.000826,
+            "wet_lab_helper_p_star_100pct_regime_2": 0.000063,
+            "unbonused_phd_student_p_star": 0.0,
+            "ussg_5k1_1_decay_lambda": 1.25,
+            "rank_1_immunity_multiplier": 1.0,
+            "rank_2_immunity_multiplier": 0.286505,
+            "rank_5_immunity_multiplier": 0.006738,
+            "zolin_crime_fraud_posterior_stage_1": 0.760563,
+            "zolin_crime_fraud_posterior_stage_2": 0.931034
+          }
+        },
+        "boolean_and_tort_cliff_stack": {
+          "const": {
+            "regime_2_civil_tvpa_tort_cliff_usd": 200000000.0,
+            "boolean_safe_harbor_silos_count": 4,
+            "boolean_state_space_cardinality": 16,
+            "compatible_truth_assignments_at_zero_slack": 0,
+            "sandwich_posterior_entropy_bits": 0.0,
+            "untyped_premise_bits": 1
+          }
+        }
+      }
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "required": ["ring_1_primary_targets_and_family_office_shells", "ring_2_public_issuers_bdc_and_credit_vehicles", "ring_3_regulated_banks_insurers_and_ira_custodians", "ring_4_pcaob_auditors_transfer_agents_and_telemetry_custodians", "ring_5_foia_pensions_academic_conduits_and_oversight_bodies", "ring_6_law_firms_estate_executors_and_court_dockets"],
+      "additionalProperties": false,
+      "properties": {
+        "ring_1_primary_targets_and_family_office_shells": {
+          "type": "array", "minItems": 11, "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "ring_2_public_issuers_bdc_and_credit_vehicles": {
+          "type": "array", "minItems": 5, "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "ring_3_regulated_banks_insurers_and_ira_custodians": {
+          "type": "array", "minItems": 5, "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "ring_4_pcaob_auditors_transfer_agents_and_telemetry_custodians": {
+          "type": "array", "minItems": 3, "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "ring_5_foia_pensions_academic_conduits_and_oversight_bodies": {
+          "type": "array", "minItems": 4, "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "ring_6_law_firms_estate_executors_and_court_dockets": {
+          "type": "array", "minItems": 3, "uniqueItems": true,
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "array", "minItems": 11,
+      "items": {
+        "type": "object", "required": ["date", "event"], "additionalProperties": false,
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "counterparty_incidence": {
+      "type": "array", "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["tranche_rank", "tranche_name", "principal_usd", "coupon_or_pik", "collateral_and_guarantor_box", "breakeven_ev_threshold_usd"],
+        "additionalProperties": false,
+        "properties": {
+          "tranche_rank": { "type": "integer", "minimum": 1, "maximum": 4},
+          "tranche_name": { "type": "string" },
+          "principal_usd": { "type": "number", "exclusiveMinimum": 0 },
+          "coupon_or_pik": { "type": "string" },
+          "collateral_and_guarantor_box": { "type": "string" },
+          "breakeven_ev_threshold_usd": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "type": "array", "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["custodian_id", "ring", "target_custodian_and_service_address", "statutory_procedural_hook", "exact_schedule_a_request", "privilege_piercing_and_fifth_amendment_bypass", "bilateral_evidentiary_gate"],
+        "additionalProperties": false,
+        "properties": {
+          "custodian_id": { "type": "string" },
+          "ring": { "type": "string", "pattern": "^Ring [1-6]" },
+          "target_custodian_and_service_address": { "type": "string", "minLength": 1 },
+          "statutory_procedural_hook": { "type": "string", "minLength": 1 },
+          "exact_schedule_a_request": { "type": "string", "minLength": 1 },
+          "privilege_piercing_and_fifth_amendment_bypass": { "type": "string", "minLength": 1 },
+          "bilateral_evidentiary_gate": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

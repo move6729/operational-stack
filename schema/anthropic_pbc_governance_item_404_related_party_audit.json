@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opstack:schema:anthropic_pbc_governance_item_404_related_party_audit.json",
+  "title": "Anthropic PBC Governance and Item 404 Related-Party Audit",
+  "description": "Validation envelope for the forensic bundle on Anthropic's Delaware public-benefit-charter governance concentration, the FTX governance isomorphism, Item 404 related-party disclosures, and the capital and encumbrance waterfall.",
+  "type": "object",
+  "required": [
+    "canonical_specification",
+    "entity_and_instrument_ids",
+    "megacap_governance_comparison",
+    "charter_and_board_control_mechanics",
+    "ftx_governance_isomorphism_matrix",
+    "operational_failure_causal_trace",
+    "item_404_related_party_ledger",
+    "capital_and_encumbrance_waterfall",
+    "catalyst_calendar",
+    "subpoena_targets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "canonical_specification": {
+      "const": "SPEC-ANTHROPIC-PBC-GOVERNANCE-AND-ITEM-404-RELATED-PARTY-AUDIT-v1.0"
+    },
+    "entity_and_instrument_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary_target", "jurisdiction", "statutory_hooks", "counterparty_rings"],
+      "properties": {
+        "primary_target": { "type": "string", "minLength": 1 },
+        "jurisdiction": { "type": "string", "minLength": 1 },
+        "statutory_hooks": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "counterparty_rings": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ring", "label", "members"],
+            "properties": {
+              "ring": { "type": "integer", "minimum": 1, "maximum": 6 },
+              "label": { "type": "string", "minLength": 1 },
+              "members": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "megacap_governance_comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["issuers", "family_loop_incidence_total", "family_loop_incidence_peers", "independent_nodes_in_loop"],
+      "properties": {
+        "issuers": {
+          "type": "array",
+          "minItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "ticker", "family_loop"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "ticker": { "type": "string", "minLength": 1 },
+              "family_loop": { "type": "boolean" }
+            }
+          }
+        },
+        "family_loop_incidence_total": { "type": "string", "const": "1/8 = 12.50%" },
+        "family_loop_incidence_peers": { "type": "string", "const": "0/7 = 0.00%" },
+        "independent_nodes_in_loop": { "type": "string", "const": "0/3" }
+      }
+    },
+    "charter_and_board_control_mechanics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ltbt_funding_ledger_usd", "ltbt_cumulative_usd", "nominal_insider_share", "post_liddell_brake_share", "seated_autonomous_share", "nominating_committee_at_large_share"],
+      "properties": {
+        "ltbt_funding_ledger_usd": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "ltbt_cumulative_usd": { "type": "number", "const": 12051302 },
+        "nominal_insider_share": { "type": "string", "const": "4/7 = 57.142857%" },
+        "post_liddell_brake_share": { "type": "string", "const": "3/7 = 42.857143%" },
+        "seated_autonomous_share": { "type": "string", "const": "2/6 = 33.333333%" },
+        "nominating_committee_at_large_share": { "type": "string", "const": "2/3 = 66.666667%" },
+        "class_f_post_recap_shares": { "type": "integer", "const": 1 },
+        "class_f_pre_split_units": { "type": "integer", "const": 115076770 },
+        "class_f_vote_floor": { "type": "number", "const": 0.501 },
+        "class_f_combined_ipo_vote": { "type": "number", "const": 0.613 },
+        "class_b_shares_per_amodei": { "type": "integer", "const": 45947020 }
+      }
+    },
+    "ftx_governance_isomorphism_matrix": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["series_b_invested_m", "estate_sale_proceeds_m", "net_estate_gain_m", "current_clawback_liability_m", "statutory_basis"],
+      "properties": {
+        "series_b_invested_m": { "type": "number", "const": 500.0 },
+        "estate_sale_proceeds_m": { "type": "number", "const": 1336.0 },
+        "net_estate_gain_m": { "type": "number", "const": 836.0 },
+        "current_clawback_liability_m": { "type": "number", "const": 0.0 },
+        "statutory_basis": { "type": "string", "const": "11 U.S.C. § 363(f)" }
+      }
+    },
+    "operational_failure_causal_trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["failure_nodes", "causal_edges"],
+      "properties": {
+        "failure_nodes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "causal_edges": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z0-9_]+ -> [A-Z0-9_]+$"
+          }
+        }
+      }
+    },
+    "item_404_related_party_ledger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["csp_commitments_m", "aggregate_csp_commitments_m", "disclosed_cash_comp_usd"],
+      "properties": {
+        "csp_commitments_m": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "aggregate_csp_commitments_m": { "type": "number", "const": 394400.0 },
+        "disclosed_cash_comp_usd": { "type": "number", "const": 430213 }
+      }
+    },
+    "capital_and_encumbrance_waterfall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tranches_m", "cumulative_breakevens_m", "off_balance_sheet_m", "annualized_revenue_m", "obs_to_rev_multiple", "market_cap_m", "standing_threshold_pct"],
+      "properties": {
+        "tranches_m": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "cumulative_breakevens_m": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "off_balance_sheet_m": { "type": "number", "const": 900900.0 },
+        "annualized_revenue_m": { "type": "number", "const": 9970.0 },
+        "obs_to_rev_multiple": { "type": "number", "const": 90.361083 },
+        "market_cap_m": { "type": "number", "const": 1650000.0 },
+        "standing_threshold_pct": { "type": "number", "const": 0.00012121 }
+      }
+    },
+    "catalyst_calendar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entries"],
+      "properties": {
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["date", "event"],
+            "properties": {
+              "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+              "event": { "type": "string", "minLength": 1 },
+              "instrument": { "type": "string" }
+            }
+          }
+        },
+        "subpoena_targets": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "custodian_and_service_address",
+              "statutory_hook",
+              "schedule_a_substrate_request",
+              "privilege_piercing_predicate",
+              "h0_exoneration_vs_h1_evidentiary_variance"
+            ],
+            "properties": {
+              "custodian_and_service_address": { "type": "string", "minLength": 1 },
+              "statutory_hook": { "type": "string", "minLength": 1 },
+              "schedule_a_substrate_request": { "type": "string", "minLength": 1 },
+              "privilege_piercing_predicate": { "type": "string", "minLength": 1 },
+              "h0_exoneration_vs_h1_evidentiary_variance": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "subpoena_targets": {
+      "$ref": "#/$defs/subpoena_targets"
+    }
+  },
+  "$defs": {
+    "subpoena_targets": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "custodian_and_service_address",
+          "statutory_hook",
+          "schedule_a_substrate_request",
+          "privilege_piercing_predicate",
+          "h0_exoneration_vs_h1_evidentiary_variance"
+        ],
+        "properties": {
+          "custodian_and_service_address": { "type": "string", "minLength": 1 },
+          "statutory_hook": { "type": "string", "minLength": 1 },
+          "schedule_a_substrate_request": { "type": "string", "minLength": 1 },
+          "privilege_piercing_predicate": { "type": "string", "minLength": 1 },
+          "h0_exoneration_vs_h1_evidentiary_variance": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
